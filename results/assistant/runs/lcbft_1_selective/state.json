@@ -1,0 +1,735 @@
+{
+  "meeting_id": "lcbft_1",
+  "glossary": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\glossaries\\glossary_aml_cft.json",
+  "part": null,
+  "audio": null,
+  "transcript": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\results\\transcription\\baseline\\lcbft_1.json",
+  "enrichment": "selective",
+  "llm": "qwen3:4b",
+  "chunk_seconds": 90.0,
+  "segments": [
+    {
+      "id": "S001",
+      "start": 0.79,
+      "end": 4.69,
+      "text": "La normalisation des données permet de réduire certaines incohérences de format."
+    },
+    {
+      "id": "S002",
+      "start": 5.77,
+      "end": 7.91,
+      "text": "La détuplication aide à identifier"
+    },
+    {
+      "id": "S003",
+      "start": 7.91,
+      "end": 12.47,
+      "text": "plusieurs enregistrements correspondant potentiellement à la même personne."
+    },
+    {
+      "id": "S004",
+      "start": 13.49,
+      "end": 16.01,
+      "text": "La réconciliation permet de comparer les volumes"
+    },
+    {
+      "id": "S005",
+      "start": 16.01,
+      "end": 20.43,
+      "text": "ou les montants entre les systèmes sources et les plateformes de surveillance."
+    },
+    {
+      "id": "S006",
+      "start": 21.89,
+      "end": 23.51,
+      "text": "Nous devons aussi donc"
+    },
+    {
+      "id": "S007",
+      "start": 24.57,
+      "end": 35.87,
+      "text": "Documenter le data lineage, c'est-à-dire le parcours des données entre le système d'origine, les étapes de transformation et les résultats présentés dans l'outil de conformité."
+    },
+    {
+      "id": "S008",
+      "start": 36.69,
+      "end": 46.87,
+      "text": "Cette traçabilité permet de comprendre pourquoi une transaction a été analysée, quelles règles lui ont été appliquées et quelles données ont contribué au score de risque."
+    },
+    {
+      "id": "S009",
+      "start": 48.44,
+      "end": 52.96,
+      "text": "Pour piloter l'activité, plusieurs KPI peuvent être définis."
+    },
+    {
+      "id": "S010",
+      "start": 53.84,
+      "end": 57.12,
+      "text": "La première est le volume d'alertes générées sur une période donnée."
+    },
+    {
+      "id": "S011",
+      "start": 58.24,
+      "end": 61.16,
+      "text": "Le deuxième est le délai moyen de traitement d'une alerte."
+    },
+    {
+      "id": "S012",
+      "start": 61.18,
+      "end": 65.3,
+      "text": "Le troisième est le nombre de dossiers en attente, parfois appelés backlog."
+    },
+    {
+      "id": "S013",
+      "start": 67.06,
+      "end": 69.94,
+      "text": "Nous pouvons également suivre le taux de l'alerte."
+    },
+    {
+      "id": "S014",
+      "start": 70.42,
+      "end": 79.74,
+      "text": "De faux positifs, le taux de conversion des alertes en investigation approfondie et le taux d'alerte dépassant les délais internes de traitement."
+    },
+    {
+      "id": "S015",
+      "start": 80.66,
+      "end": 83.88,
+      "text": "Ces indicateurs doivent être interprétés avec prudence."
+    },
+    {
+      "id": "S016",
+      "start": 84.32,
+      "end": 89.48,
+      "text": "Un taux élevé de clôture des alertes n'est pas nécessairement synonyme d'efficacité."
+    },
+    {
+      "id": "S017",
+      "start": 90.64,
+      "end": 93.48,
+      "text": "Il peut refléter un grand nombre de faux positifs."
+    },
+    {
+      "id": "S018",
+      "start": 93.71,
+      "end": 98.95,
+      "text": "mais aussi des différences dans les règles de qualification ou dans la complexité des dossiers."
+    },
+    {
+      "id": "S019",
+      "start": 100.13,
+      "end": 102.75,
+      "text": "Il faut donc analyser les résultats selon plusieurs dimensions,"
+    },
+    {
+      "id": "S020",
+      "start": 102.91,
+      "end": 110.45,
+      "text": "le type de client, le scénario de détection, le produit bancaire, la zone géographique et le niveau de risque."
+    },
+    {
+      "id": "S021",
+      "start": 111.01,
+      "end": 117.25,
+      "text": "L'objectif est d'identifier les règles peu pertinentes, de réduire les alertes,"
+    },
+    {
+      "id": "S022",
+      "start": 117.36,
+      "end": 124.44,
+      "text": "inutiles sans dégrader la détection et améliorer l'allocation des ressources aux dossiers les plus"
+    },
+    {
+      "id": "S023",
+      "start": 124.44,
+      "end": 131.64,
+      "text": "importants. Enfin, l'utilisation de modèles de machine learning nécessite une gouvernance"
+    },
+    {
+      "id": "S024",
+      "start": 131.64,
+      "end": 137.54,
+      "text": "spécifique. Les données d'entraînement doivent être contrôlées, les performances évaluées et"
+    },
+    {
+      "id": "S025",
+      "start": 137.54,
+      "end": 139.16,
+      "text": "les limites du modèle documenté aussi."
+    },
+    {
+      "id": "S026",
+      "start": 141.18,
+      "end": 151.88,
+      "text": "Il faut noter aussi qu'il faut examiner l'explicabilité, les biais éventuels et les risques liés au changement de comportement."
+    },
+    {
+      "id": "S027",
+      "start": 152.76,
+      "end": 161.36,
+      "text": "Un modèle qui produit par exemple un score élevé doit pouvoir fournir des éléments compréhensibles permettant à l'analyste de poursuivre son investigation."
+    },
+    {
+      "id": "S028",
+      "start": 161.36,
+      "end": 163.5,
+      "text": "La décision finale"
+    },
+    {
+      "id": "S029",
+      "start": 164.09,
+      "end": 166.97,
+      "text": "doit rester inscrite dans un processus de contrôle adapté"
+    },
+    {
+      "id": "S030",
+      "start": 166.97,
+      "end": 171.47,
+      "text": "et ne pas être assimilée mécaniquement au résultat d'un algorithme."
+    },
+    {
+      "id": "S031",
+      "start": 173.73,
+      "end": 176.61,
+      "text": "Pour conclure cette réunion,"
+    },
+    {
+      "id": "S032",
+      "start": 176.69,
+      "end": 182.77,
+      "text": "retenons que la SCBFT repose sur plusieurs composantes complémentaires."
+    },
+    {
+      "id": "S033",
+      "start": 183.91,
+      "end": 187.39,
+      "text": "La première est la connaissance du client avec le QIC."
+    },
+    {
+      "id": "S034",
+      "start": 188.86,
+      "end": 195.12,
+      "text": "l'identification du bénéficiaire effectif et l'évaluation du risque associé à la relation d'affaires."
+    }
+  ],
+  "chunks": [
+    [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016"
+    ],
+    [
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026",
+      "S027",
+      "S028",
+      "S029",
+      "S030",
+      "S031"
+    ],
+    [
+      "S032",
+      "S033",
+      "S034"
+    ]
+  ],
+  "current_chunk": 3,
+  "summary": [
+    {
+      "text": "Il peut refléter un grand nombre de faux positifs.",
+      "segment_ids": [
+        "S017"
+      ]
+    },
+    {
+      "text": "mais aussi des différences dans les règles de qualification ou dans la complexité des dossiers.",
+      "segment_ids": [
+        "S018"
+      ]
+    },
+    {
+      "text": "Il faut donc analyser les résultats selon plusieurs dimensions, le type de client, le scénario de détection, le produit bancaire, la zone géographique et le niveau de risque.",
+      "segment_ids": [
+        "S019",
+        "S020"
+      ]
+    },
+    {
+      "text": "L'objectif est d'identifier les règles peu pertinentes, de réduire les alertes, inutiles sans dégrader la détection et améliorer l'allocation des ressources aux dossiers les plus importants.",
+      "segment_ids": [
+        "S021",
+        "S022"
+      ]
+    },
+    {
+      "text": "L'utilisation de modèles de machine learning nécessite une gouvernance spécifique. Les données d'entraînement doivent être contrôlées, les performances évaluées et les limites du modèle documenté aussi.",
+      "segment_ids": [
+        "S023",
+        "S024"
+      ]
+    },
+    {
+      "text": "Il faut noter aussi qu'il faut examiner l'explicabilité, les biais éventuels et les risques liés au changement de comportement.",
+      "segment_ids": [
+        "S026"
+      ]
+    },
+    {
+      "text": "Un modèle qui produit par exemple un score élevé doit pouvoir fournir des éléments compréhensibles permettant à l'analyste de poursuivre son investigation.",
+      "segment_ids": [
+        "S027"
+      ]
+    },
+    {
+      "text": "La décision finale doit rester inscrite dans un processus de contrôle adapté et ne pas être assimilée mécaniquement au résultat d'un algorithme.",
+      "segment_ids": [
+        "S028",
+        "S029",
+        "S030"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "D1",
+      "type": "decision",
+      "what": "L'objectif est d'identifier les règles peu pertinentes, de réduire les alertes inutiles sans dégrader la détection et améliorer l'allocation des ressources aux dossiers les plus importants",
+      "who": null,
+      "when": null,
+      "quote": "L'objectif est d'identifier les règles peu pertinentes, de réduire les alertes, inutiles sans dégrader la détection et améliorer l'allocation des ressources aux dossiers les plus importants.",
+      "segment_ids": [
+        "S021",
+        "S022"
+      ],
+      "start": 111.01,
+      "end": 124.44,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "D2",
+      "type": "decision",
+      "what": "L'utilisation de modèles de machine learning nécessite une gouvernance spécifique",
+      "who": null,
+      "when": null,
+      "quote": "L'utilisation de modèles de machine learning nécessite une gouvernance spécifique.",
+      "segment_ids": [
+        "S023"
+      ],
+      "start": 124.44,
+      "end": 131.64,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "D3",
+      "type": "decision",
+      "what": "Les données d'entraînement doivent être contrôlées, les performances évaluées et les limites du modèle documentées",
+      "who": null,
+      "when": null,
+      "quote": "Les données d'entraînement doivent être contrôlées, les performances évaluées et les limites du modèle documenté aussi.",
+      "segment_ids": [
+        "S024",
+        "S025"
+      ],
+      "start": 131.64,
+      "end": 139.16,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "D4",
+      "type": "decision",
+      "what": "Il faut examiner l'explicabilité, les biais éventuels et les risques liés au changement de comportement",
+      "who": null,
+      "when": null,
+      "quote": "Il faut examiner l'explicabilité, les biais éventuels et les risques liés au changement de comportement.",
+      "segment_ids": [
+        "S026"
+      ],
+      "start": 141.18,
+      "end": 151.88,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "D5",
+      "type": "decision",
+      "what": "Un modèle qui produit un score élevé doit pouvoir fournir des éléments compréhensibles permettant à l'analyste de poursuivre son investigation",
+      "who": null,
+      "when": null,
+      "quote": "Un modèle qui produit par exemple un score élevé doit pouvoir fournir des éléments compréhensibles permettant à l'analyste de poursuivre son investigation.",
+      "segment_ids": [
+        "S027"
+      ],
+      "start": 152.76,
+      "end": 161.36,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "D6",
+      "type": "decision",
+      "what": "La décision finale doit rester inscrite dans un processus de contrôle adapté et ne pas être assimilée mécaniquement au résultat d'un algorithme",
+      "who": null,
+      "when": null,
+      "quote": "La décision finale doit rester inscrite dans un processus de contrôle adapté et ne pas être assimilée mécaniquement au résultat d'un algorithme.",
+      "segment_ids": [
+        "S028",
+        "S029",
+        "S030"
+      ],
+      "start": 161.36,
+      "end": 171.47,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "D7",
+      "type": "decision",
+      "what": "Retenir que la SCBFT repose sur plusieurs composantes complémentaires",
+      "who": null,
+      "when": null,
+      "quote": "retenons que la SCB:FT repose sur plusieurs composantes complémentaires.",
+      "segment_ids": [
+        "S032"
+      ],
+      "start": 176.69,
+      "end": 182.77,
+      "chunk": 2,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    },
+    {
+      "id": "A1",
+      "type": "action",
+      "what": "Identifier le bénéficiaire effectif",
+      "who": null,
+      "when": null,
+      "quote": "l'identification du bénéficiaire effectif et l'évaluation du risque associé à la relation d'affaires.",
+      "segment_ids": [
+        "S034"
+      ],
+      "start": 188.86,
+      "end": 195.12,
+      "chunk": 2,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "term": "KPI",
+      "definition": "Key Performance Indicator : indicateur clé de performance.",
+      "category": "6. Données, indicateurs et Machine Learning",
+      "segment_ids": [
+        "S009"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Score de risque / risk score",
+      "definition": "Valeur calculée pour estimer ou classer un niveau de risque.",
+      "category": "4. Surveillance des transactions",
+      "segment_ids": [
+        "S008"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Faux positif / false positive",
+      "definition": "Alerte qui, après vérification, ne correspond pas au risque recherché.",
+      "category": "3. Filtrage et listes de surveillance",
+      "segment_ids": [
+        "S014"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Data Lineage",
+      "definition": "Traçabilité du parcours d’une donnée entre sa source et ses différentes utilisations.",
+      "category": "6. Données, indicateurs et Machine Learning",
+      "segment_ids": [
+        "S007"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Alerte",
+      "definition": "Signal généré par un contrôle ou un système de surveillance et nécessitant une évaluation.",
+      "category": "5. Investigation et traitement des alertes",
+      "segment_ids": [
+        "S010",
+        "S011",
+        "S013",
+        "S014",
+        "S016"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Scénario de détection",
+      "definition": "Ensemble de règles ou de critères conçu pour identifier un type de comportement à risque.",
+      "category": "4. Surveillance des transactions",
+      "segment_ids": [
+        "S020"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Données d’entraînement",
+      "definition": "Données utilisées pour entraîner un modèle de Machine Learning.",
+      "category": "6. Données, indicateurs et Machine Learning",
+      "segment_ids": [
+        "S024"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Machine Learning",
+      "definition": "Techniques permettant à un système d’apprendre des régularités à partir de données.",
+      "category": "6. Données, indicateurs et Machine Learning",
+      "segment_ids": [
+        "S023"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Explicabilité",
+      "definition": "Capacité à comprendre et à justifier les résultats d’un modèle.",
+      "category": "6. Données, indicateurs et Machine Learning",
+      "segment_ids": [
+        "S026"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Investigation",
+      "definition": "Analyse approfondie des éléments disponibles pour comprendre une alerte.",
+      "category": "5. Investigation et traitement des alertes",
+      "segment_ids": [
+        "S027"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Bénéficiaire effectif",
+      "definition": "Personne physique qui possède ou contrôle effectivement une entité, selon les critères légaux applicables.",
+      "category": "2. Connaissance du client et vigilance",
+      "segment_ids": [
+        "S034"
+      ],
+      "chunk": 2
+    },
+    {
+      "term": "Relation d’affaires",
+      "definition": "Relation professionnelle entre un client et un établissement assujetti, dans le cadre de ses activités.",
+      "category": "2. Connaissance du client et vigilance",
+      "segment_ids": [
+        "S034"
+      ],
+      "chunk": 2
+    }
+  ],
+  "rejected": [
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "Le nombre de dossiers en attente (backlog) est le troisième KPI.",
+        "segments": [
+          "S012"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "On peut également suivre le taux de faux positifs, le taux de conversion des alertes en investigation approfondie et le taux d'alerte dépassant les délais internes de traitement.",
+        "segments": [
+          "S013",
+          "S014"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "Ces indicateurs doivent être interprétés avec prudence : un taux élevé de clôture des alertes n'est pas nécessairement synonyme d'efficacité.",
+        "segments": [
+          "S015",
+          "S016"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "extract",
+      "chunk": 0,
+      "item": {
+        "type": "open_question",
+        "what": "Quel est le taux de clôture des alertes et comment cela influence-t-il l'efficacité ?",
+        "who": null,
+        "when": null,
+        "quote": "Un taux élevé de clôture des alertes n'est pas nécessairement synonyme d'efficacité.",
+        "segments": [
+          "S016 01:24"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 2,
+      "item": {
+        "type": "action",
+        "what": "Évaluer le risque associé à la relation d'affaires",
+        "who": null,
+        "when": null,
+        "quote": "l'identification du bénéficiaire effectif et l'évaluation du risque associé à la relation d'affaires.",
+        "segments": [
+          "S034 03:09"
+        ]
+      },
+      "reason": "doublon de A1"
+    }
+  ],
+  "status": "à valider",
+  "error": "",
+  "visited_nodes": [
+    "check_input",
+    "transcribe",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "write_minutes",
+    "done"
+  ],
+  "transitions": [
+    {
+      "from": "check_input",
+      "to": "transcribe",
+      "condition": "input_ok"
+    },
+    {
+      "from": "transcribe",
+      "to": "enrich",
+      "condition": "speech_found"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "write_minutes",
+      "condition": "all_passages_done"
+    },
+    {
+      "from": "write_minutes",
+      "to": "done",
+      "condition": "minutes_written"
+    }
+  ],
+  "timings": {
+    "asr_s": 20.4,
+    "llm_s": 39.18,
+    "llm_calls": 7
+  }
+}

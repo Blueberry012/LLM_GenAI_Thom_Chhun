@@ -1,0 +1,3079 @@
+{
+  "audio": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\audio\\lcbft_2.wav",
+  "duration_s": 197.19,
+  "elapsed_s": 48.0,
+  "rtf": 0.243,
+  "settings": {
+    "language": "fr",
+    "beam_size": 5,
+    "vad_filter": true,
+    "initial_prompt": null,
+    "hotwords": null,
+    "word_timestamps": true
+  },
+  "text": "C'est ici qu'intervient la notion de bénéficiaire effectif. Il s'agit selon les critères juridiques qui sont appliqués de là où des personnes physiques qui possèdent ou contrôlent effectivement une société, qu'elle soit d'une manière directe ou indirecte. Afin de mettre tout ça au clair, imaginons une société ou une entreprise commerciale qui est détenue par plusieurs holdings, et ces holdings-là sont établis dans différents pays. L'analyse du bénéficiaire effectif nécessite alors de remonter la chaîne de détention, de reconstituer les liens de contrôle et de vérifier que les informations recueillies sont cohérentes. Cette étape peut faire appel à des registres officiels, à des documents d'identification et à des outils de filtrage spécialisés. Un autre point. Un autre concept important est celui du PPE ou Personnes Politiquement Exposées. En anglais, on parle du PEP pour Politically Exposed Persons. Il s'agit de personnes exerçant ou ayant exercé certaines fonctions publiques importantes, ainsi que les conditions prévues par la réglementation de membres de leur famille ou de personnes qui leur sont étroitement associées. Le CPE. Le statut de PPE ne signifie pas qu'une personne a commis une infraction, mais il constitue un facteur de risque qui peut justifier des mesures de vigilance renforcées. Nous devons alors distinguer le Customer Due Diligence, souvent abrégé CDD, de l'Insent Due Diligence, ou EDD en anglais. Le premier désigne les diligences de connaissance et de vigilance appliquées aux clients, la seconde correspond à des mesures de vigilance renforcées lorsque le niveau de risque le justifie. Dans la pratique, ces informations ne sont pas toujours disponibles dans un seul système. Les données co-ICI peuvent être réparties entre un outil de gestion de la relation client, un référencier client, un système documentaire et une plateforme de conformité. Cette fragmentation, pose un problème de qualité des données. Un client peut être enregistré sous plusieurs identifiants, son adresse peut être obsolète ou son activité professionnelle ne peut pas être correctement renseignée. Il faut donc s'assurer que les données sont suffisamment complètes, exactes et à jour. Le processus de Co-ICI Refresh ou actualisation du Co-ICI permet de revoir périodiquement les informations relatives aux clients selon leur profil de risque et leur apparence. Enfin, les données coûtes inconnues sont aussi suffisamment forgées. Pour les données, il faut de tout faire, on peut aussi user les données utilisées à l'aide d'un agencement à succès. par exemple les sources de fonds utilisés dans un domaine de financement ou inc nineteen. Pour les données, il faut d'abord utiliser les données utilisées dans un domaine de financement ou inc allora, – Sous-titrage FR 2021",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.88,
+      "end": 6.12,
+      "text": "C'est ici qu'intervient la notion de bénéficiaire effectif.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "w": "C",
+          "start": 0.88,
+          "end": 1.14,
+          "p": 0.948
+        },
+        {
+          "w": "'est",
+          "start": 1.14,
+          "end": 1.38,
+          "p": 1.0
+        },
+        {
+          "w": "ici",
+          "start": 1.38,
+          "end": 2.26,
+          "p": 0.998
+        },
+        {
+          "w": "qu",
+          "start": 2.26,
+          "end": 2.54,
+          "p": 0.996
+        },
+        {
+          "w": "'intervient",
+          "start": 2.54,
+          "end": 3.72,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 3.72,
+          "end": 3.86,
+          "p": 1.0
+        },
+        {
+          "w": "notion",
+          "start": 3.86,
+          "end": 4.1,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 4.1,
+          "end": 4.72,
+          "p": 0.998
+        },
+        {
+          "w": "bénéficiaire",
+          "start": 4.72,
+          "end": 5.42,
+          "p": 0.99
+        },
+        {
+          "w": "effectif.",
+          "start": 5.42,
+          "end": 6.12,
+          "p": 0.99
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.3,
+      "end": 16.02,
+      "text": "Il s'agit selon les critères juridiques qui sont appliqués de là où des personnes physiques qui possèdent ou contrôlent effectivement une société,",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "w": "Il",
+          "start": 6.3,
+          "end": 6.82,
+          "p": 1.0
+        },
+        {
+          "w": "s",
+          "start": 6.82,
+          "end": 6.92,
+          "p": 1.0
+        },
+        {
+          "w": "'agit",
+          "start": 6.92,
+          "end": 7.12,
+          "p": 1.0
+        },
+        {
+          "w": "selon",
+          "start": 7.12,
+          "end": 7.44,
+          "p": 0.605
+        },
+        {
+          "w": "les",
+          "start": 7.44,
+          "end": 7.94,
+          "p": 1.0
+        },
+        {
+          "w": "critères",
+          "start": 7.94,
+          "end": 8.5,
+          "p": 1.0
+        },
+        {
+          "w": "juridiques",
+          "start": 8.5,
+          "end": 9.82,
+          "p": 0.997
+        },
+        {
+          "w": "qui",
+          "start": 9.82,
+          "end": 9.94,
+          "p": 0.993
+        },
+        {
+          "w": "sont",
+          "start": 9.94,
+          "end": 10.02,
+          "p": 1.0
+        },
+        {
+          "w": "appliqués",
+          "start": 10.02,
+          "end": 10.6,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 10.6,
+          "end": 11.78,
+          "p": 0.745
+        },
+        {
+          "w": "là",
+          "start": 11.78,
+          "end": 11.98,
+          "p": 0.767
+        },
+        {
+          "w": "où",
+          "start": 11.98,
+          "end": 12.22,
+          "p": 0.867
+        },
+        {
+          "w": "des",
+          "start": 12.22,
+          "end": 12.36,
+          "p": 0.997
+        },
+        {
+          "w": "personnes",
+          "start": 12.36,
+          "end": 12.68,
+          "p": 1.0
+        },
+        {
+          "w": "physiques",
+          "start": 12.68,
+          "end": 13.08,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 13.08,
+          "end": 13.24,
+          "p": 0.602
+        },
+        {
+          "w": "possèdent",
+          "start": 13.24,
+          "end": 13.74,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 13.74,
+          "end": 13.82,
+          "p": 1.0
+        },
+        {
+          "w": "contrôlent",
+          "start": 13.82,
+          "end": 14.36,
+          "p": 0.999
+        },
+        {
+          "w": "effectivement",
+          "start": 14.36,
+          "end": 14.78,
+          "p": 0.989
+        },
+        {
+          "w": "une",
+          "start": 14.78,
+          "end": 15.6,
+          "p": 1.0
+        },
+        {
+          "w": "société,",
+          "start": 15.6,
+          "end": 16.02,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 16.72,
+      "end": 19.2,
+      "text": "qu'elle soit d'une manière directe ou indirecte.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "w": "qu",
+          "start": 16.72,
+          "end": 16.98,
+          "p": 0.47
+        },
+        {
+          "w": "'elle",
+          "start": 16.98,
+          "end": 17.1,
+          "p": 0.839
+        },
+        {
+          "w": "soit",
+          "start": 17.1,
+          "end": 17.22,
+          "p": 0.999
+        },
+        {
+          "w": "d",
+          "start": 17.22,
+          "end": 17.38,
+          "p": 0.923
+        },
+        {
+          "w": "'une",
+          "start": 17.38,
+          "end": 17.4,
+          "p": 1.0
+        },
+        {
+          "w": "manière",
+          "start": 17.4,
+          "end": 17.56,
+          "p": 1.0
+        },
+        {
+          "w": "directe",
+          "start": 17.56,
+          "end": 18.24,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 18.24,
+          "end": 18.52,
+          "p": 1.0
+        },
+        {
+          "w": "indirecte.",
+          "start": 18.52,
+          "end": 19.2,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 19.88,
+      "end": 26.62,
+      "text": "Afin de mettre tout ça au clair, imaginons une société ou une entreprise commerciale qui est détenue par plusieurs holdings,",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "w": "Afin",
+          "start": 19.88,
+          "end": 20.4,
+          "p": 0.996
+        },
+        {
+          "w": "de",
+          "start": 20.4,
+          "end": 20.52,
+          "p": 1.0
+        },
+        {
+          "w": "mettre",
+          "start": 20.52,
+          "end": 20.76,
+          "p": 1.0
+        },
+        {
+          "w": "tout",
+          "start": 20.76,
+          "end": 20.98,
+          "p": 1.0
+        },
+        {
+          "w": "ça",
+          "start": 20.98,
+          "end": 21.22,
+          "p": 0.895
+        },
+        {
+          "w": "au",
+          "start": 21.22,
+          "end": 21.3,
+          "p": 0.999
+        },
+        {
+          "w": "clair,",
+          "start": 21.3,
+          "end": 21.54,
+          "p": 1.0
+        },
+        {
+          "w": "imaginons",
+          "start": 21.7,
+          "end": 22.32,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 22.32,
+          "end": 22.44,
+          "p": 1.0
+        },
+        {
+          "w": "société",
+          "start": 22.44,
+          "end": 22.74,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 22.74,
+          "end": 23.1,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 23.1,
+          "end": 23.2,
+          "p": 1.0
+        },
+        {
+          "w": "entreprise",
+          "start": 23.2,
+          "end": 23.82,
+          "p": 1.0
+        },
+        {
+          "w": "commerciale",
+          "start": 23.82,
+          "end": 24.9,
+          "p": 0.994
+        },
+        {
+          "w": "qui",
+          "start": 24.9,
+          "end": 25.02,
+          "p": 0.999
+        },
+        {
+          "w": "est",
+          "start": 25.02,
+          "end": 25.12,
+          "p": 1.0
+        },
+        {
+          "w": "détenue",
+          "start": 25.12,
+          "end": 25.62,
+          "p": 1.0
+        },
+        {
+          "w": "par",
+          "start": 25.62,
+          "end": 25.78,
+          "p": 1.0
+        },
+        {
+          "w": "plusieurs",
+          "start": 25.78,
+          "end": 26.08,
+          "p": 1.0
+        },
+        {
+          "w": "holdings,",
+          "start": 26.08,
+          "end": 26.62,
+          "p": 0.971
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 26.62,
+      "end": 31.86,
+      "text": "et ces holdings-là sont établis dans différents pays.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "et",
+          "start": 26.62,
+          "end": 27.4,
+          "p": 0.794
+        },
+        {
+          "w": "ces",
+          "start": 27.4,
+          "end": 27.78,
+          "p": 0.991
+        },
+        {
+          "w": "holdings",
+          "start": 27.78,
+          "end": 28.28,
+          "p": 0.975
+        },
+        {
+          "w": "-là",
+          "start": 28.28,
+          "end": 28.46,
+          "p": 0.655
+        },
+        {
+          "w": "sont",
+          "start": 28.46,
+          "end": 29.38,
+          "p": 0.907
+        },
+        {
+          "w": "établis",
+          "start": 29.38,
+          "end": 30.5,
+          "p": 0.999
+        },
+        {
+          "w": "dans",
+          "start": 30.5,
+          "end": 30.7,
+          "p": 1.0
+        },
+        {
+          "w": "différents",
+          "start": 30.7,
+          "end": 31.52,
+          "p": 1.0
+        },
+        {
+          "w": "pays.",
+          "start": 31.52,
+          "end": 31.86,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 32.82,
+      "end": 37.98,
+      "text": "L'analyse du bénéficiaire effectif nécessite alors de remonter la chaîne de détention,",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "L",
+          "start": 32.82,
+          "end": 33.18,
+          "p": 1.0
+        },
+        {
+          "w": "'analyse",
+          "start": 33.18,
+          "end": 33.66,
+          "p": 1.0
+        },
+        {
+          "w": "du",
+          "start": 33.66,
+          "end": 33.76,
+          "p": 1.0
+        },
+        {
+          "w": "bénéficiaire",
+          "start": 33.76,
+          "end": 34.32,
+          "p": 1.0
+        },
+        {
+          "w": "effectif",
+          "start": 34.32,
+          "end": 34.86,
+          "p": 0.991
+        },
+        {
+          "w": "nécessite",
+          "start": 34.86,
+          "end": 35.88,
+          "p": 1.0
+        },
+        {
+          "w": "alors",
+          "start": 35.88,
+          "end": 36.1,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 36.1,
+          "end": 36.42,
+          "p": 1.0
+        },
+        {
+          "w": "remonter",
+          "start": 36.42,
+          "end": 36.98,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 36.98,
+          "end": 37.2,
+          "p": 1.0
+        },
+        {
+          "w": "chaîne",
+          "start": 37.2,
+          "end": 37.44,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 37.44,
+          "end": 37.6,
+          "p": 1.0
+        },
+        {
+          "w": "détention,",
+          "start": 37.6,
+          "end": 37.98,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 38.24,
+      "end": 44.54,
+      "text": "de reconstituer les liens de contrôle et de vérifier que les informations recueillies sont cohérentes.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "de",
+          "start": 38.24,
+          "end": 38.88,
+          "p": 1.0
+        },
+        {
+          "w": "reconstituer",
+          "start": 38.88,
+          "end": 39.68,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 39.68,
+          "end": 39.84,
+          "p": 1.0
+        },
+        {
+          "w": "liens",
+          "start": 39.84,
+          "end": 40.14,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 40.14,
+          "end": 40.5,
+          "p": 1.0
+        },
+        {
+          "w": "contrôle",
+          "start": 40.5,
+          "end": 40.94,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 40.94,
+          "end": 41.28,
+          "p": 0.995
+        },
+        {
+          "w": "de",
+          "start": 41.28,
+          "end": 41.44,
+          "p": 1.0
+        },
+        {
+          "w": "vérifier",
+          "start": 41.44,
+          "end": 41.88,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 41.88,
+          "end": 42.06,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 42.06,
+          "end": 42.18,
+          "p": 1.0
+        },
+        {
+          "w": "informations",
+          "start": 42.18,
+          "end": 42.52,
+          "p": 1.0
+        },
+        {
+          "w": "recueillies",
+          "start": 42.52,
+          "end": 43.34,
+          "p": 1.0
+        },
+        {
+          "w": "sont",
+          "start": 43.34,
+          "end": 43.88,
+          "p": 1.0
+        },
+        {
+          "w": "cohérentes.",
+          "start": 43.88,
+          "end": 44.54,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 45.62,
+      "end": 54.46,
+      "text": "Cette étape peut faire appel à des registres officiels, à des documents d'identification et à des outils de filtrage spécialisés.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Cette",
+          "start": 45.62,
+          "end": 45.98,
+          "p": 1.0
+        },
+        {
+          "w": "étape",
+          "start": 45.98,
+          "end": 46.52,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 46.52,
+          "end": 47.28,
+          "p": 0.765
+        },
+        {
+          "w": "faire",
+          "start": 47.28,
+          "end": 47.6,
+          "p": 1.0
+        },
+        {
+          "w": "appel",
+          "start": 47.6,
+          "end": 47.86,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 47.86,
+          "end": 48.08,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 48.08,
+          "end": 48.24,
+          "p": 1.0
+        },
+        {
+          "w": "registres",
+          "start": 48.24,
+          "end": 48.74,
+          "p": 0.999
+        },
+        {
+          "w": "officiels,",
+          "start": 48.74,
+          "end": 49.32,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 49.46,
+          "end": 49.74,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 49.74,
+          "end": 49.92,
+          "p": 1.0
+        },
+        {
+          "w": "documents",
+          "start": 49.92,
+          "end": 50.26,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 50.26,
+          "end": 50.5,
+          "p": 1.0
+        },
+        {
+          "w": "'identification",
+          "start": 50.5,
+          "end": 51.06,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 51.06,
+          "end": 51.56,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 51.56,
+          "end": 51.7,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 51.7,
+          "end": 51.88,
+          "p": 1.0
+        },
+        {
+          "w": "outils",
+          "start": 51.88,
+          "end": 52.26,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 52.26,
+          "end": 52.4,
+          "p": 1.0
+        },
+        {
+          "w": "filtrage",
+          "start": 52.4,
+          "end": 53.36,
+          "p": 0.995
+        },
+        {
+          "w": "spécialisés.",
+          "start": 53.36,
+          "end": 54.46,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 55.08,
+      "end": 56.38,
+      "text": "Un autre point.",
+      "avg_logprob": -0.114,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Un",
+          "start": 55.08,
+          "end": 55.8,
+          "p": 0.88
+        },
+        {
+          "w": "autre",
+          "start": 55.8,
+          "end": 56.08,
+          "p": 1.0
+        },
+        {
+          "w": "point.",
+          "start": 56.08,
+          "end": 56.38,
+          "p": 0.218
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 56.62,
+      "end": 61.7,
+      "text": "Un autre concept important est celui du PPE ou Personnes Politiquement Exposées.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.035,
+      "words": [
+        {
+          "w": "Un",
+          "start": 56.62,
+          "end": 56.74,
+          "p": 0.041
+        },
+        {
+          "w": "autre",
+          "start": 56.74,
+          "end": 56.74,
+          "p": 0.408
+        },
+        {
+          "w": "concept",
+          "start": 56.74,
+          "end": 56.74,
+          "p": 0.977
+        },
+        {
+          "w": "important",
+          "start": 56.74,
+          "end": 57.32,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 57.32,
+          "end": 57.74,
+          "p": 1.0
+        },
+        {
+          "w": "celui",
+          "start": 57.74,
+          "end": 58.02,
+          "p": 1.0
+        },
+        {
+          "w": "du",
+          "start": 58.02,
+          "end": 58.38,
+          "p": 0.999
+        },
+        {
+          "w": "PPE",
+          "start": 58.38,
+          "end": 58.82,
+          "p": 0.997
+        },
+        {
+          "w": "ou",
+          "start": 58.82,
+          "end": 59.52,
+          "p": 0.872
+        },
+        {
+          "w": "Personnes",
+          "start": 59.52,
+          "end": 60.48,
+          "p": 0.544
+        },
+        {
+          "w": "Politiquement",
+          "start": 60.48,
+          "end": 60.94,
+          "p": 0.975
+        },
+        {
+          "w": "Exposées.",
+          "start": 60.94,
+          "end": 61.7,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 61.78,
+      "end": 67.82,
+      "text": "En anglais, on parle du PEP pour Politically Exposed Persons.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.035,
+      "words": [
+        {
+          "w": "En",
+          "start": 61.78,
+          "end": 62.32,
+          "p": 0.999
+        },
+        {
+          "w": "anglais,",
+          "start": 62.32,
+          "end": 62.68,
+          "p": 1.0
+        },
+        {
+          "w": "on",
+          "start": 62.7,
+          "end": 62.86,
+          "p": 1.0
+        },
+        {
+          "w": "parle",
+          "start": 62.86,
+          "end": 63.18,
+          "p": 1.0
+        },
+        {
+          "w": "du",
+          "start": 63.18,
+          "end": 63.4,
+          "p": 0.999
+        },
+        {
+          "w": "PEP",
+          "start": 63.4,
+          "end": 65.18,
+          "p": 0.997
+        },
+        {
+          "w": "pour",
+          "start": 65.18,
+          "end": 65.82,
+          "p": 0.99
+        },
+        {
+          "w": "Politically",
+          "start": 65.82,
+          "end": 66.62,
+          "p": 0.99
+        },
+        {
+          "w": "Exposed",
+          "start": 66.62,
+          "end": 67.34,
+          "p": 0.999
+        },
+        {
+          "w": "Persons.",
+          "start": 67.34,
+          "end": 67.82,
+          "p": 0.701
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 68.22,
+      "end": 73.92,
+      "text": "Il s'agit de personnes exerçant ou ayant exercé certaines fonctions publiques importantes,",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.035,
+      "words": [
+        {
+          "w": "Il",
+          "start": 68.22,
+          "end": 68.6,
+          "p": 1.0
+        },
+        {
+          "w": "s",
+          "start": 68.6,
+          "end": 68.7,
+          "p": 1.0
+        },
+        {
+          "w": "'agit",
+          "start": 68.7,
+          "end": 68.86,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 68.86,
+          "end": 69.02,
+          "p": 1.0
+        },
+        {
+          "w": "personnes",
+          "start": 69.02,
+          "end": 69.36,
+          "p": 1.0
+        },
+        {
+          "w": "exerçant",
+          "start": 69.36,
+          "end": 70.0,
+          "p": 0.984
+        },
+        {
+          "w": "ou",
+          "start": 70.0,
+          "end": 70.2,
+          "p": 1.0
+        },
+        {
+          "w": "ayant",
+          "start": 70.2,
+          "end": 70.48,
+          "p": 1.0
+        },
+        {
+          "w": "exercé",
+          "start": 70.48,
+          "end": 71.18,
+          "p": 0.995
+        },
+        {
+          "w": "certaines",
+          "start": 71.18,
+          "end": 71.96,
+          "p": 1.0
+        },
+        {
+          "w": "fonctions",
+          "start": 71.96,
+          "end": 72.48,
+          "p": 0.999
+        },
+        {
+          "w": "publiques",
+          "start": 72.48,
+          "end": 73.5,
+          "p": 1.0
+        },
+        {
+          "w": "importantes,",
+          "start": 73.5,
+          "end": 73.92,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 74.44,
+      "end": 84.64,
+      "text": "ainsi que les conditions prévues par la réglementation de membres de leur famille ou de personnes qui leur sont étroitement associées.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.035,
+      "words": [
+        {
+          "w": "ainsi",
+          "start": 74.44,
+          "end": 74.82,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 74.82,
+          "end": 75.1,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 75.1,
+          "end": 75.42,
+          "p": 0.989
+        },
+        {
+          "w": "conditions",
+          "start": 75.42,
+          "end": 75.76,
+          "p": 1.0
+        },
+        {
+          "w": "prévues",
+          "start": 75.76,
+          "end": 76.4,
+          "p": 1.0
+        },
+        {
+          "w": "par",
+          "start": 76.4,
+          "end": 76.62,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 76.62,
+          "end": 77.26,
+          "p": 1.0
+        },
+        {
+          "w": "réglementation",
+          "start": 77.26,
+          "end": 77.92,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 77.92,
+          "end": 78.3,
+          "p": 0.991
+        },
+        {
+          "w": "membres",
+          "start": 78.3,
+          "end": 79.1,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 79.1,
+          "end": 79.22,
+          "p": 1.0
+        },
+        {
+          "w": "leur",
+          "start": 79.22,
+          "end": 79.38,
+          "p": 0.984
+        },
+        {
+          "w": "famille",
+          "start": 79.38,
+          "end": 79.68,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 79.68,
+          "end": 79.94,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 79.94,
+          "end": 80.02,
+          "p": 0.999
+        },
+        {
+          "w": "personnes",
+          "start": 80.02,
+          "end": 80.4,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 80.4,
+          "end": 80.68,
+          "p": 1.0
+        },
+        {
+          "w": "leur",
+          "start": 80.68,
+          "end": 80.86,
+          "p": 0.998
+        },
+        {
+          "w": "sont",
+          "start": 80.86,
+          "end": 82.56,
+          "p": 1.0
+        },
+        {
+          "w": "étroitement",
+          "start": 82.56,
+          "end": 83.48,
+          "p": 1.0
+        },
+        {
+          "w": "associées.",
+          "start": 83.48,
+          "end": 84.64,
+          "p": 0.993
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 85.68,
+      "end": 86.6,
+      "text": "Le CPE.",
+      "avg_logprob": -0.185,
+      "no_speech_prob": 0.035,
+      "words": [
+        {
+          "w": "Le",
+          "start": 85.68,
+          "end": 86.44,
+          "p": 0.913
+        },
+        {
+          "w": "CPE.",
+          "start": 86.44,
+          "end": 86.6,
+          "p": 0.214
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 86.6,
+      "end": 90.72,
+      "text": "Le statut de PPE ne signifie pas qu'une personne a commis une infraction,",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.022,
+      "words": [
+        {
+          "w": "Le",
+          "start": 86.6,
+          "end": 86.64,
+          "p": 0.412
+        },
+        {
+          "w": "statut",
+          "start": 86.64,
+          "end": 86.74,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 86.74,
+          "end": 87.1,
+          "p": 0.997
+        },
+        {
+          "w": "PPE",
+          "start": 87.1,
+          "end": 87.66,
+          "p": 0.993
+        },
+        {
+          "w": "ne",
+          "start": 87.66,
+          "end": 88.04,
+          "p": 0.995
+        },
+        {
+          "w": "signifie",
+          "start": 88.04,
+          "end": 88.46,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 88.46,
+          "end": 88.78,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 88.78,
+          "end": 89.18,
+          "p": 1.0
+        },
+        {
+          "w": "'une",
+          "start": 89.18,
+          "end": 89.26,
+          "p": 1.0
+        },
+        {
+          "w": "personne",
+          "start": 89.26,
+          "end": 89.64,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 89.64,
+          "end": 89.84,
+          "p": 1.0
+        },
+        {
+          "w": "commis",
+          "start": 89.84,
+          "end": 90.12,
+          "p": 0.997
+        },
+        {
+          "w": "une",
+          "start": 90.12,
+          "end": 90.24,
+          "p": 1.0
+        },
+        {
+          "w": "infraction,",
+          "start": 90.24,
+          "end": 90.72,
+          "p": 0.996
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 91.29,
+      "end": 97.68,
+      "text": "mais il constitue un facteur de risque qui peut justifier des mesures de vigilance renforcées.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.022,
+      "words": [
+        {
+          "w": "mais",
+          "start": 91.29,
+          "end": 91.64,
+          "p": 1.0
+        },
+        {
+          "w": "il",
+          "start": 91.64,
+          "end": 91.76,
+          "p": 0.997
+        },
+        {
+          "w": "constitue",
+          "start": 91.76,
+          "end": 92.28,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 92.28,
+          "end": 92.44,
+          "p": 1.0
+        },
+        {
+          "w": "facteur",
+          "start": 92.44,
+          "end": 93.02,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 93.02,
+          "end": 93.34,
+          "p": 1.0
+        },
+        {
+          "w": "risque",
+          "start": 93.34,
+          "end": 93.58,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 93.58,
+          "end": 93.8,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 93.8,
+          "end": 93.98,
+          "p": 1.0
+        },
+        {
+          "w": "justifier",
+          "start": 93.98,
+          "end": 94.92,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 94.92,
+          "end": 95.6,
+          "p": 1.0
+        },
+        {
+          "w": "mesures",
+          "start": 95.6,
+          "end": 95.9,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 95.9,
+          "end": 96.12,
+          "p": 1.0
+        },
+        {
+          "w": "vigilance",
+          "start": 96.12,
+          "end": 96.68,
+          "p": 1.0
+        },
+        {
+          "w": "renforcées.",
+          "start": 96.68,
+          "end": 97.68,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 98.37,
+      "end": 105.88,
+      "text": "Nous devons alors distinguer le Customer Due Diligence, souvent abrégé CDD,",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.022,
+      "words": [
+        {
+          "w": "Nous",
+          "start": 98.37,
+          "end": 98.72,
+          "p": 0.999
+        },
+        {
+          "w": "devons",
+          "start": 98.72,
+          "end": 99.04,
+          "p": 0.999
+        },
+        {
+          "w": "alors",
+          "start": 99.04,
+          "end": 99.26,
+          "p": 0.997
+        },
+        {
+          "w": "distinguer",
+          "start": 99.26,
+          "end": 101.66,
+          "p": 0.998
+        },
+        {
+          "w": "le",
+          "start": 101.66,
+          "end": 102.26,
+          "p": 0.999
+        },
+        {
+          "w": "Customer",
+          "start": 102.26,
+          "end": 102.6,
+          "p": 0.976
+        },
+        {
+          "w": "Due",
+          "start": 102.6,
+          "end": 103.0,
+          "p": 0.949
+        },
+        {
+          "w": "Diligence,",
+          "start": 103.0,
+          "end": 103.92,
+          "p": 0.992
+        },
+        {
+          "w": "souvent",
+          "start": 104.1,
+          "end": 104.52,
+          "p": 1.0
+        },
+        {
+          "w": "abrégé",
+          "start": 104.52,
+          "end": 105.22,
+          "p": 0.999
+        },
+        {
+          "w": "CDD,",
+          "start": 105.22,
+          "end": 105.88,
+          "p": 0.996
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 105.96,
+      "end": 110.88,
+      "text": "de l'Insent Due Diligence, ou EDD en anglais.",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.022,
+      "words": [
+        {
+          "w": "de",
+          "start": 105.96,
+          "end": 106.88,
+          "p": 0.998
+        },
+        {
+          "w": "l",
+          "start": 106.88,
+          "end": 107.06,
+          "p": 0.997
+        },
+        {
+          "w": "'Insent",
+          "start": 107.06,
+          "end": 107.84,
+          "p": 0.542
+        },
+        {
+          "w": "Due",
+          "start": 107.84,
+          "end": 108.1,
+          "p": 0.992
+        },
+        {
+          "w": "Diligence,",
+          "start": 108.1,
+          "end": 108.94,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 108.98,
+          "end": 109.22,
+          "p": 0.999
+        },
+        {
+          "w": "EDD",
+          "start": 109.22,
+          "end": 110.24,
+          "p": 0.997
+        },
+        {
+          "w": "en",
+          "start": 110.24,
+          "end": 110.56,
+          "p": 0.995
+        },
+        {
+          "w": "anglais.",
+          "start": 110.56,
+          "end": 110.88,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 111.46,
+      "end": 116.58,
+      "text": "Le premier désigne les diligences de connaissance et de vigilance appliquées aux clients,",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.022,
+      "words": [
+        {
+          "w": "Le",
+          "start": 111.46,
+          "end": 112.16,
+          "p": 0.997
+        },
+        {
+          "w": "premier",
+          "start": 112.16,
+          "end": 112.5,
+          "p": 0.998
+        },
+        {
+          "w": "désigne",
+          "start": 112.5,
+          "end": 113.08,
+          "p": 0.998
+        },
+        {
+          "w": "les",
+          "start": 113.08,
+          "end": 113.24,
+          "p": 0.857
+        },
+        {
+          "w": "diligences",
+          "start": 113.24,
+          "end": 114.02,
+          "p": 0.968
+        },
+        {
+          "w": "de",
+          "start": 114.02,
+          "end": 114.2,
+          "p": 1.0
+        },
+        {
+          "w": "connaissance",
+          "start": 114.2,
+          "end": 114.68,
+          "p": 0.88
+        },
+        {
+          "w": "et",
+          "start": 114.68,
+          "end": 115.1,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 115.1,
+          "end": 115.24,
+          "p": 1.0
+        },
+        {
+          "w": "vigilance",
+          "start": 115.24,
+          "end": 115.78,
+          "p": 1.0
+        },
+        {
+          "w": "appliquées",
+          "start": 115.78,
+          "end": 116.26,
+          "p": 0.994
+        },
+        {
+          "w": "aux",
+          "start": 116.26,
+          "end": 116.4,
+          "p": 0.789
+        },
+        {
+          "w": "clients,",
+          "start": 116.4,
+          "end": 116.58,
+          "p": 0.81
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 116.6,
+      "end": 123.8,
+      "text": "la seconde correspond à des mesures de vigilance renforcées lorsque le niveau de risque le justifie.",
+      "avg_logprob": -0.263,
+      "no_speech_prob": 0.013,
+      "words": [
+        {
+          "w": "la",
+          "start": 116.6,
+          "end": 116.86,
+          "p": 0.02
+        },
+        {
+          "w": "seconde",
+          "start": 116.86,
+          "end": 118.04,
+          "p": 0.989
+        },
+        {
+          "w": "correspond",
+          "start": 118.04,
+          "end": 118.3,
+          "p": 0.976
+        },
+        {
+          "w": "à",
+          "start": 118.3,
+          "end": 118.74,
+          "p": 0.994
+        },
+        {
+          "w": "des",
+          "start": 118.74,
+          "end": 118.88,
+          "p": 0.999
+        },
+        {
+          "w": "mesures",
+          "start": 118.88,
+          "end": 119.26,
+          "p": 0.997
+        },
+        {
+          "w": "de",
+          "start": 119.26,
+          "end": 119.62,
+          "p": 0.987
+        },
+        {
+          "w": "vigilance",
+          "start": 119.62,
+          "end": 120.12,
+          "p": 0.994
+        },
+        {
+          "w": "renforcées",
+          "start": 120.12,
+          "end": 120.7,
+          "p": 0.789
+        },
+        {
+          "w": "lorsque",
+          "start": 120.7,
+          "end": 120.96,
+          "p": 0.99
+        },
+        {
+          "w": "le",
+          "start": 120.96,
+          "end": 121.2,
+          "p": 0.997
+        },
+        {
+          "w": "niveau",
+          "start": 121.2,
+          "end": 121.48,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 121.48,
+          "end": 121.6,
+          "p": 0.997
+        },
+        {
+          "w": "risque",
+          "start": 121.6,
+          "end": 121.92,
+          "p": 0.966
+        },
+        {
+          "w": "le",
+          "start": 121.92,
+          "end": 122.74,
+          "p": 0.977
+        },
+        {
+          "w": "justifie.",
+          "start": 122.74,
+          "end": 123.8,
+          "p": 0.985
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 124.92,
+      "end": 131.0,
+      "text": "Dans la pratique, ces informations ne sont pas toujours disponibles dans un seul système.",
+      "avg_logprob": -0.263,
+      "no_speech_prob": 0.013,
+      "words": [
+        {
+          "w": "Dans",
+          "start": 124.92,
+          "end": 125.56,
+          "p": 0.984
+        },
+        {
+          "w": "la",
+          "start": 125.56,
+          "end": 125.72,
+          "p": 0.999
+        },
+        {
+          "w": "pratique,",
+          "start": 125.72,
+          "end": 126.06,
+          "p": 1.0
+        },
+        {
+          "w": "ces",
+          "start": 126.32,
+          "end": 126.32,
+          "p": 0.997
+        },
+        {
+          "w": "informations",
+          "start": 126.32,
+          "end": 127.62,
+          "p": 0.994
+        },
+        {
+          "w": "ne",
+          "start": 127.62,
+          "end": 128.36,
+          "p": 0.97
+        },
+        {
+          "w": "sont",
+          "start": 128.36,
+          "end": 129.08,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 129.08,
+          "end": 129.26,
+          "p": 0.999
+        },
+        {
+          "w": "toujours",
+          "start": 129.26,
+          "end": 129.48,
+          "p": 0.998
+        },
+        {
+          "w": "disponibles",
+          "start": 129.48,
+          "end": 130.12,
+          "p": 0.998
+        },
+        {
+          "w": "dans",
+          "start": 130.12,
+          "end": 130.34,
+          "p": 0.999
+        },
+        {
+          "w": "un",
+          "start": 130.34,
+          "end": 130.48,
+          "p": 1.0
+        },
+        {
+          "w": "seul",
+          "start": 130.48,
+          "end": 130.68,
+          "p": 0.999
+        },
+        {
+          "w": "système.",
+          "start": 130.68,
+          "end": 131.0,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 131.52,
+      "end": 137.94,
+      "text": "Les données co-ICI peuvent être réparties entre un outil de gestion de la relation client,",
+      "avg_logprob": -0.263,
+      "no_speech_prob": 0.013,
+      "words": [
+        {
+          "w": "Les",
+          "start": 131.52,
+          "end": 131.84,
+          "p": 0.993
+        },
+        {
+          "w": "données",
+          "start": 131.84,
+          "end": 132.16,
+          "p": 0.998
+        },
+        {
+          "w": "co",
+          "start": 132.16,
+          "end": 132.76,
+          "p": 0.575
+        },
+        {
+          "w": "-ICI",
+          "start": 132.76,
+          "end": 133.14,
+          "p": 0.358
+        },
+        {
+          "w": "peuvent",
+          "start": 133.14,
+          "end": 134.6,
+          "p": 0.995
+        },
+        {
+          "w": "être",
+          "start": 134.6,
+          "end": 134.86,
+          "p": 0.999
+        },
+        {
+          "w": "réparties",
+          "start": 134.86,
+          "end": 135.48,
+          "p": 0.997
+        },
+        {
+          "w": "entre",
+          "start": 135.48,
+          "end": 135.68,
+          "p": 0.998
+        },
+        {
+          "w": "un",
+          "start": 135.68,
+          "end": 135.9,
+          "p": 0.999
+        },
+        {
+          "w": "outil",
+          "start": 135.9,
+          "end": 136.26,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 136.26,
+          "end": 136.36,
+          "p": 1.0
+        },
+        {
+          "w": "gestion",
+          "start": 136.36,
+          "end": 136.82,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 136.82,
+          "end": 137.18,
+          "p": 0.697
+        },
+        {
+          "w": "la",
+          "start": 137.18,
+          "end": 137.32,
+          "p": 1.0
+        },
+        {
+          "w": "relation",
+          "start": 137.32,
+          "end": 137.66,
+          "p": 1.0
+        },
+        {
+          "w": "client,",
+          "start": 137.66,
+          "end": 137.94,
+          "p": 0.991
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 138.26,
+      "end": 143.88,
+      "text": "un référencier client, un système documentaire et une plateforme de conformité.",
+      "avg_logprob": -0.263,
+      "no_speech_prob": 0.013,
+      "words": [
+        {
+          "w": "un",
+          "start": 138.26,
+          "end": 138.46,
+          "p": 1.0
+        },
+        {
+          "w": "référencier",
+          "start": 138.46,
+          "end": 139.02,
+          "p": 0.951
+        },
+        {
+          "w": "client,",
+          "start": 139.02,
+          "end": 139.24,
+          "p": 0.999
+        },
+        {
+          "w": "un",
+          "start": 139.56,
+          "end": 139.76,
+          "p": 1.0
+        },
+        {
+          "w": "système",
+          "start": 139.76,
+          "end": 140.04,
+          "p": 1.0
+        },
+        {
+          "w": "documentaire",
+          "start": 140.04,
+          "end": 140.88,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 140.88,
+          "end": 141.3,
+          "p": 0.978
+        },
+        {
+          "w": "une",
+          "start": 141.3,
+          "end": 141.46,
+          "p": 1.0
+        },
+        {
+          "w": "plateforme",
+          "start": 141.46,
+          "end": 142.44,
+          "p": 0.991
+        },
+        {
+          "w": "de",
+          "start": 142.44,
+          "end": 142.78,
+          "p": 1.0
+        },
+        {
+          "w": "conformité.",
+          "start": 142.78,
+          "end": 143.88,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 144.88,
+      "end": 146.1,
+      "text": "Cette fragmentation,",
+      "avg_logprob": -0.263,
+      "no_speech_prob": 0.013,
+      "words": [
+        {
+          "w": "Cette",
+          "start": 144.88,
+          "end": 145.52,
+          "p": 0.98
+        },
+        {
+          "w": "fragmentation,",
+          "start": 145.52,
+          "end": 146.1,
+          "p": 0.997
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 146.1,
+      "end": 148.08,
+      "text": "pose un problème de qualité des données.",
+      "avg_logprob": -0.213,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "pose",
+          "start": 146.1,
+          "end": 146.46,
+          "p": 0.277
+        },
+        {
+          "w": "un",
+          "start": 146.46,
+          "end": 146.78,
+          "p": 0.999
+        },
+        {
+          "w": "problème",
+          "start": 146.78,
+          "end": 147.08,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 147.08,
+          "end": 147.26,
+          "p": 0.999
+        },
+        {
+          "w": "qualité",
+          "start": 147.26,
+          "end": 147.54,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 147.54,
+          "end": 147.84,
+          "p": 0.916
+        },
+        {
+          "w": "données.",
+          "start": 147.84,
+          "end": 148.08,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 148.24,
+      "end": 154.52,
+      "text": "Un client peut être enregistré sous plusieurs identifiants, son adresse peut être obsolète ou son activité professionnelle",
+      "avg_logprob": -0.213,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Un",
+          "start": 148.24,
+          "end": 148.8,
+          "p": 0.996
+        },
+        {
+          "w": "client",
+          "start": 148.8,
+          "end": 149.2,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 149.2,
+          "end": 149.38,
+          "p": 0.999
+        },
+        {
+          "w": "être",
+          "start": 149.38,
+          "end": 149.66,
+          "p": 0.993
+        },
+        {
+          "w": "enregistré",
+          "start": 149.66,
+          "end": 150.26,
+          "p": 0.999
+        },
+        {
+          "w": "sous",
+          "start": 150.26,
+          "end": 150.44,
+          "p": 0.998
+        },
+        {
+          "w": "plusieurs",
+          "start": 150.44,
+          "end": 150.8,
+          "p": 1.0
+        },
+        {
+          "w": "identifiants,",
+          "start": 150.8,
+          "end": 151.58,
+          "p": 0.997
+        },
+        {
+          "w": "son",
+          "start": 151.7,
+          "end": 152.02,
+          "p": 0.998
+        },
+        {
+          "w": "adresse",
+          "start": 152.02,
+          "end": 152.48,
+          "p": 0.999
+        },
+        {
+          "w": "peut",
+          "start": 152.48,
+          "end": 152.62,
+          "p": 0.996
+        },
+        {
+          "w": "être",
+          "start": 152.62,
+          "end": 152.84,
+          "p": 0.997
+        },
+        {
+          "w": "obsolète",
+          "start": 152.84,
+          "end": 153.38,
+          "p": 0.999
+        },
+        {
+          "w": "ou",
+          "start": 153.38,
+          "end": 153.6,
+          "p": 0.952
+        },
+        {
+          "w": "son",
+          "start": 153.6,
+          "end": 153.76,
+          "p": 0.999
+        },
+        {
+          "w": "activité",
+          "start": 153.76,
+          "end": 154.24,
+          "p": 0.999
+        },
+        {
+          "w": "professionnelle",
+          "start": 154.24,
+          "end": 154.52,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 155.06,
+      "end": 158.2,
+      "text": "ne peut pas être correctement renseignée.",
+      "avg_logprob": -0.213,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "ne",
+          "start": 155.06,
+          "end": 155.62,
+          "p": 0.997
+        },
+        {
+          "w": "peut",
+          "start": 155.62,
+          "end": 155.8,
+          "p": 0.999
+        },
+        {
+          "w": "pas",
+          "start": 155.8,
+          "end": 156.0,
+          "p": 0.998
+        },
+        {
+          "w": "être",
+          "start": 156.0,
+          "end": 156.2,
+          "p": 0.994
+        },
+        {
+          "w": "correctement",
+          "start": 156.2,
+          "end": 157.68,
+          "p": 0.999
+        },
+        {
+          "w": "renseignée.",
+          "start": 157.68,
+          "end": 158.2,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 158.74,
+      "end": 163.44,
+      "text": "Il faut donc s'assurer que les données sont suffisamment complètes, exactes et à jour.",
+      "avg_logprob": -0.213,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Il",
+          "start": 158.74,
+          "end": 159.3,
+          "p": 0.999
+        },
+        {
+          "w": "faut",
+          "start": 159.3,
+          "end": 159.48,
+          "p": 1.0
+        },
+        {
+          "w": "donc",
+          "start": 159.48,
+          "end": 159.68,
+          "p": 0.996
+        },
+        {
+          "w": "s",
+          "start": 159.68,
+          "end": 159.86,
+          "p": 1.0
+        },
+        {
+          "w": "'assurer",
+          "start": 159.86,
+          "end": 160.14,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 160.14,
+          "end": 160.28,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 160.28,
+          "end": 160.42,
+          "p": 1.0
+        },
+        {
+          "w": "données",
+          "start": 160.42,
+          "end": 160.7,
+          "p": 1.0
+        },
+        {
+          "w": "sont",
+          "start": 160.7,
+          "end": 160.9,
+          "p": 0.996
+        },
+        {
+          "w": "suffisamment",
+          "start": 160.9,
+          "end": 161.7,
+          "p": 1.0
+        },
+        {
+          "w": "complètes,",
+          "start": 161.7,
+          "end": 162.2,
+          "p": 1.0
+        },
+        {
+          "w": "exactes",
+          "start": 162.36,
+          "end": 163.16,
+          "p": 0.999
+        },
+        {
+          "w": "et",
+          "start": 163.16,
+          "end": 163.18,
+          "p": 0.999
+        },
+        {
+          "w": "à",
+          "start": 163.18,
+          "end": 163.28,
+          "p": 0.998
+        },
+        {
+          "w": "jour.",
+          "start": 163.28,
+          "end": 163.44,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 164.58,
+      "end": 169.72,
+      "text": "Le processus de Co-ICI Refresh ou actualisation du Co-ICI",
+      "avg_logprob": -0.213,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Le",
+          "start": 164.58,
+          "end": 165.14,
+          "p": 0.998
+        },
+        {
+          "w": "processus",
+          "start": 165.14,
+          "end": 165.7,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 165.7,
+          "end": 165.9,
+          "p": 0.998
+        },
+        {
+          "w": "Co",
+          "start": 165.9,
+          "end": 166.46,
+          "p": 0.001
+        },
+        {
+          "w": "-ICI",
+          "start": 166.46,
+          "end": 166.74,
+          "p": 0.271
+        },
+        {
+          "w": "Refresh",
+          "start": 166.74,
+          "end": 167.18,
+          "p": 0.925
+        },
+        {
+          "w": "ou",
+          "start": 167.18,
+          "end": 167.4,
+          "p": 0.904
+        },
+        {
+          "w": "actualisation",
+          "start": 167.4,
+          "end": 168.16,
+          "p": 0.988
+        },
+        {
+          "w": "du",
+          "start": 168.16,
+          "end": 168.54,
+          "p": 0.999
+        },
+        {
+          "w": "Co",
+          "start": 168.54,
+          "end": 169.32,
+          "p": 0.99
+        },
+        {
+          "w": "-ICI",
+          "start": 169.32,
+          "end": 169.72,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 169.72,
+      "end": 175.84,
+      "text": "permet de revoir périodiquement les informations relatives aux clients selon leur profil de risque et leur",
+      "avg_logprob": -0.213,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "permet",
+          "start": 169.72,
+          "end": 170.42,
+          "p": 0.995
+        },
+        {
+          "w": "de",
+          "start": 170.42,
+          "end": 170.7,
+          "p": 1.0
+        },
+        {
+          "w": "revoir",
+          "start": 170.7,
+          "end": 171.04,
+          "p": 1.0
+        },
+        {
+          "w": "périodiquement",
+          "start": 171.04,
+          "end": 171.72,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 171.72,
+          "end": 171.92,
+          "p": 1.0
+        },
+        {
+          "w": "informations",
+          "start": 171.92,
+          "end": 172.18,
+          "p": 0.999
+        },
+        {
+          "w": "relatives",
+          "start": 172.18,
+          "end": 172.82,
+          "p": 0.998
+        },
+        {
+          "w": "aux",
+          "start": 172.82,
+          "end": 173.12,
+          "p": 0.878
+        },
+        {
+          "w": "clients",
+          "start": 173.12,
+          "end": 173.34,
+          "p": 1.0
+        },
+        {
+          "w": "selon",
+          "start": 173.34,
+          "end": 174.04,
+          "p": 0.952
+        },
+        {
+          "w": "leur",
+          "start": 174.04,
+          "end": 174.28,
+          "p": 0.763
+        },
+        {
+          "w": "profil",
+          "start": 174.28,
+          "end": 174.6,
+          "p": 0.728
+        },
+        {
+          "w": "de",
+          "start": 174.6,
+          "end": 174.74,
+          "p": 1.0
+        },
+        {
+          "w": "risque",
+          "start": 174.74,
+          "end": 174.98,
+          "p": 0.998
+        },
+        {
+          "w": "et",
+          "start": 174.98,
+          "end": 175.62,
+          "p": 0.998
+        },
+        {
+          "w": "leur",
+          "start": 175.62,
+          "end": 175.84,
+          "p": 0.875
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 179.64,
+      "end": 180.36,
+      "text": "apparence.",
+      "avg_logprob": -2.083,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "apparence.",
+          "start": 179.64,
+          "end": 180.36,
+          "p": 0.254
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 180.36,
+      "end": 185.78,
+      "text": "Enfin, les données coûtes inconnues sont aussi suffisamment forgées.",
+      "avg_logprob": -2.083,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Enfin,",
+          "start": 180.36,
+          "end": 180.78,
+          "p": 0.866
+        },
+        {
+          "w": "les",
+          "start": 182.22,
+          "end": 182.48,
+          "p": 0.001
+        },
+        {
+          "w": "données",
+          "start": 182.48,
+          "end": 182.66,
+          "p": 0.0
+        },
+        {
+          "w": "coûtes",
+          "start": 182.66,
+          "end": 183.5,
+          "p": 0.003
+        },
+        {
+          "w": "inconnues",
+          "start": 183.5,
+          "end": 184.12,
+          "p": 0.375
+        },
+        {
+          "w": "sont",
+          "start": 184.12,
+          "end": 185.24,
+          "p": 0.042
+        },
+        {
+          "w": "aussi",
+          "start": 185.24,
+          "end": 185.68,
+          "p": 0.012
+        },
+        {
+          "w": "suffisamment",
+          "start": 185.68,
+          "end": 185.78,
+          "p": 0.512
+        },
+        {
+          "w": "forgées.",
+          "start": 185.78,
+          "end": 185.78,
+          "p": 0.408
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 185.78,
+      "end": 186.22,
+      "text": "Pour les données, il faut de tout faire, on peut aussi user les données utilisées à l'aide d'un agencement à succès.",
+      "avg_logprob": -2.083,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Pour",
+          "start": 185.78,
+          "end": 185.78,
+          "p": 0.036
+        },
+        {
+          "w": "les",
+          "start": 185.78,
+          "end": 185.78,
+          "p": 0.058
+        },
+        {
+          "w": "données,",
+          "start": 185.78,
+          "end": 185.86,
+          "p": 0.097
+        },
+        {
+          "w": "il",
+          "start": 185.88,
+          "end": 185.96,
+          "p": 0.234
+        },
+        {
+          "w": "faut",
+          "start": 185.96,
+          "end": 185.96,
+          "p": 0.307
+        },
+        {
+          "w": "de",
+          "start": 185.96,
+          "end": 185.96,
+          "p": 0.005
+        },
+        {
+          "w": "tout",
+          "start": 185.96,
+          "end": 186.14,
+          "p": 0.024
+        },
+        {
+          "w": "faire,",
+          "start": 186.14,
+          "end": 186.14,
+          "p": 0.107
+        },
+        {
+          "w": "on",
+          "start": 186.14,
+          "end": 186.14,
+          "p": 0.009
+        },
+        {
+          "w": "peut",
+          "start": 186.14,
+          "end": 186.14,
+          "p": 0.249
+        },
+        {
+          "w": "aussi",
+          "start": 186.14,
+          "end": 186.14,
+          "p": 0.044
+        },
+        {
+          "w": "user",
+          "start": 186.14,
+          "end": 186.14,
+          "p": 0.0
+        },
+        {
+          "w": "les",
+          "start": 186.14,
+          "end": 186.14,
+          "p": 0.191
+        },
+        {
+          "w": "données",
+          "start": 186.14,
+          "end": 186.22,
+          "p": 0.538
+        },
+        {
+          "w": "utilisées",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.471
+        },
+        {
+          "w": "à",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.045
+        },
+        {
+          "w": "l",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.268
+        },
+        {
+          "w": "'aide",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.557
+        },
+        {
+          "w": "d",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.479
+        },
+        {
+          "w": "'un",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.64
+        },
+        {
+          "w": "agencement",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.389
+        },
+        {
+          "w": "à",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.012
+        },
+        {
+          "w": "succès.",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.495
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 186.22,
+      "end": 190.1,
+      "text": "par exemple les sources de fonds utilisés dans un domaine de financement ou inc nineteen.",
+      "avg_logprob": -2.083,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "par",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.03
+        },
+        {
+          "w": "exemple",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.958
+        },
+        {
+          "w": "les",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.136
+        },
+        {
+          "w": "sources",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.002
+        },
+        {
+          "w": "de",
+          "start": 186.22,
+          "end": 186.22,
+          "p": 0.668
+        },
+        {
+          "w": "fonds",
+          "start": 186.22,
+          "end": 186.28,
+          "p": 0.695
+        },
+        {
+          "w": "utilisés",
+          "start": 186.28,
+          "end": 186.74,
+          "p": 0.363
+        },
+        {
+          "w": "dans",
+          "start": 186.74,
+          "end": 186.88,
+          "p": 0.624
+        },
+        {
+          "w": "un",
+          "start": 186.88,
+          "end": 187.08,
+          "p": 0.083
+        },
+        {
+          "w": "domaine",
+          "start": 187.08,
+          "end": 187.42,
+          "p": 0.523
+        },
+        {
+          "w": "de",
+          "start": 187.42,
+          "end": 187.64,
+          "p": 0.16
+        },
+        {
+          "w": "financement",
+          "start": 187.64,
+          "end": 187.66,
+          "p": 0.482
+        },
+        {
+          "w": "ou",
+          "start": 187.66,
+          "end": 188.42,
+          "p": 0.38
+        },
+        {
+          "w": "inc",
+          "start": 188.42,
+          "end": 189.84,
+          "p": 0.0
+        },
+        {
+          "w": "nineteen.",
+          "start": 189.84,
+          "end": 190.1,
+          "p": 0.0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 190.62,
+      "end": 197.04,
+      "text": "Pour les données, il faut d'abord utiliser les données utilisées dans un domaine de financement ou inc allora,",
+      "avg_logprob": -2.083,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Pour",
+          "start": 190.62,
+          "end": 191.34,
+          "p": 0.219
+        },
+        {
+          "w": "les",
+          "start": 191.34,
+          "end": 191.34,
+          "p": 0.678
+        },
+        {
+          "w": "données,",
+          "start": 191.34,
+          "end": 192.36,
+          "p": 0.962
+        },
+        {
+          "w": "il",
+          "start": 193.26,
+          "end": 193.26,
+          "p": 0.876
+        },
+        {
+          "w": "faut",
+          "start": 193.26,
+          "end": 193.62,
+          "p": 0.843
+        },
+        {
+          "w": "d",
+          "start": 193.62,
+          "end": 194.06,
+          "p": 0.176
+        },
+        {
+          "w": "'abord",
+          "start": 194.06,
+          "end": 195.48,
+          "p": 0.908
+        },
+        {
+          "w": "utiliser",
+          "start": 195.48,
+          "end": 195.48,
+          "p": 0.978
+        },
+        {
+          "w": "les",
+          "start": 195.48,
+          "end": 195.48,
+          "p": 0.964
+        },
+        {
+          "w": "données",
+          "start": 195.48,
+          "end": 195.48,
+          "p": 0.983
+        },
+        {
+          "w": "utilisées",
+          "start": 195.48,
+          "end": 195.48,
+          "p": 0.709
+        },
+        {
+          "w": "dans",
+          "start": 195.48,
+          "end": 195.48,
+          "p": 0.334
+        },
+        {
+          "w": "un",
+          "start": 195.48,
+          "end": 195.5,
+          "p": 0.879
+        },
+        {
+          "w": "domaine",
+          "start": 195.5,
+          "end": 196.92,
+          "p": 0.994
+        },
+        {
+          "w": "de",
+          "start": 196.92,
+          "end": 196.92,
+          "p": 0.968
+        },
+        {
+          "w": "financement",
+          "start": 196.92,
+          "end": 196.92,
+          "p": 0.991
+        },
+        {
+          "w": "ou",
+          "start": 196.92,
+          "end": 197.04,
+          "p": 0.835
+        },
+        {
+          "w": "inc",
+          "start": 197.04,
+          "end": 197.04,
+          "p": 0.911
+        },
+        {
+          "w": "allora,",
+          "start": 197.04,
+          "end": 197.04,
+          "p": 0.0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 197.04,
+      "end": 197.16,
+      "text": "– Sous-titrage FR 2021",
+      "avg_logprob": -0.359,
+      "no_speech_prob": 0.893,
+      "words": [
+        {
+          "w": "–",
+          "start": 197.04,
+          "end": 197.12,
+          "p": 0.045
+        },
+        {
+          "w": "Sous",
+          "start": 197.12,
+          "end": 197.16,
+          "p": 0.997
+        },
+        {
+          "w": "-titrage",
+          "start": 197.16,
+          "end": 197.16,
+          "p": 1.0
+        },
+        {
+          "w": "FR",
+          "start": 197.16,
+          "end": 197.16,
+          "p": 0.719
+        },
+        {
+          "w": "2021",
+          "start": 197.16,
+          "end": 197.16,
+          "p": 0.76
+        }
+      ]
+    }
+  ],
+  "excerpt_id": "lcbft_2",
+  "variant": "baseline",
+  "adaptation": {},
+  "hyp_terms": {
+    "Bénéficiaire effectif": 2,
+    "Chaîne de détention": 1,
+    "PPE": 2,
+    "PEP": 1,
+    "Customer due diligence": 1,
+    "CDD": 1,
+    "EDD": 1,
+    "Qualité des données": 1,
+    "Profil de risque": 1
+  },
+  "terms_expected": 19,
+  "terms_found": 11,
+  "terms_invented": 0,
+  "term_recall": 0.5789,
+  "missed_terms": [
+    "KYC",
+    "KYC refresh",
+    "Relation d’affaires",
+    "Source of funds",
+    "Source of wealth",
+    "Vigilance renforcée"
+  ]
+}

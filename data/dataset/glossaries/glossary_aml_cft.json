@@ -1,0 +1,680 @@
+[
+  {
+    "term": "LCB-FT",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Lutte contre le blanchiment de capitaux et le financement du terrorisme."
+  },
+  {
+    "term": "AML",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Anti-Money Laundering : lutte contre le blanchiment de capitaux."
+  },
+  {
+    "term": "CFT",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Countering the Financing of Terrorism : lutte contre le financement du terrorisme."
+  },
+  {
+    "term": "KYC",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Know Your Customer : processus de connaissance et de vérification du client."
+  },
+  {
+    "term": "KYB",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Know Your Business : processus de connaissance d’une entreprise cliente."
+  },
+  {
+    "term": "PPE",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Personne politiquement exposée : personne exerçant ou ayant exercé certaines fonctions publiques importantes."
+  },
+  {
+    "term": "PEP",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Politically Exposed Person : équivalent anglais de PPE."
+  },
+  {
+    "term": "CDD",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Customer Due Diligence : diligences de connaissance et de vigilance à l’égard du client."
+  },
+  {
+    "term": "EDD",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Enhanced Due Diligence : mesures de vigilance renforcée."
+  },
+  {
+    "term": "TRACFIN",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Traitement du renseignement et action contre les circuits financiers clandestins ; service français de renseignement financier."
+  },
+  {
+    "term": "LCB",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Lutte contre le blanchiment de capitaux."
+  },
+  {
+    "term": "FT",
+    "category": "1. Acronymes et organismes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Financement du terrorisme."
+  },
+  {
+    "term": "Bénéficiaire effectif",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Personne physique qui possède ou contrôle effectivement une entité, selon les critères légaux applicables."
+  },
+  {
+    "term": "Relation d’affaires",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Relation professionnelle entre un client et un établissement assujetti, dans le cadre de ses activités."
+  },
+  {
+    "term": "Vigilance renforcée",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Mesures supplémentaires appliquées lorsque le niveau de risque ou la réglementation le justifie."
+  },
+  {
+    "term": "Approche fondée sur les risques",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Méthode qui adapte les mesures de vigilance au niveau de risque identifié."
+  },
+  {
+    "term": "Risk-based approach",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Expression anglaise pour « approche fondée sur les risques »."
+  },
+  {
+    "term": "Customer due diligence",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des diligences de connaissance et de vigilance concernant un client."
+  },
+  {
+    "term": "Enhanced due diligence",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble de mesures de vigilance renforcée."
+  },
+  {
+    "term": "KYC refresh",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Actualisation des informations de connaissance du client."
+  },
+  {
+    "term": "Source of funds",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Origine des fonds utilisés dans une opération ou une relation d’affaires."
+  },
+  {
+    "term": "Source of wealth",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Origine du patrimoine global d’une personne."
+  },
+  {
+    "term": "Structure juridique",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Organisation légale d’une société ou d’une entité."
+  },
+  {
+    "term": "Chaîne de détention",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des participations directes et indirectes permettant d’identifier la propriété d’une entité."
+  },
+  {
+    "term": "Contrôle effectif",
+    "category": "2. Connaissance du client et vigilance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Capacité d’une personne à exercer un contrôle sur une entité, selon les critères applicables."
+  },
+  {
+    "term": "Screening",
+    "category": "3. Filtrage et listes de surveillance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Filtrage d’informations à partir de listes ou de critères de surveillance."
+  },
+  {
+    "term": "Sanctions screening",
+    "category": "3. Filtrage et listes de surveillance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Vérification des correspondances avec les listes de sanctions financières applicables."
+  },
+  {
+    "term": "Potential match",
+    "category": "3. Filtrage et listes de surveillance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Correspondance potentielle détectée par un système de filtrage."
+  },
+  {
+    "term": "Fuzzy matching",
+    "category": "3. Filtrage et listes de surveillance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Technique de rapprochement approximatif entre des chaînes de caractères similaires."
+  },
+  {
+    "term": "Normalisation",
+    "category": "3. Filtrage et listes de surveillance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Harmonisation des formats de données, par exemple les majuscules, les accents ou les espaces."
+  },
+  {
+    "term": "Liste de sanctions",
+    "category": "3. Filtrage et listes de surveillance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Liste de personnes ou d’entités soumises à des mesures restrictives."
+  },
+  {
+    "term": "Correspondance exacte",
+    "category": "3. Filtrage et listes de surveillance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Correspondance dans laquelle les valeurs comparées sont identiques selon les critères retenus."
+  },
+  {
+    "term": "Faux positif / false positive",
+    "category": "3. Filtrage et listes de surveillance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Alerte qui, après vérification, ne correspond pas au risque recherché."
+  },
+  {
+    "term": "Faux négatif / false negative",
+    "category": "3. Filtrage et listes de surveillance",
+    "part": null,
+    "kind": "definition",
+    "definition": "Situation pertinente qui n’a pas été détectée par le dispositif."
+  },
+  {
+    "term": "Transaction monitoring",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Surveillance des transactions financières afin de détecter des opérations potentiellement suspectes."
+  },
+  {
+    "term": "Scénario de détection",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble de règles ou de critères conçu pour identifier un type de comportement à risque."
+  },
+  {
+    "term": "Règle métier",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Condition définie selon une logique métier pour contrôler ou analyser une opération."
+  },
+  {
+    "term": "Seuil d’alerte",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Valeur ou condition à partir de laquelle un contrôle déclenche une alerte."
+  },
+  {
+    "term": "Fractionnement",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Division d’une opération ou d’un ensemble de mouvements en plusieurs transactions."
+  },
+  {
+    "term": "Structuring",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Terme anglais souvent utilisé pour désigner le fractionnement de transactions visant à contourner des contrôles."
+  },
+  {
+    "term": "Contrepartie / counterparty",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Autre partie impliquée dans une transaction financière."
+  },
+  {
+    "term": "Historique transactionnel",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des transactions précédemment réalisées par un client ou sur un compte."
+  },
+  {
+    "term": "Profil de risque",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Évaluation du niveau de risque associé à un client, une relation ou une opération."
+  },
+  {
+    "term": "Score de risque / risk score",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Valeur calculée pour estimer ou classer un niveau de risque."
+  },
+  {
+    "term": "Détection d’anomalies",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Identification de comportements ou de valeurs qui s’écartent des observations habituelles."
+  },
+  {
+    "term": "Clustering",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Technique d’apprentissage automatique qui regroupe des observations similaires."
+  },
+  {
+    "term": "Classification supervisée",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Méthode de Machine Learning qui apprend à classer des observations à partir d’exemples étiquetés."
+  },
+  {
+    "term": "Concept drift",
+    "category": "4. Surveillance des transactions",
+    "part": null,
+    "kind": "definition",
+    "definition": "Évolution dans le temps des relations ou des comportements sur lesquels un modèle a été entraîné."
+  },
+  {
+    "term": "Alerte",
+    "category": "5. Investigation et traitement des alertes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Signal généré par un contrôle ou un système de surveillance et nécessitant une évaluation."
+  },
+  {
+    "term": "Investigation",
+    "category": "5. Investigation et traitement des alertes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Analyse approfondie des éléments disponibles pour comprendre une alerte."
+  },
+  {
+    "term": "Qualification de l’alerte",
+    "category": "5. Investigation et traitement des alertes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Évaluation et catégorisation d’une alerte à partir des informations recueillies."
+  },
+  {
+    "term": "Escalade",
+    "category": "5. Investigation et traitement des alertes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Transmission d’un dossier à un niveau de contrôle ou à une équipe spécialisée."
+  },
+  {
+    "term": "Case management",
+    "category": "5. Investigation et traitement des alertes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Processus et outils de gestion, de suivi et de documentation des dossiers d’investigation."
+  },
+  {
+    "term": "Dossier d’investigation",
+    "category": "5. Investigation et traitement des alertes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des informations, documents et analyses associés à une alerte."
+  },
+  {
+    "term": "Déclaration de soupçon",
+    "category": "5. Investigation et traitement des alertes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Transmission à TRACFIN d’informations répondant aux conditions légales applicables."
+  },
+  {
+    "term": "Confidentialité",
+    "category": "5. Investigation et traitement des alertes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Obligation de protéger les informations sensibles et de limiter leur divulgation conformément aux règles applicables."
+  },
+  {
+    "term": "Traçabilité des décisions",
+    "category": "5. Investigation et traitement des alertes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Capacité à retrouver les éléments examinés et les raisons ayant conduit à une décision."
+  },
+  {
+    "term": "Clôture d’une alerte",
+    "category": "5. Investigation et traitement des alertes",
+    "part": null,
+    "kind": "definition",
+    "definition": "Fin du traitement d’une alerte après analyse et documentation de la décision."
+  },
+  {
+    "term": "Data Quality",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Qualité des données utilisées par les systèmes et les équipes métier."
+  },
+  {
+    "term": "Qualité des données",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Degré d’exactitude, de complétude, de cohérence et d’actualité des données."
+  },
+  {
+    "term": "Déduplication",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Identification et traitement des enregistrements en double."
+  },
+  {
+    "term": "Réconciliation",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Comparaison de données ou de résultats pour identifier et expliquer des écarts."
+  },
+  {
+    "term": "Data Lineage",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Traçabilité du parcours d’une donnée entre sa source et ses différentes utilisations."
+  },
+  {
+    "term": "KPI",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Key Performance Indicator : indicateur clé de performance."
+  },
+  {
+    "term": "Backlog",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des dossiers ou alertes restant à traiter."
+  },
+  {
+    "term": "Taux de faux positifs",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Proportion de résultats signalés qui se révèlent non pertinents selon la définition retenue."
+  },
+  {
+    "term": "Taux de faux négatifs",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Proportion de situations réellement positives qui ne sont pas détectées, selon la référence utilisée."
+  },
+  {
+    "term": "SI",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Système d’information"
+  },
+  {
+    "term": "Machine Learning",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Techniques permettant à un système d’apprendre des régularités à partir de données."
+  },
+  {
+    "term": "Explicabilité",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Capacité à comprendre et à justifier les résultats d’un modèle."
+  },
+  {
+    "term": "Données d’entraînement",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Données utilisées pour entraîner un modèle de Machine Learning."
+  },
+  {
+    "term": "Gouvernance du modèle",
+    "category": "6. Données, indicateurs et Machine Learning",
+    "part": null,
+    "kind": "definition",
+    "definition": "Organisation des responsabilités, contrôles, validations et suivis associés à un modèle."
+  },
+  {
+    "term": "LCB-FT",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "LCB FT",
+      "LCBF T"
+    ]
+  },
+  {
+    "term": "KYC",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "K Y C"
+    ]
+  },
+  {
+    "term": "KYB",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "K Y B"
+    ]
+  },
+  {
+    "term": "PPE",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "P P E",
+      "confusion possible avec PEP"
+    ]
+  },
+  {
+    "term": "PEP",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "P E P",
+      "confusion possible avec PPE"
+    ]
+  },
+  {
+    "term": "CDD",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "C D D"
+    ]
+  },
+  {
+    "term": "EDD",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "E D D"
+    ]
+  },
+  {
+    "term": "TRACFIN",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Trac fin"
+    ]
+  },
+  {
+    "term": "Fuzzy matching",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Fuzzy match"
+    ]
+  },
+  {
+    "term": "Transaction monitoring",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Transaction monitor"
+    ]
+  },
+  {
+    "term": "Risk score",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Risque score"
+    ]
+  },
+  {
+    "term": "Source of funds",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Source des fonds"
+    ]
+  },
+  {
+    "term": "Source of wealth",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Source du patrimoine"
+    ]
+  },
+  {
+    "term": "False positive",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Faux positif"
+    ]
+  },
+  {
+    "term": "False negative",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Faux négatif"
+    ]
+  },
+  {
+    "term": "Case management",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Gestion des dossiers"
+    ]
+  },
+  {
+    "term": "Concept drift",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Dérive du concept"
+    ]
+  },
+  {
+    "term": "Data lineage",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Lignage des données"
+    ]
+  },
+  {
+    "term": "Clustering",
+    "category": "7. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Clusterisation"
+    ]
+  }
+]

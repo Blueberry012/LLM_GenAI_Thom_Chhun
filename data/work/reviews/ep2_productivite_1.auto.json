@@ -1,0 +1,37 @@
+{
+  "model": "large-v2",
+  "resolved": [
+    {
+      "at": "00:57",
+      "pdf": "8,5%",
+      "whisper": "8 ,5",
+      "context": "la productivité moins … par rapport à",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "02:23",
+      "pdf": "et",
+      "whisper": "∅",
+      "context": "l avez dit … le nombre de",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:46",
+      "pdf": "de",
+      "whisper": "∅",
+      "context": "l assurance chômage … 2019 et 2023",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "03:01",
+      "pdf": "d'emploi",
+      "whisper": "d'emplois",
+      "context": "2023 le taux … français a beaucoup",
+      "kept": "PDF",
+      "rule": "homophone"
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+[
+  {
+    "term": "BCBS 239",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Principes du Comité de Bâle portant sur l’agrégation des données de risque et le reporting des risques."
+  },
+  {
+    "term": "Basel Committee on Banking Supervision",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Nom anglais du Comité de Bâle sur le contrôle bancaire."
+  },
+  {
+    "term": "Comité de Bâle",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Instance internationale qui élabore des normes et recommandations prudentielles pour le secteur bancaire."
+  },
+  {
+    "term": "Agrégation des données de risque",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Collecte, rapprochement et consolidation des données nécessaires à l’obtention d’une vision globale des risques."
+  },
+  {
+    "term": "Risk Data Aggregation",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Expression anglaise désignant l’agrégation des données de risque."
+  },
+  {
+    "term": "Reporting des risques",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Production et présentation d’informations permettant de suivre et de piloter les risques."
+  },
+  {
+    "term": "Reporting prudentiel",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Reporting établi pour répondre aux exigences de supervision et de réglementation prudentielle."
+  },
+  {
+    "term": "Risque de crédit",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Risque qu’un emprunteur ou une contrepartie ne respecte pas ses engagements financiers."
+  },
+  {
+    "term": "Risque de marché",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Risque de perte lié aux variations des prix de marché, des taux ou d’autres facteurs financiers."
+  },
+  {
+    "term": "Risque de liquidité",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Risque qu’un établissement ne puisse pas faire face à ses obligations de paiement dans les conditions prévues."
+  },
+  {
+    "term": "Risque opérationnel",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Risque de perte résultant notamment de processus, personnes, systèmes inadéquats ou d’événements externes."
+  },
+  {
+    "term": "Exposition",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Montant ou position financière à risque vis-à-vis d’un client, d’une contrepartie ou d’un ensemble d’activités."
+  },
+  {
+    "term": "Stress testing",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Tests de résistance évaluant l’impact de scénarios économiques ou financiers défavorables."
+  },
+  {
+    "term": "Profil de risque",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Vue d’ensemble des risques auxquels une banque est exposée."
+  },
+  {
+    "term": "Superviseur",
+    "category": "1. Références réglementaires et notions de risque",
+    "part": null,
+    "kind": "definition",
+    "definition": "Autorité ou instance chargée de surveiller le respect des exigences applicables à un établissement."
+  },
+  {
+    "term": "Data Governance",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Gouvernance des données : organisation des règles, rôles, responsabilités et décisions qui encadrent la gestion des données."
+  },
+  {
+    "term": "Data Owner",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Responsable métier d’une donnée ou d’un domaine de données."
+  },
+  {
+    "term": "Data Steward",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Personne chargée de contribuer à la définition, à la documentation et au suivi de la qualité des données."
+  },
+  {
+    "term": "Data Catalog",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Catalogue permettant de rechercher et de consulter des métadonnées sur les données, les systèmes et leurs usages."
+  },
+  {
+    "term": "Dictionnaire de données",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Référentiel décrivant les termes, définitions, formats et règles associés aux données."
+  },
+  {
+    "term": "Métadonnées",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Informations qui décrivent des données, par exemple leur définition, leur format, leur origine ou leur propriétaire."
+  },
+  {
+    "term": "Référentiel",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble structuré de données de référence partagées et maintenues selon des règles définies."
+  },
+  {
+    "term": "Règle de gestion",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Règle métier définissant comment une donnée ou un indicateur doit être interprété, calculé ou contrôlé."
+  },
+  {
+    "term": "Donnée critique",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Donnée considérée comme particulièrement importante pour une activité, une décision ou un contrôle."
+  },
+  {
+    "term": "Criticité des données",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Niveau d’importance attribué aux données selon leurs usages et les conséquences possibles d’une erreur."
+  },
+  {
+    "term": "Data Lineage",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Traçabilité du parcours d’une donnée depuis sa source à travers ses transformations jusqu’à ses usages."
+  },
+  {
+    "term": "Cartographie des flux",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Représentation des déplacements et transformations des données entre systèmes."
+  },
+  {
+    "term": "Système source",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Système dans lequel une donnée est initialement produite ou enregistrée."
+  },
+  {
+    "term": "Ligne métier",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Domaine d’activité de l’organisation, par exemple le crédit ou la trésorerie."
+  },
+  {
+    "term": "DSI",
+    "category": "2. Gouvernance des données et responsabilités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Direction des systèmes d’information."
+  },
+  {
+    "term": "Data Quality",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Qualité des données utilisées par les systèmes et les équipes métier."
+  },
+  {
+    "term": "Data Quality KPI",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Indicateur clé servant à mesurer une dimension de la qualité des données."
+  },
+  {
+    "term": "Exactitude",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Capacité d’une donnée à représenter correctement la réalité qu’elle décrit."
+  },
+  {
+    "term": "Complétude",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Degré auquel toutes les données nécessaires sont présentes."
+  },
+  {
+    "term": "Cohérence",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Compatibilité des données entre systèmes, référentiels ou règles de gestion."
+  },
+  {
+    "term": "Data freshness",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Fraîcheur des données, c’est-à-dire leur degré d’actualité par rapport au besoin."
+  },
+  {
+    "term": "Intégrité des données",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Préservation de l’exactitude et de la cohérence des données, notamment contre les modifications non autorisées."
+  },
+  {
+    "term": "Identifiant unique",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Identifiant permettant de distinguer de manière fiable une entité ou un enregistrement."
+  },
+  {
+    "term": "Doublon",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Enregistrement présent plusieurs fois alors qu’il représente la même entité ou information."
+  },
+  {
+    "term": "Seuil d’alerte",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Valeur ou condition à partir de laquelle un contrôle déclenche une alerte."
+  },
+  {
+    "term": "Escalade",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Transmission d’une anomalie ou d’un problème à un responsable ou à un niveau de contrôle supérieur."
+  },
+  {
+    "term": "Analyse de cause racine",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Analyse visant à identifier la cause profonde d’une anomalie plutôt que ses seuls symptômes."
+  },
+  {
+    "term": "Root Cause Analysis",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Expression anglaise désignant l’analyse de cause racine."
+  },
+  {
+    "term": "Plan de remédiation",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Plan d’actions destiné à corriger une anomalie et à limiter son risque de réapparition."
+  },
+  {
+    "term": "Réconciliation",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Comparaison de données ou de résultats pour identifier et expliquer les écarts."
+  },
+  {
+    "term": "Enregistrement rejeté",
+    "category": "3. Qualité des données et contrôles",
+    "part": null,
+    "kind": "definition",
+    "definition": "Enregistrement refusé lors d’un traitement ou d’un contrôle, généralement en raison d’une anomalie."
+  },
+  {
+    "term": "Architecture des données",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Organisation des systèmes, plateformes, flux et composants qui stockent et transforment les données."
+  },
+  {
+    "term": "Application historique",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Application ancienne, souvent appelée système legacy, qui reste utilisée dans l’organisation."
+  },
+  {
+    "term": "Base relationnelle",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Base de données organisée autour de tables liées entre elles."
+  },
+  {
+    "term": "Entrepôt de données",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Plateforme centralisant des données structurées pour l’analyse et le reporting."
+  },
+  {
+    "term": "Plateforme de données",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Environnement technologique permettant de collecter, stocker, transformer et exploiter des données."
+  },
+  {
+    "term": "Flux de données",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Circulation des données entre systèmes ou étapes de traitement."
+  },
+  {
+    "term": "Transformation",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Opération appliquée aux données, par exemple un filtrage, un enrichissement, un calcul ou une conversion de format."
+  },
+  {
+    "term": "Agrégation",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Opération qui regroupe plusieurs enregistrements ou valeurs pour produire un résultat consolidé."
+  },
+  {
+    "term": "Vue consolidée",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Vue unifiée obtenue en regroupant des informations provenant de plusieurs sources."
+  },
+  {
+    "term": "Automatisation",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Exécution d’un traitement par un système avec une intervention manuelle réduite."
+  },
+  {
+    "term": "Traçabilité",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Capacité à retrouver l’origine, les transformations et les actions appliquées à une donnée."
+  },
+  {
+    "term": "Fichier Excel",
+    "category": "4. Architecture et traitement des données",
+    "part": null,
+    "kind": "definition",
+    "definition": "Fichier de tableur pouvant être utilisé pour des analyses ou manipulations manuelles de données."
+  },
+  {
+    "term": "Reporting",
+    "category": "5. Reporting et pilotage",
+    "part": null,
+    "kind": "definition",
+    "definition": "Production et diffusion d’informations structurées pour le suivi, le contrôle et la prise de décision."
+  },
+  {
+    "term": "Direction générale",
+    "category": "5. Reporting et pilotage",
+    "part": null,
+    "kind": "definition",
+    "definition": "Instance dirigeante chargée du pilotage global de l’organisation."
+  },
+  {
+    "term": "Comité exécutif",
+    "category": "5. Reporting et pilotage",
+    "part": null,
+    "kind": "definition",
+    "definition": "Instance de direction regroupant les principaux responsables de l’organisation."
+  },
+  {
+    "term": "Indicateur",
+    "category": "5. Reporting et pilotage",
+    "part": null,
+    "kind": "definition",
+    "definition": "Mesure utilisée pour suivre une situation, une performance ou un niveau de risque."
+  },
+  {
+    "term": "Concentration d’expositions",
+    "category": "5. Reporting et pilotage",
+    "part": null,
+    "kind": "definition",
+    "definition": "Accumulation d’expositions sur une même contrepartie, un secteur, une zone ou un facteur de risque."
+  },
+  {
+    "term": "Segmentation",
+    "category": "5. Reporting et pilotage",
+    "part": null,
+    "kind": "definition",
+    "definition": "Découpage des données en groupes selon des critères tels que le pays, le secteur ou l’entité juridique."
+  },
+  {
+    "term": "Entité juridique",
+    "category": "5. Reporting et pilotage",
+    "part": null,
+    "kind": "definition",
+    "definition": "Organisation ou personne morale reconnue par le droit."
+  },
+  {
+    "term": "Hypothèse",
+    "category": "5. Reporting et pilotage",
+    "part": null,
+    "kind": "definition",
+    "definition": "Supposition utilisée pour construire une analyse ou un scénario et qui doit être explicitée."
+  },
+  {
+    "term": "Lacune de données",
+    "category": "5. Reporting et pilotage",
+    "part": null,
+    "kind": "definition",
+    "definition": "Information manquante ou insuffisante pour répondre à un besoin de reporting ou d’analyse."
+  },
+  {
+    "term": "Période de crise",
+    "category": "5. Reporting et pilotage",
+    "part": null,
+    "kind": "definition",
+    "definition": "Période durant laquelle les conditions de marché ou de fonctionnement se dégradent et exigent une information rapide."
+  },
+  {
+    "term": "BCBS 239",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "BCBS deux-cent-trente-neuf",
+      "B C B S 239"
+    ]
+  },
+  {
+    "term": "Basel Committee on Banking Supervision",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Basel Committee",
+      "Banking Supervision"
+    ]
+  },
+  {
+    "term": "Risk Data Aggregation",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Risk data aggregation",
+      "agrégation des risques"
+    ]
+  },
+  {
+    "term": "Data Owner",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Data owners",
+      "responsable des données"
+    ]
+  },
+  {
+    "term": "Data Steward",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Data stewards",
+      "steward de données"
+    ]
+  },
+  {
+    "term": "Data Catalog",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Data catalogue",
+      "data catalog"
+    ]
+  },
+  {
+    "term": "Data Lineage",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Data lineage",
+      "lignage des données"
+    ]
+  },
+  {
+    "term": "Data Quality",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Data quality",
+      "qualité data"
+    ]
+  },
+  {
+    "term": "Data Quality KPI",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Data Quality K P I",
+      "indicateur de qualité"
+    ]
+  },
+  {
+    "term": "Data freshness",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Data freshness",
+      "fraîcheur data"
+    ]
+  },
+  {
+    "term": "Stress testing",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Stress testing",
+      "test de stress",
+      "tests de résistance"
+    ]
+  },
+  {
+    "term": "Root Cause Analysis",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Root cause analysis",
+      "analyse de cause racine"
+    ]
+  },
+  {
+    "term": "DSI",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "D S I",
+      "direction des systèmes d’information"
+    ]
+  },
+  {
+    "term": "Reporting prudentiel",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Reporting prudentiel",
+      "reportings prudentiels"
+    ]
+  },
+  {
+    "term": "Réconciliation",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Réconciliation",
+      "rapprochement des données"
+    ]
+  },
+  {
+    "term": "Plan de remédiation",
+    "category": "6. Variantes à surveiller dans la transcription",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Plan de remédiation",
+      "remediation plan"
+    ]
+  }
+]

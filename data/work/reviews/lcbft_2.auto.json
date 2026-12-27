@@ -1,0 +1,117 @@
+{
+  "model": "large-v2",
+  "resolved": [
+    {
+      "at": "00:09",
+      "pdf": "applicables,",
+      "whisper": "qui sont appliqués,",
+      "context": "les critères juridiques … de",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:11",
+      "pdf": "la ou",
+      "whisper": "là où",
+      "context": "de … des personnes physiques",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "00:18",
+      "pdf": "indirectement.",
+      "whisper": "indirecte. Afin de mettre tout ça au clair,",
+      "context": "ou … ",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:22",
+      "pdf": "∅",
+      "whisper": "ou une entreprise",
+      "context": "imaginons une société … commerciale",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:24",
+      "pdf": "∅",
+      "whisper": "qui est",
+      "context": "commerciale … détenue par plusieurs",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:14",
+      "pdf": "dans",
+      "whisper": "∅",
+      "context": "importantes ainsi que … les conditions prévues",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:32",
+      "pdf": "∅",
+      "whisper": "un facteur. C'est",
+      "context": "il constitue … un facteur de",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:36",
+      "pdf": "renforcée.",
+      "whisper": "renforcées.",
+      "context": "mesures de vigilance … ",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "01:50",
+      "pdf": "La première",
+      "whisper": "en anglais. Le premier",
+      "context": " … désigne",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:56",
+      "pdf": "au client.",
+      "whisper": "aux clients.",
+      "context": "de vigilance appliquées … 01 57 la",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "02:00",
+      "pdf": "renforcée",
+      "whisper": "renforcées",
+      "context": "mesures de vigilance … lorsque le niveau",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "02:02",
+      "pdf": "justifie.",
+      "whisper": "risque de vigilance, soit plus élevé.",
+      "context": "de risque le … ",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:33",
+      "pdf": "∅",
+      "whisper": "lettre",
+      "context": "peut être obsolète … ou son activité",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:35",
+      "pdf": "∅",
+      "whisper": "peut",
+      "context": "activité professionnelle ne … pas être correctement",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    }
+  ]
+}

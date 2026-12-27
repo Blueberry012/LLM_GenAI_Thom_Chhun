@@ -1,0 +1,566 @@
+[
+  {
+    "term": "Instrument de paiement",
+    "category": "1. Instruments et moyens de paiement",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Dispositif ou procédure permettant d’initier un paiement, par exemple une carte, un virement, un prélèvement ou un chèque."
+  },
+  {
+    "term": "Moyen de paiement",
+    "category": "1. Instruments et moyens de paiement",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Expression courante désignant le moyen utilisé pour régler un achat ; le podcast emploie notamment cette expression pour parler de la carte et des solutions de paiement."
+  },
+  {
+    "term": "Carte bancaire",
+    "category": "1. Instruments et moyens de paiement",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Carte permettant de réaliser des paiements et, selon le contrat, des retraits."
+  },
+  {
+    "term": "Paiement sans contact",
+    "category": "1. Instruments et moyens de paiement",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Paiement par carte ou appareil compatible sans insertion de la carte ni saisie du code pour certaines transactions."
+  },
+  {
+    "term": "Virement",
+    "category": "1. Instruments et moyens de paiement",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Transfert d’argent d’un compte à un autre."
+  },
+  {
+    "term": "Virement instantané",
+    "category": "1. Instruments et moyens de paiement",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Virement exécuté en quelques secondes, disponible à toute heure selon les conditions du service."
+  },
+  {
+    "term": "Prélèvement",
+    "category": "1. Instruments et moyens de paiement",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Opération par laquelle un bénéficiaire demande le transfert d’une somme depuis le compte du payeur, avec son autorisation."
+  },
+  {
+    "term": "Monnaie électronique",
+    "category": "1. Instruments et moyens de paiement",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Valeur monétaire stockée sous forme électronique, par exemple sur certains supports ou comptes de paiement."
+  },
+  {
+    "term": "Espèces / cash",
+    "category": "1. Instruments et moyens de paiement",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Billets et pièces utilisés pour payer."
+  },
+  {
+    "term": "Titre-restaurant",
+    "category": "1. Instruments et moyens de paiement",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Titre destiné au règlement de dépenses de repas, selon les règles applicables."
+  },
+  {
+    "term": "Réseau de cartes",
+    "category": "2. Réseaux, solutions et intermédiaires",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Infrastructure et règles permettant notamment l’acheminement et le traitement des paiements par carte."
+  },
+  {
+    "term": "CB",
+    "category": "2. Réseaux, solutions et intermédiaires",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Groupement Cartes Bancaires, réseau français de paiement par carte. Le podcast précise que le sigle ne signifie pas « carte bleue »."
+  },
+  {
+    "term": "Visa / Mastercard",
+    "category": "2. Réseaux, solutions et intermédiaires",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Réseaux internationaux de cartes de paiement mentionnés dans l’épisode."
+  },
+  {
+    "term": "Carte co-marquée",
+    "category": "2. Réseaux, solutions et intermédiaires",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Carte portant les marques de plusieurs réseaux, pouvant permettre le choix du réseau de traitement dans certaines situations."
+  },
+  {
+    "term": "Solution de paiement",
+    "category": "2. Réseaux, solutions et intermédiaires",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Service ou interface facilitant l’utilisation d’un instrument de paiement, par exemple un portefeuille électronique."
+  },
+  {
+    "term": "Portefeuille électronique",
+    "category": "2. Réseaux, solutions et intermédiaires",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Service qui conserve de manière dématérialisée des informations de paiement et facilite les transactions."
+  },
+  {
+    "term": "Prestataire de services de paiement",
+    "category": "2. Réseaux, solutions et intermédiaires",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Entreprise qui fournit des services liés aux paiements, selon le cadre réglementaire applicable."
+  },
+  {
+    "term": "Terminal de paiement (TPE)",
+    "category": "2. Réseaux, solutions et intermédiaires",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Équipement utilisé chez un commerçant pour accepter les paiements par carte."
+  },
+  {
+    "term": "Paiement de compte à compte",
+    "category": "2. Réseaux, solutions et intermédiaires",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Paiement transférant les fonds directement d’un compte à un autre, sans nécessairement passer par le circuit d’une carte."
+  },
+  {
+    "term": "QR code",
+    "category": "2. Réseaux, solutions et intermédiaires",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Code visuel pouvant être scanné pour déclencher ou faciliter une opération de paiement."
+  },
+  {
+    "term": "Commission",
+    "category": "3. Frais et modèle économique",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Rémunération prélevée pour un service de paiement."
+  },
+  {
+    "term": "Frais d’interchange",
+    "category": "3. Frais et modèle économique",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Frais associés à une transaction par carte et versés entre acteurs du système, selon les règles du réseau et du marché."
+  },
+  {
+    "term": "Coût d’acceptation",
+    "category": "3. Frais et modèle économique",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Coût supporté par un commerçant pour accepter un moyen de paiement."
+  },
+  {
+    "term": "Chiffre d’affaires",
+    "category": "3. Frais et modèle économique",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Montant des ventes ou prestations réalisées par une entreprise sur une période."
+  },
+  {
+    "term": "Impayé",
+    "category": "3. Frais et modèle économique",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Somme due qui n’a pas été réglée."
+  },
+  {
+    "term": "Intermédiaire",
+    "category": "3. Frais et modèle économique",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Acteur intervenant dans la chaîne de paiement et contribuant à l’autorisation, au traitement, au transfert ou au règlement."
+  },
+  {
+    "term": "Chaîne de paiement",
+    "category": "4. Risques, résilience et souveraineté",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Ensemble des acteurs et opérations nécessaires au traitement d’un paiement."
+  },
+  {
+    "term": "Défaillance opérationnelle",
+    "category": "4. Risques, résilience et souveraineté",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Panne ou incident qui empêche un acteur ou un système de fonctionner normalement."
+  },
+  {
+    "term": "Résilience",
+    "category": "4. Risques, résilience et souveraineté",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Capacité d’un système à continuer à fonctionner ou à rétablir le service après un incident."
+  },
+  {
+    "term": "Souveraineté des paiements",
+    "category": "4. Risques, résilience et souveraineté",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Capacité d’une zone économique à maîtriser ses infrastructures et services de paiement et à limiter les dépendances stratégiques."
+  },
+  {
+    "term": "Euro numérique",
+    "category": "4. Risques, résilience et souveraineté",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Projet de monnaie numérique de banque centrale en euros destiné au grand public ; le document décrit les objectifs envisagés dans le contexte de l’épisode."
+  },
+  {
+    "term": "Zone euro",
+    "category": "4. Risques, résilience et souveraineté",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Ensemble des pays de l’Union européenne ayant adopté l’euro."
+  },
+  {
+    "term": "Paiement hors connexion",
+    "category": "4. Risques, résilience et souveraineté",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Paiement pouvant être effectué sans connexion en temps réel à un réseau, sous des conditions techniques précises."
+  },
+  {
+    "term": "PayPal",
+    "category": "5. Marques et termes à reconnaître à l’oral",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Service de paiement en ligne cité comme portefeuille ou solution de paiement."
+  },
+  {
+    "term": "Apple Pay / Google Pay",
+    "category": "5. Marques et termes à reconnaître à l’oral",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Services permettant d’effectuer des paiements à partir d’un appareil compatible."
+  },
+  {
+    "term": "Lydia",
+    "category": "5. Marques et termes à reconnaître à l’oral",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Solution de paiement mentionnée dans le document."
+  },
+  {
+    "term": "Wero",
+    "category": "5. Marques et termes à reconnaître à l’oral",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Le document transcrit « Wiro » à plusieurs reprises ; le nom de la solution européenne de paiement est généralement écrit Wero. À vérifier avec l’audio et la version du support."
+  },
+  {
+    "term": "Carte bleue",
+    "category": "5. Marques et termes à reconnaître à l’oral",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Ancienne marque française de carte de paiement, distincte du sigle CB tel qu’expliqué dans le podcast."
+  },
+  {
+    "term": "ASR",
+    "category": "5. Marques et termes à reconnaître à l’oral",
+    "part": "Episode I — LES DESSOUS DES CARTES BANCAIRES",
+    "kind": "definition",
+    "definition": "Automatic Speech Recognition : reconnaissance automatique de la parole, c’est-à-dire la transcription automatique d’un audio en texte."
+  },
+  {
+    "term": "Productivité",
+    "category": "1. Indicateurs économiques fondamentaux",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Rapport entre les richesses produites sur une période donnée et les moyens mobilisés pour les produire."
+  },
+  {
+    "term": "Productivité du travail",
+    "category": "1. Indicateurs économiques fondamentaux",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Productivité calculée en rapportant la production ou la richesse créée au travail mobilisé."
+  },
+  {
+    "term": "Productivité par tête",
+    "category": "1. Indicateurs économiques fondamentaux",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Mesure rapportant la richesse produite au nombre de personnes en emploi, indépendamment du nombre d’heures travaillées."
+  },
+  {
+    "term": "Productivité horaire",
+    "category": "1. Indicateurs économiques fondamentaux",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Mesure rapportant la richesse produite au nombre d’heures travaillées."
+  },
+  {
+    "term": "Productivité apparente du travail",
+    "category": "1. Indicateurs économiques fondamentaux",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Mesure de la productivité du travail qui ne corrige pas explicitement l’effet des autres facteurs de production, comme le capital et les machines."
+  },
+  {
+    "term": "Valeur ajoutée",
+    "category": "1. Indicateurs économiques fondamentaux",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Richesse créée par une activité productive, calculée à partir de la valeur de la production diminuée des consommations intermédiaires."
+  },
+  {
+    "term": "Produit intérieur brut (PIB)",
+    "category": "1. Indicateurs économiques fondamentaux",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Indicateur de la richesse créée sur le territoire d’un pays pendant une période donnée."
+  },
+  {
+    "term": "Production",
+    "category": "1. Indicateurs économiques fondamentaux",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Biens et services produits par une entreprise ou une économie."
+  },
+  {
+    "term": "Secteur marchand",
+    "category": "1. Indicateurs économiques fondamentaux",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Part de l’économie composée principalement d’activités vendant des biens ou services sur un marché ; le podcast précise que le calcul étudié exclut les associations et les administrations."
+  },
+  {
+    "term": "Périmètre de calcul",
+    "category": "1. Indicateurs économiques fondamentaux",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Population, secteur ou ensemble d’activités retenu pour construire un indicateur."
+  },
+  {
+    "term": "Taux d’emploi",
+    "category": "2. Emploi et composition de la main-d’œuvre",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Part des personnes d’une population de référence qui occupent un emploi."
+  },
+  {
+    "term": "Main-d’œuvre",
+    "category": "2. Emploi et composition de la main-d’œuvre",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Ensemble des personnes qui travaillent ou sont disponibles pour travailler, selon la définition utilisée."
+  },
+  {
+    "term": "Effet de composition de la main-d’œuvre",
+    "category": "2. Emploi et composition de la main-d’œuvre",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Variation d’une moyenne liée à un changement dans la composition des travailleurs, par exemple l’arrivée de personnes ayant moins d’expérience ou de qualifications."
+  },
+  {
+    "term": "Insertion professionnelle",
+    "category": "2. Emploi et composition de la main-d’œuvre",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Accès à l’emploi et intégration durable dans la vie professionnelle."
+  },
+  {
+    "term": "Apprentissage",
+    "category": "2. Emploi et composition de la main-d’œuvre",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Formation alternant périodes en entreprise et périodes de formation."
+  },
+  {
+    "term": "Niveau de qualification",
+    "category": "2. Emploi et composition de la main-d’œuvre",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Niveau de formation, de compétences ou de qualification professionnelle d’une personne."
+  },
+  {
+    "term": "Croissance enrichie en emplois",
+    "category": "2. Emploi et composition de la main-d’œuvre",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Situation dans laquelle la croissance économique s’accompagne d’une création d’emplois relativement dynamique."
+  },
+  {
+    "term": "Rétention des salariés",
+    "category": "2. Emploi et composition de la main-d’œuvre",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Décision d’une entreprise de conserver ses salariés malgré une baisse temporaire de l’activité, en anticipant une reprise."
+  },
+  {
+    "term": "Activité partielle",
+    "category": "2. Emploi et composition de la main-d’œuvre",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Dispositif qui permet de réduire temporairement l’activité de salariés dans certaines circonstances, avec des règles d’indemnisation spécifiques."
+  },
+  {
+    "term": "Arrêt maladie",
+    "category": "2. Emploi et composition de la main-d’œuvre",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Période pendant laquelle un salarié est arrêté pour raison médicale."
+  },
+  {
+    "term": "Facteurs de production",
+    "category": "3. Facteurs de production et évolution économique",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Ressources utilisées pour produire : notamment le travail et le capital."
+  },
+  {
+    "term": "Capital",
+    "category": "3. Facteurs de production et évolution économique",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Biens durables mobilisés dans la production, tels que les équipements, les machines ou certains actifs productifs."
+  },
+  {
+    "term": "Progrès technique",
+    "category": "3. Facteurs de production et évolution économique",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Amélioration des méthodes, des technologies ou des connaissances qui permet de produire plus efficacement."
+  },
+  {
+    "term": "Accumulation de connaissances",
+    "category": "3. Facteurs de production et évolution économique",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Développement et conservation des connaissances susceptibles de soutenir l’innovation et les gains de productivité."
+  },
+  {
+    "term": "Investissement",
+    "category": "3. Facteurs de production et évolution économique",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Dépense destinée à accroître ou renouveler les capacités de production, notamment par des équipements ou des technologies."
+  },
+  {
+    "term": "Tendance pré-Covid",
+    "category": "3. Facteurs de production et évolution économique",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Évolution estimée qui aurait prévalu avant la crise sanitaire et servant de point de comparaison dans l’épisode."
+  },
+  {
+    "term": "Révision statistique",
+    "category": "3. Facteurs de production et évolution économique",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Mise à jour de chiffres publiés précédemment à la lumière de données plus récentes ou de nouvelles estimations."
+  },
+  {
+    "term": "Macroéconomie",
+    "category": "3. Facteurs de production et évolution économique",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Étude de phénomènes économiques à l’échelle d’un pays ou d’une économie entière."
+  },
+  {
+    "term": "Politique publique",
+    "category": "4. Politiques publiques et comparaison internationale",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Action ou dispositif mis en place par les pouvoirs publics pour atteindre un objectif économique ou social."
+  },
+  {
+    "term": "Réforme de l’assurance chômage",
+    "category": "4. Politiques publiques et comparaison internationale",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Modification des règles relatives à l’indemnisation du chômage et à l’accompagnement des demandeurs d’emploi."
+  },
+  {
+    "term": "Aide à l’embauche",
+    "category": "4. Politiques publiques et comparaison internationale",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Aide financière ou dispositif destiné à encourager le recrutement, selon les conditions prévues."
+  },
+  {
+    "term": "Politique de l’emploi",
+    "category": "4. Politiques publiques et comparaison internationale",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Ensemble des mesures visant à favoriser l’accès à l’emploi et le maintien dans l’emploi."
+  },
+  {
+    "term": "Comparaison internationale",
+    "category": "4. Politiques publiques et comparaison internationale",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Analyse comparant des indicateurs entre plusieurs pays, en tenant compte des différences de méthode et de contexte."
+  },
+  {
+    "term": "Secteur des nouvelles technologies",
+    "category": "4. Politiques publiques et comparaison internationale",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Activités économiques fondées sur le développement ou l’usage de technologies innovantes."
+  },
+  {
+    "term": "Potentiel de création de richesses",
+    "category": "4. Politiques publiques et comparaison internationale",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "definition",
+    "definition": "Capacité d’une économie à produire des biens et services et à générer de la valeur."
+  },
+  {
+    "term": "Baisse / recul / décrochage de la productivité",
+    "category": "5. Expressions et variantes à reconnaître à l’oral",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "variants",
+    "variants": [
+      "Expressions proches utilisées pour décrire une diminution de l’indicateur",
+      "elles ne signifient pas nécessairement que chaque salarié travaille moins efficacement"
+    ]
+  },
+  {
+    "term": "Productivité moyenne",
+    "category": "5. Expressions et variantes à reconnaître à l’oral",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "variants",
+    "variants": [
+      "Valeur moyenne de la productivité pour un ensemble de travailleurs ou d’activités"
+    ]
+  },
+  {
+    "term": "Richesse produite",
+    "category": "5. Expressions et variantes à reconnaître à l’oral",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "variants",
+    "variants": [
+      "Expression générale employée dans l’épisode pour parler de la production ou de la valeur créée"
+    ]
+  },
+  {
+    "term": "Covid / crise sanitaire / pandémie",
+    "category": "5. Expressions et variantes à reconnaître à l’oral",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "variants",
+    "variants": [
+      "Termes utilisés pour désigner la période de crise sanitaire évoquée dans le podcast"
+    ]
+  },
+  {
+    "term": "ASR",
+    "category": "5. Expressions et variantes à reconnaître à l’oral",
+    "part": "PARTIE II — EST-ON MOINS PRODUCTIFS ?",
+    "kind": "variants",
+    "variants": [
+      "Automatic Speech Recognition : reconnaissance automatique de la parole, c’est-à-dire la transcription automatique d’un audio en texte"
+    ]
+  }
+]

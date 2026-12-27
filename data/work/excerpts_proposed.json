@@ -1,0 +1,257 @@
+[
+  {
+    "excerpt_id": "ep1_cartes_1",
+    "recording_id": "ep1_cartes",
+    "split": "dev",
+    "start": 128.67,
+    "end": 266.46,
+    "duration_s": 137.8,
+    "turn_range": [
+      4,
+      7
+    ],
+    "n_terms": 10,
+    "terms": {
+      "Moyen de paiement": 1,
+      "Carte bancaire": 1,
+      "Monnaie électronique": 1,
+      "CB": 2,
+      "Visa / Mastercard": 2,
+      "Solution de paiement": 3,
+      "PayPal": 3,
+      "Apple Pay / Google Pay": 1,
+      "Lydia": 1,
+      "Carte bleue": 5
+    },
+    "mismatch_words": 0,
+    "low_aligned_turns": 0,
+    "first_words": "Et il me semble que CB veut dire carte bleue et que c'est une marque française de moyens d"
+  },
+  {
+    "excerpt_id": "ep2_productivite_1",
+    "recording_id": "ep2_productivite",
+    "split": "test",
+    "start": 135.38,
+    "end": 318.74,
+    "duration_s": 183.4,
+    "turn_range": [
+      10,
+      22
+    ],
+    "n_terms": 15,
+    "terms": {
+      "Productivité": 10,
+      "Productivité du travail": 1,
+      "Productivité apparente du travail": 1,
+      "Valeur ajoutée": 2,
+      "Produit intérieur brut (PIB)": 1,
+      "Production": 1,
+      "Secteur marchand": 2,
+      "Taux d’emploi": 1,
+      "Apprentissage": 1,
+      "Activité partielle": 1,
+      "Facteurs de production": 1,
+      "Tendance pré-Covid": 1,
+      "Baisse / recul / décrochage de la productivité": 3,
+      "Richesse produite": 1,
+      "Covid / crise sanitaire / pandémie": 4
+    },
+    "mismatch_words": 0,
+    "low_aligned_turns": 0,
+    "first_words": "En l'absence de correction, on parlera de productivité apparente du travail. Apparente, ca"
+  },
+  {
+    "excerpt_id": "bcbs239_1",
+    "recording_id": "bcbs239",
+    "split": "dev",
+    "start": 440.5,
+    "end": 636.86,
+    "duration_s": 196.4,
+    "turn_range": [
+      26,
+      40
+    ],
+    "n_terms": 21,
+    "terms": {
+      "Reporting des risques": 1,
+      "Exposition": 1,
+      "Superviseur": 1,
+      "Référentiel": 1,
+      "Data Quality": 1,
+      "Complétude": 1,
+      "Intégrité des données": 1,
+      "Doublon": 1,
+      "Escalade": 1,
+      "Analyse de cause racine": 1,
+      "Plan de remédiation": 1,
+      "Réconciliation": 1,
+      "Architecture des données": 1,
+      "Plateforme de données": 1,
+      "Flux de données": 1,
+      "Vue consolidée": 1,
+      "Automatisation": 1,
+      "Traçabilité": 1,
+      "Reporting": 1,
+      "Indicateur": 1,
+      "Période de crise": 1
+    },
+    "mismatch_words": 0,
+    "low_aligned_turns": 1,
+    "first_words": "Enfin, nous devons contrôler l’intégrité des données, c’est-à-dire nous assurer qu’elles n"
+  },
+  {
+    "excerpt_id": "bcbs239_2",
+    "recording_id": "bcbs239",
+    "split": "test",
+    "start": 744.24,
+    "end": 930.13,
+    "duration_s": 185.9,
+    "turn_range": [
+      48,
+      61
+    ],
+    "n_terms": 8,
+    "terms": {
+      "BCBS 239": 1,
+      "Dictionnaire de données": 1,
+      "Criticité des données": 1,
+      "DSI": 1,
+      "Agrégation": 1,
+      "Traçabilité": 1,
+      "Reporting": 1,
+      "Indicateur": 1
+    },
+    "mismatch_words": 14,
+    "low_aligned_turns": 0,
+    "first_words": "Pour que ces analyses soient pertinentes, les données utilisées doivent être suffisamment "
+  },
+  {
+    "excerpt_id": "blanchiment_1",
+    "recording_id": "blanchiment",
+    "split": "dev",
+    "start": 1489.74,
+    "end": 1684.82,
+    "duration_s": 195.1,
+    "turn_range": [
+      14,
+      14
+    ],
+    "n_terms": 12,
+    "terms": {
+      "Blanchiment de capitaux": 1,
+      "Criminalité financière": 2,
+      "Secret bancaire": 3,
+      "Bénéficiaire effectif": 1,
+      "Registre des bénéficiaires effectifs": 1,
+      "Panama Papers": 1,
+      "Intérêt légitime": 1,
+      "Protection des données": 1,
+      "Vie privée financière": 1,
+      "Atteinte disproportionnée": 1,
+      "Cour de justice de l’Union européenne (CJUE)": 1,
+      "Cour de justice de l’Union européenne": 1
+    },
+    "mismatch_words": 0,
+    "low_aligned_turns": 0,
+    "first_words": "Il fut un temps où tout ce qui se passait sur nos comptes bancaires était couvert par le s"
+  },
+  {
+    "excerpt_id": "blanchiment_2",
+    "recording_id": "blanchiment",
+    "split": "test",
+    "start": 1685.16,
+    "end": 1854.28,
+    "duration_s": 169.1,
+    "turn_range": [
+      15,
+      18
+    ],
+    "n_terms": 8,
+    "terms": {
+      "TRACFIN": 3,
+      "Partenariat public-privé": 1,
+      "Vie privée financière": 1,
+      "Cour de justice de l’Union européenne (CJUE)": 1,
+      "Rapport annuel de TRACFIN": 1,
+      "Cour des comptes": 1,
+      "Transparency International": 1,
+      "Cour de justice de l’Union européenne": 1
+    },
+    "mismatch_words": 0,
+    "low_aligned_turns": 0,
+    "first_words": "Une question que je vous pose, Maxime, d'ailleurs, est-ce que tout ce mécanisme est en tra"
+  },
+  {
+    "excerpt_id": "lcbft_1",
+    "recording_id": "lcbft",
+    "split": "dev",
+    "start": 1246.3,
+    "end": 1441.09,
+    "duration_s": 194.8,
+    "turn_range": [
+      71,
+      83
+    ],
+    "n_terms": 21,
+    "terms": {
+      "LCB-FT": 1,
+      "KYC": 1,
+      "LCB": 1,
+      "FT": 1,
+      "Bénéficiaire effectif": 1,
+      "Relation d’affaires": 1,
+      "Normalisation": 1,
+      "Scénario de détection": 1,
+      "Score de risque / risk score": 1,
+      "Alerte": 1,
+      "Investigation": 1,
+      "Déduplication": 1,
+      "Réconciliation": 1,
+      "Data Lineage": 1,
+      "KPI": 1,
+      "Backlog": 1,
+      "Taux de faux positifs": 1,
+      "Machine Learning": 1,
+      "Explicabilité": 1,
+      "Données d’entraînement": 1,
+      "Data lineage": 1
+    },
+    "mismatch_words": 0,
+    "low_aligned_turns": 0,
+    "first_words": "La normalisation des données permet de réduire certaines incohérences de format. La dédupl"
+  },
+  {
+    "excerpt_id": "lcbft_2",
+    "recording_id": "lcbft",
+    "split": "test",
+    "start": 266.01,
+    "end": 462.41,
+    "duration_s": 196.4,
+    "turn_range": [
+      11,
+      20
+    ],
+    "n_terms": 16,
+    "terms": {
+      "KYC": 3,
+      "PPE": 2,
+      "PEP": 1,
+      "CDD": 1,
+      "EDD": 1,
+      "Bénéficiaire effectif": 2,
+      "Relation d’affaires": 1,
+      "Vigilance renforcée": 2,
+      "Customer due diligence": 1,
+      "Enhanced due diligence": 1,
+      "KYC refresh": 1,
+      "Source of funds": 1,
+      "Source of wealth": 1,
+      "Chaîne de détention": 1,
+      "Profil de risque": 1,
+      "Qualité des données": 1
+    },
+    "mismatch_words": 0,
+    "low_aligned_turns": 0,
+    "first_words": "C’est ici qu’intervient la notion de bénéficiaire effectif. Il s’agit, selon les critères "
+  }
+]

@@ -1,0 +1,52 @@
+{"time": "2026-12-24T16:50:53.858+00:00", "event": "run_started", "meeting_id": "ep1_cartes_1", "enrichment": "none", "llm": "qwen3:4b"}
+{"time": "2026-12-24T16:50:53.864+00:00", "event": "node_started", "node": "check_input", "chunk": 0}
+{"time": "2026-12-24T16:50:53.957+00:00", "event": "input_checked", "ok": true, "problems": [], "enrichment": "none", "glossary_terms": 39}
+{"time": "2026-12-24T16:50:53.958+00:00", "event": "node_finished", "node": "check_input", "status": "running", "error": null}
+{"time": "2026-12-24T16:50:53.969+00:00", "event": "transition", "from": "check_input", "to": "transcribe", "condition": "input_ok"}
+{"time": "2026-12-24T16:50:53.969+00:00", "event": "node_started", "node": "transcribe", "chunk": 0}
+{"time": "2026-12-24T16:50:53.973+00:00", "event": "skill_finished", "skill": "transcribe", "source": "saved transcript", "segments": 27, "passages": 2, "seconds": 17.0, "dropped_segments": 0}
+{"time": "2026-12-24T16:50:53.978+00:00", "event": "node_finished", "node": "transcribe", "status": "running", "error": null}
+{"time": "2026-12-24T16:50:53.986+00:00", "event": "transition", "from": "transcribe", "to": "enrich", "condition": "speech_found"}
+{"time": "2026-12-24T16:50:53.987+00:00", "event": "node_started", "node": "enrich", "chunk": 0}
+{"time": "2026-12-24T16:50:53.988+00:00", "event": "skill_finished", "skill": "enrich", "mode": "none", "added": 0}
+{"time": "2026-12-24T16:50:53.991+00:00", "event": "node_finished", "node": "enrich", "status": "running", "error": null}
+{"time": "2026-12-24T16:50:53.998+00:00", "event": "transition", "from": "enrich", "to": "summarize", "condition": "enriched"}
+{"time": "2026-12-24T16:50:54.000+00:00", "event": "node_started", "node": "summarize", "chunk": 0}
+{"time": "2026-12-24T16:50:58.208+00:00", "event": "llm_call", "skill": "summarize", "ok": true, "chunk": 0, "seconds": 4.2, "prompt_chars": 2321, "attempts": 1, "prompt_tokens": 757, "answer_tokens": 355}
+{"time": "2026-12-24T16:50:58.210+00:00", "event": "skill_finished", "skill": "summarize", "points": 7, "refused": 0, "kept_previous": false}
+{"time": "2026-12-24T16:50:58.213+00:00", "event": "node_finished", "node": "summarize", "status": "running", "error": null}
+{"time": "2026-12-24T16:50:58.221+00:00", "event": "transition", "from": "summarize", "to": "extract", "condition": "summary_updated"}
+{"time": "2026-12-24T16:50:58.223+00:00", "event": "node_started", "node": "extract", "chunk": 0}
+{"time": "2026-12-24T16:51:09.649+00:00", "event": "llm_call", "skill": "extract", "ok": true, "chunk": 0, "seconds": 11.42, "prompt_chars": 3085, "attempts": 1, "prompt_tokens": 941, "answer_tokens": 1014}
+{"time": "2026-12-24T16:51:09.651+00:00", "event": "answer_refused", "skill": "extract", "reason": "recopie du passage", "items": 12, "segments": 16, "retry": true}
+{"time": "2026-12-24T16:51:13.514+00:00", "event": "llm_call", "skill": "extract", "ok": true, "chunk": 0, "seconds": 3.86, "prompt_chars": 3295, "attempts": 1, "prompt_tokens": 993, "answer_tokens": 344}
+{"time": "2026-12-24T16:51:13.516+00:00", "event": "skill_finished", "skill": "extract", "proposed": 4, "added": []}
+{"time": "2026-12-24T16:51:13.519+00:00", "event": "node_finished", "node": "extract", "status": "running", "error": null}
+{"time": "2026-12-24T16:51:13.524+00:00", "event": "transition", "from": "extract", "to": "next_passage", "condition": "items_checked"}
+{"time": "2026-12-24T16:51:13.530+00:00", "event": "node_started", "node": "next_passage", "chunk": 0}
+{"time": "2026-12-24T16:51:13.536+00:00", "event": "node_finished", "node": "next_passage", "status": "running", "error": null}
+{"time": "2026-12-24T16:51:13.541+00:00", "event": "transition", "from": "next_passage", "to": "enrich", "condition": "more_passages"}
+{"time": "2026-12-24T16:51:13.544+00:00", "event": "node_started", "node": "enrich", "chunk": 1}
+{"time": "2026-12-24T16:51:13.545+00:00", "event": "skill_finished", "skill": "enrich", "mode": "none", "added": 0}
+{"time": "2026-12-24T16:51:13.546+00:00", "event": "node_finished", "node": "enrich", "status": "running", "error": null}
+{"time": "2026-12-24T16:51:13.552+00:00", "event": "transition", "from": "enrich", "to": "summarize", "condition": "enriched"}
+{"time": "2026-12-24T16:51:13.555+00:00", "event": "node_started", "node": "summarize", "chunk": 1}
+{"time": "2026-12-24T16:51:18.091+00:00", "event": "llm_call", "skill": "summarize", "ok": true, "chunk": 1, "seconds": 4.53, "prompt_chars": 2509, "attempts": 1, "prompt_tokens": 838, "answer_tokens": 389}
+{"time": "2026-12-24T16:51:18.097+00:00", "event": "skill_finished", "skill": "summarize", "points": 7, "refused": 0, "kept_previous": false}
+{"time": "2026-12-24T16:51:18.099+00:00", "event": "node_finished", "node": "summarize", "status": "running", "error": null}
+{"time": "2026-12-24T16:51:18.103+00:00", "event": "transition", "from": "summarize", "to": "extract", "condition": "summary_updated"}
+{"time": "2026-12-24T16:51:18.106+00:00", "event": "node_started", "node": "extract", "chunk": 1}
+{"time": "2026-12-24T16:51:20.554+00:00", "event": "llm_call", "skill": "extract", "ok": true, "chunk": 1, "seconds": 2.45, "prompt_chars": 2527, "attempts": 1, "prompt_tokens": 768, "answer_tokens": 207}
+{"time": "2026-12-24T16:51:20.557+00:00", "event": "skill_finished", "skill": "extract", "proposed": 2, "added": ["A1"]}
+{"time": "2026-12-24T16:51:20.558+00:00", "event": "node_finished", "node": "extract", "status": "running", "error": null}
+{"time": "2026-12-24T16:51:20.564+00:00", "event": "transition", "from": "extract", "to": "next_passage", "condition": "items_checked"}
+{"time": "2026-12-24T16:51:20.565+00:00", "event": "node_started", "node": "next_passage", "chunk": 1}
+{"time": "2026-12-24T16:51:20.566+00:00", "event": "node_finished", "node": "next_passage", "status": "running", "error": null}
+{"time": "2026-12-24T16:51:20.575+00:00", "event": "transition", "from": "next_passage", "to": "write_minutes", "condition": "all_passages_done"}
+{"time": "2026-12-24T16:51:20.577+00:00", "event": "node_started", "node": "write_minutes", "chunk": 2}
+{"time": "2026-12-24T16:51:20.587+00:00", "event": "skill_finished", "skill": "minutes", "items": 1, "validated": 0}
+{"time": "2026-12-24T16:51:20.589+00:00", "event": "node_finished", "node": "write_minutes", "status": "running", "error": null}
+{"time": "2026-12-24T16:51:20.594+00:00", "event": "transition", "from": "write_minutes", "to": "done", "condition": "minutes_written"}
+{"time": "2026-12-24T16:51:20.596+00:00", "event": "node_started", "node": "done", "chunk": 2}
+{"time": "2026-12-24T16:51:20.597+00:00", "event": "node_finished", "node": "done", "status": "à valider", "error": null}
+{"time": "2026-12-24T16:51:20.602+00:00", "event": "run_finished", "status": "à valider", "error": null, "seconds": 26.7, "asr_s": 17.0, "llm_s": 26.46, "llm_calls": 5}

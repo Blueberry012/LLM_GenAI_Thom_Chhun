@@ -1,0 +1,907 @@
+{
+  "meeting_id": "bcbs239_1",
+  "glossary": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\glossaries\\glossary_bcbs239.json",
+  "part": null,
+  "audio": null,
+  "transcript": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\results\\transcription\\baseline\\bcbs239_1.json",
+  "enrichment": "systematic",
+  "llm": "qwen3:4b",
+  "chunk_seconds": 90.0,
+  "segments": [
+    {
+      "id": "S001",
+      "start": 0.86,
+      "end": 8.32,
+      "text": "Enfin, nous devons contrôler l'intégrité des données, c'est-à-dire nous assurer qu'elles ne sont pas modifiées de manière non autorisée"
+    },
+    {
+      "id": "S002",
+      "start": 8.32,
+      "end": 11.6,
+      "text": "et que leur fiabilité est préservée."
+    },
+    {
+      "id": "S003",
+      "start": 12.46,
+      "end": 18.8,
+      "text": "Pour suivre ces dimensions, nous pouvons définir des indicateurs de qualité ou Data Quality KPIs,"
+    },
+    {
+      "id": "S004",
+      "start": 19.54,
+      "end": 23.88,
+      "text": "par exemple le taux de complétude des chances obligatoires, le nombre de données,"
+    },
+    {
+      "id": "S005",
+      "start": 24.28,
+      "end": 30.7,
+      "text": "l'identifiant en doublant, le pourcentage d'enregistrements rejetés ou le nombre d'anomalies non résolues."
+    },
+    {
+      "id": "S006",
+      "start": 31.2,
+      "end": 37.6,
+      "text": "Ces indicateurs doivent être associés à des seuils d'alerte et à des règles d'escalade."
+    },
+    {
+      "id": "S007",
+      "start": 38.04,
+      "end": 43.82,
+      "text": "Lorsqu'un seuil est dépassé, une notification doit être adressée aux responsables concernés"
+    },
+    {
+      "id": "S008",
+      "start": 43.82,
+      "end": 48.4,
+      "text": "afin qu'une analyse de cause soit réalisée."
+    },
+    {
+      "id": "S009",
+      "start": 49.21,
+      "end": 61.47,
+      "text": "L'objectif n'est pas simplement de mesurer les anomalies, il faut aussi définir un plan de remédiation et identifier un responsable et suivre la résolution jusqu'à la clôture."
+    },
+    {
+      "id": "S010",
+      "start": 61.59,
+      "end": 72.57,
+      "text": "Le troisième sujet de cette réunion concerne l'architecture des données. Dans certaines banques, les données sont réparties entre des applications historiques, des bases relationnelles,"
+    },
+    {
+      "id": "S011",
+      "start": 72.82,
+      "end": 78.48,
+      "text": "ou bien des entrepôts de données, ou bien plus, des plateformes qui sont plus récentes."
+    },
+    {
+      "id": "S012",
+      "start": 79.68,
+      "end": 85.28,
+      "text": "Cette architecture peut rendre justement difficile l'obtention d'une vue consolidée des risques."
+    },
+    {
+      "id": "S013",
+      "start": 86.02,
+      "end": 89.2,
+      "text": "Donc, nous devons cartographier les flux de données,"
+    },
+    {
+      "id": "S014",
+      "start": 89.88,
+      "end": 95.06,
+      "text": "documenter les systèmes sources et identifier les transformations appliquées à chaque étape."
+    },
+    {
+      "id": "S015",
+      "start": 95.96,
+      "end": 97.14,
+      "text": "Prenons un flux."
+    },
+    {
+      "id": "S016",
+      "start": 97.98,
+      "end": 98.48,
+      "text": "Très simple."
+    },
+    {
+      "id": "S017",
+      "start": 99.2,
+      "end": 102.98,
+      "text": "Les données de crédit sont d'abord extraites du système de gestion des prêts."
+    },
+    {
+      "id": "S018",
+      "start": 103.86,
+      "end": 106.98,
+      "text": "Ensuite, elles sont intégrées dans une plateforme de données,"
+    },
+    {
+      "id": "S019",
+      "start": 107.68,
+      "end": 111.12,
+      "text": "puis enrichies avec les informations du référentiel qu'ils ont,"
+    },
+    {
+      "id": "S020",
+      "start": 111.2,
+      "end": 116.84,
+      "text": "et à la fin, elles sont agrégées pour produire un indicateur d'exposition."
+    },
+    {
+      "id": "S021",
+      "start": 118.14,
+      "end": 120.94,
+      "text": "À chaque étape, des contrôles doivent être réalisés."
+    },
+    {
+      "id": "S022",
+      "start": 121.53,
+      "end": 126.93,
+      "text": "Par exemple, le nombre d'enregistrements reçus doit être comparé au nombre d'enregistrements intégrés."
+    },
+    {
+      "id": "S023",
+      "start": 127.85,
+      "end": 132.61,
+      "text": "Les montants agrégués peuvent être rapprochés des données de référence."
+    },
+    {
+      "id": "S024",
+      "start": 133.71,
+      "end": 140.39,
+      "text": "Les rejets ensuite doivent être documentés et les écarts significatifs doivent faire l'objet d'une investigation."
+    },
+    {
+      "id": "S025",
+      "start": 142.03,
+      "end": 144.97,
+      "text": "Ces contrôles participent à la réconciliation des données, c'est-à-dire"
+    },
+    {
+      "id": "S026",
+      "start": 145.3,
+      "end": 149.38,
+      "text": "à la comparaison de résultats issus de plusieurs sources ou traitements"
+    },
+    {
+      "id": "S027",
+      "start": 149.38,
+      "end": 152.96,
+      "text": "afin d'expliquer les différences constatées."
+    },
+    {
+      "id": "S028",
+      "start": 153.78,
+      "end": 156.82,
+      "text": "L'automatisation est également un enjeu majeur."
+    },
+    {
+      "id": "S029",
+      "start": 156.9,
+      "end": 160.18,
+      "text": "Des manipulations manuelles répétées dans des fichiers Excel"
+    },
+    {
+      "id": "S030",
+      "start": 160.18,
+      "end": 162.2,
+      "text": "peuvent introduire des erreurs,"
+    },
+    {
+      "id": "S031",
+      "start": 162.22,
+      "end": 165.3,
+      "text": "rendre les traitements difficiles à reproduire"
+    },
+    {
+      "id": "S032",
+      "start": 165.3,
+      "end": 167.46,
+      "text": "et limiter la traçabilité."
+    },
+    {
+      "id": "S033",
+      "start": 168.6,
+      "end": 172.0,
+      "text": "Cela ne signifie pas que toute intervention humaine doit être supprimée."
+    },
+    {
+      "id": "S034",
+      "start": 172.54,
+      "end": 175.28,
+      "text": "Certaines analyses nécessitent un jugement expert."
+    },
+    {
+      "id": "S035",
+      "start": 175.46,
+      "end": 182.48,
+      "text": "En revanche, les traitements manuels critiques doivent être documentés, contrôlés et réduits lorsque cela est possible."
+    },
+    {
+      "id": "S036",
+      "start": 183.48,
+      "end": 193.04,
+      "text": "L'architecture doit être aussi suffisamment adaptable pour répondre à une demande d'urgence de la direction ou du superviseur, y compris"
+    },
+    {
+      "id": "S037",
+      "start": 193.59,
+      "end": 194.39,
+      "text": "en période de crise."
+    },
+    {
+      "id": "S038",
+      "start": 194.43,
+      "end": 196.63,
+      "text": "Abordons maintenant le reporting des risques."
+    }
+  ],
+  "chunks": [
+    [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013"
+    ],
+    [
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026",
+      "S027",
+      "S028",
+      "S029",
+      "S030",
+      "S031",
+      "S032",
+      "S033",
+      "S034"
+    ],
+    [
+      "S035",
+      "S036",
+      "S037",
+      "S038"
+    ]
+  ],
+  "current_chunk": 3,
+  "summary": [
+    {
+      "text": "Contrôler l'intégrité des données : assurer qu'elles ne sont pas modifiées de manière non autorisée et que leur fiabilité est préservée",
+      "segment_ids": [
+        "S001",
+        "S002"
+      ]
+    },
+    {
+      "text": "Définir des indicateurs de qualité (Data Quality KPIs) : taux de complétude des chances obligatoires, nombre de données, identifiant en doublant, pourcentage d'enregistrements rejetés, nombre d'anomalies non résolues",
+      "segment_ids": [
+        "S003",
+        "S004",
+        "S005"
+      ]
+    },
+    {
+      "text": "Associer les indicateurs à des seuils d'alerte et règles d'escalade",
+      "segment_ids": [
+        "S006"
+      ]
+    },
+    {
+      "text": "Notifier les responsables concernés lorsqu'un seuil est dépassé pour réaliser une analyse de cause",
+      "segment_ids": [
+        "S007"
+      ]
+    },
+    {
+      "text": "Définir un plan de remédiation, identifier un responsable et suivre la résolution jusqu'à la clôture",
+      "segment_ids": [
+        "S009"
+      ]
+    },
+    {
+      "text": "L'architecture des données peut inclure des applications historiques, bases relationnelles, entrepôts de données ou des plateformes plus récentes",
+      "segment_ids": [
+        "S010",
+        "S011"
+      ]
+    },
+    {
+      "text": "Cette architecture rend difficile l'obtention d'une vue consolidée des risques",
+      "segment_ids": [
+        "S012"
+      ]
+    },
+    {
+      "text": "Cartographier les flux de données",
+      "segment_ids": [
+        "S013"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "type": "action",
+      "what": "Définir des indicateurs de qualité (Data Quality KPIs)",
+      "who": null,
+      "when": null,
+      "quote": "Pour suivre ces dimensions, nous pouvons définir des indicateurs de qualité ou Data Quality KPIs",
+      "segment_ids": [
+        "S003"
+      ],
+      "start": 12.46,
+      "end": 18.8,
+      "chunk": 0,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "A2",
+      "type": "action",
+      "what": "Associer les indicateurs à des seuils d'alerte et des règles d'escalade",
+      "who": null,
+      "when": null,
+      "quote": "Ces indicateurs doivent être associés à des seuils d'alerte et à des règles d'escalade.",
+      "segment_ids": [
+        "S006"
+      ],
+      "start": 31.2,
+      "end": 37.6,
+      "chunk": 0,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "A3",
+      "type": "action",
+      "what": "Envoyer une notification aux responsables concernés lorsqu'un seuil est dépassé",
+      "who": null,
+      "when": null,
+      "quote": "Lorsqu'un seuil est dépassé, une notification doit être adressée aux responsables concernés",
+      "segment_ids": [
+        "S007"
+      ],
+      "start": 38.04,
+      "end": 43.82,
+      "chunk": 0,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "A4",
+      "type": "action",
+      "what": "Realiser une analyse de cause après notification",
+      "who": null,
+      "when": null,
+      "quote": "afin qu'une analyse de cause soit réalisée.",
+      "segment_ids": [
+        "S008"
+      ],
+      "start": 43.82,
+      "end": 48.4,
+      "chunk": 0,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    },
+    {
+      "id": "A5",
+      "type": "action",
+      "what": "Définir un plan de remédiation, identifier un responsable et suivre la résolution jusqu'à la clôture",
+      "who": null,
+      "when": null,
+      "quote": "L'objectif n'est pas simplement de mesurer les anomalies, il faut aussi définir un plan de remédiation et identifier un responsable et suivre la résolution jusqu'à la clôture.",
+      "segment_ids": [
+        "S009"
+      ],
+      "start": 49.21,
+      "end": 61.47,
+      "chunk": 0,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "A6",
+      "type": "action",
+      "what": "Cartographier les flux de données",
+      "who": null,
+      "when": null,
+      "quote": "Donc, nous devons cartographier les flux de données",
+      "segment_ids": [
+        "S013"
+      ],
+      "start": 86.02,
+      "end": 89.2,
+      "chunk": 0,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "A7",
+      "type": "action",
+      "what": "Documenter les systèmes sources et identifier les transformations appliquées à chaque étape",
+      "who": null,
+      "when": null,
+      "quote": "documenter les systèmes sources et identifier les transformations appliquées à chaque étape.",
+      "segment_ids": [
+        "S014"
+      ],
+      "start": 89.88,
+      "end": 95.06,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "A8",
+      "type": "action",
+      "what": "Effectuer des contrôles à chaque étape",
+      "who": null,
+      "when": null,
+      "quote": "À chaque étape, des contrôles doivent être réalisés.",
+      "segment_ids": [
+        "S021"
+      ],
+      "start": 118.14,
+      "end": 120.94,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "A9",
+      "type": "action",
+      "what": "Documenter les rejets et investiguer les écarts significatifs",
+      "who": null,
+      "when": null,
+      "quote": "Les rejets ensuite doivent être documentés et les écarts significatifs doivent faire l'objet d'une investigation.",
+      "segment_ids": [
+        "S024"
+      ],
+      "start": 133.71,
+      "end": 140.39,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "A10",
+      "type": "action",
+      "what": "Automatiser les traitements pour réduire les erreurs et améliorer la traçabilité",
+      "who": null,
+      "when": null,
+      "quote": "L'automatisation est également un enjeu majeur.",
+      "segment_ids": [
+        "S028"
+      ],
+      "start": 153.78,
+      "end": 156.82,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "D1",
+      "type": "decision",
+      "what": "Les traitements manuels critiques doivent être documentés, contrôlés et réduits",
+      "who": null,
+      "when": null,
+      "quote": "En revanche, les traitements manuels critiques doivent être documentés, contrôlés et réduits lorsque cela est possible.",
+      "segment_ids": [
+        "S035"
+      ],
+      "start": 175.46,
+      "end": 182.48,
+      "chunk": 2,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    },
+    {
+      "id": "A11",
+      "type": "action",
+      "what": "L'architecture doit être suffisamment adaptable pour répondre à une demande d'urgence de la direction ou du superviseur",
+      "who": null,
+      "when": null,
+      "quote": "L'architecture doit être aussi suffisamment adaptable pour répondre à une demande d'urgence de la direction ou du superviseur, y compris",
+      "segment_ids": [
+        "S036"
+      ],
+      "start": 183.48,
+      "end": 193.04,
+      "chunk": 2,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "term": "Application historique",
+      "definition": "Application ancienne, souvent appelée système legacy, qui reste utilisée dans l’organisation.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S010"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Architecture des données",
+      "definition": "Organisation des systèmes, plateformes, flux et composants qui stockent et transforment les données.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S010"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Base relationnelle",
+      "definition": "Base de données organisée autour de tables liées entre elles.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S010"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Complétude",
+      "definition": "Degré auquel toutes les données nécessaires sont présentes.",
+      "category": "3. Qualité des données et contrôles",
+      "segment_ids": [
+        "S004"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Data Quality KPI",
+      "definition": "Indicateur clé servant à mesurer une dimension de la qualité des données.",
+      "category": "3. Qualité des données et contrôles",
+      "segment_ids": [
+        "S003"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Enregistrement rejeté",
+      "definition": "Enregistrement refusé lors d’un traitement ou d’un contrôle, généralement en raison d’une anomalie.",
+      "category": "3. Qualité des données et contrôles",
+      "segment_ids": [
+        "S005"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Entrepôt de données",
+      "definition": "Plateforme centralisant des données structurées pour l’analyse et le reporting.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S011"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Escalade",
+      "definition": "Transmission d’une anomalie ou d’un problème à un responsable ou à un niveau de contrôle supérieur.",
+      "category": "3. Qualité des données et contrôles",
+      "segment_ids": [
+        "S006"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Flux de données",
+      "definition": "Circulation des données entre systèmes ou étapes de traitement.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S013"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Indicateur",
+      "definition": "Mesure utilisée pour suivre une situation, une performance ou un niveau de risque.",
+      "category": "5. Reporting et pilotage",
+      "segment_ids": [
+        "S003",
+        "S006"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Intégrité des données",
+      "definition": "Préservation de l’exactitude et de la cohérence des données, notamment contre les modifications non autorisées.",
+      "category": "3. Qualité des données et contrôles",
+      "segment_ids": [
+        "S001"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Plan de remédiation",
+      "definition": "Plan d’actions destiné à corriger une anomalie et à limiter son risque de réapparition.",
+      "category": "3. Qualité des données et contrôles",
+      "segment_ids": [
+        "S009"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Seuil d’alerte",
+      "definition": "Valeur ou condition à partir de laquelle un contrôle déclenche une alerte.",
+      "category": "3. Qualité des données et contrôles",
+      "segment_ids": [
+        "S006"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Vue consolidée",
+      "definition": "Vue unifiée obtenue en regroupant des informations provenant de plusieurs sources.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S012"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Automatisation",
+      "definition": "Exécution d’un traitement par un système avec une intervention manuelle réduite.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S028"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Exposition",
+      "definition": "Montant ou position financière à risque vis-à-vis d’un client, d’une contrepartie ou d’un ensemble d’activités.",
+      "category": "1. Références réglementaires et notions de risque",
+      "segment_ids": [
+        "S020"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Fichier Excel",
+      "definition": "Fichier de tableur pouvant être utilisé pour des analyses ou manipulations manuelles de données.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S029"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Indicateur",
+      "definition": "Mesure utilisée pour suivre une situation, une performance ou un niveau de risque.",
+      "category": "5. Reporting et pilotage",
+      "segment_ids": [
+        "S020"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Plateforme de données",
+      "definition": "Environnement technologique permettant de collecter, stocker, transformer et exploiter des données.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S018"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Réconciliation",
+      "definition": "Comparaison de données ou de résultats pour identifier et expliquer les écarts.",
+      "category": "3. Qualité des données et contrôles",
+      "segment_ids": [
+        "S025"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Référentiel",
+      "definition": "Ensemble structuré de données de référence partagées et maintenues selon des règles définies.",
+      "category": "2. Gouvernance des données et responsabilités",
+      "segment_ids": [
+        "S019"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Système source",
+      "definition": "Système dans lequel une donnée est initialement produite ou enregistrée.",
+      "category": "2. Gouvernance des données et responsabilités",
+      "segment_ids": [
+        "S014"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Transformation",
+      "definition": "Opération appliquée aux données, par exemple un filtrage, un enrichissement, un calcul ou une conversion de format.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S014"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Traçabilité",
+      "definition": "Capacité à retrouver l’origine, les transformations et les actions appliquées à une donnée.",
+      "category": "4. Architecture et traitement des données",
+      "segment_ids": [
+        "S032"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Période de crise",
+      "definition": "Période durant laquelle les conditions de marché ou de fonctionnement se dégradent et exigent une information rapide.",
+      "category": "5. Reporting et pilotage",
+      "segment_ids": [
+        "S037"
+      ],
+      "chunk": 2
+    },
+    {
+      "term": "Reporting des risques",
+      "definition": "Production et présentation d’informations permettant de suivre et de piloter les risques.",
+      "category": "1. Références réglementaires et notions de risque",
+      "segment_ids": [
+        "S038"
+      ],
+      "chunk": 2
+    },
+    {
+      "term": "Superviseur",
+      "definition": "Autorité ou instance chargée de surveiller le respect des exigences applicables à un établissement.",
+      "category": "1. Références réglementaires et notions de risque",
+      "segment_ids": [
+        "S036"
+      ],
+      "chunk": 2
+    }
+  ],
+  "rejected": [
+    {
+      "skill": "extract",
+      "chunk": 2,
+      "item": {
+        "type": "open_question",
+        "what": "Comment l'architecture doit-elle être suffisamment adaptable pour répondre à une demande d'urgence de la direction ou du superviseur, y compris en période de crise ?",
+        "who": null,
+        "when": null,
+        "quote": "L'architecture doit être aussi suffisamment adaptable pour répondre à une demande d'urgence de la direction ou du superviseur, y compris\n[S037 03:14] en période de crise.",
+        "segments": [
+          "S036 03:03",
+          "S037 03:14"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    }
+  ],
+  "status": "à valider",
+  "error": "",
+  "visited_nodes": [
+    "check_input",
+    "transcribe",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "write_minutes",
+    "done"
+  ],
+  "transitions": [
+    {
+      "from": "check_input",
+      "to": "transcribe",
+      "condition": "input_ok"
+    },
+    {
+      "from": "transcribe",
+      "to": "enrich",
+      "condition": "speech_found"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "write_minutes",
+      "condition": "all_passages_done"
+    },
+    {
+      "from": "write_minutes",
+      "to": "done",
+      "condition": "minutes_written"
+    }
+  ],
+  "timings": {
+    "asr_s": 20.7,
+    "llm_s": 29.68,
+    "llm_calls": 6
+  }
+}

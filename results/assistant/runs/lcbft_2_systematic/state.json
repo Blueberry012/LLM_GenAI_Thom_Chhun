@@ -1,0 +1,621 @@
+{
+  "meeting_id": "lcbft_2",
+  "glossary": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\glossaries\\glossary_aml_cft.json",
+  "part": null,
+  "audio": null,
+  "transcript": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\results\\transcription\\baseline\\lcbft_2.json",
+  "enrichment": "systematic",
+  "llm": "qwen3:4b",
+  "chunk_seconds": 90.0,
+  "segments": [
+    {
+      "id": "S001",
+      "start": 1.08,
+      "end": 6.12,
+      "text": "C'est ici qu'intervient la notion de bénéficiaire effectif."
+    },
+    {
+      "id": "S002",
+      "start": 6.26,
+      "end": 16.04,
+      "text": "Il s'agit selon les critères juridiques qui sont appliqués de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société,"
+    },
+    {
+      "id": "S003",
+      "start": 16.96,
+      "end": 19.18,
+      "text": "que ce soit d'une manière directe ou indirecte."
+    },
+    {
+      "id": "S004",
+      "start": 20.02,
+      "end": 31.88,
+      "text": "Afin de mettre tout ça au clair, imaginons une société ou une entreprise commerciale qui est détenue par plusieurs holdings et ces holdings-là sont établis dans différents pays."
+    },
+    {
+      "id": "S005",
+      "start": 32.54,
+      "end": 44.0,
+      "text": "L'analyse du bénéficiaire effectif nécessite alors de remonter la chaîne de détention, de reconstituer les liens de contrôle et de vérifier que les informations recueillies sont cohérentes."
+    },
+    {
+      "id": "S006",
+      "start": 45.72,
+      "end": 54.46,
+      "text": "Cette étape peut faire appel à des registres officiels, à des documents d'identification et à des outils de filtrage spécialisés."
+    },
+    {
+      "id": "S007",
+      "start": 55.04,
+      "end": 61.7,
+      "text": "Un autre concept important est celui du PPE ou Personne Politiquement Exposée."
+    },
+    {
+      "id": "S008",
+      "start": 61.76,
+      "end": 67.72,
+      "text": "En anglais, on parle du PEP pour Politically Exposed Person."
+    },
+    {
+      "id": "S009",
+      "start": 68.41,
+      "end": 73.93,
+      "text": "Il s'agit de personnes exerçant ou ayant exercé certaines fonctions publiques importantes"
+    },
+    {
+      "id": "S010",
+      "start": 73.93,
+      "end": 79.69,
+      "text": "ainsi que les conditions prévues par la réglementation de membres de leur famille"
+    },
+    {
+      "id": "S011",
+      "start": 79.69,
+      "end": 84.67,
+      "text": "ou de personnes qui leur sont étroitement associées."
+    },
+    {
+      "id": "S012",
+      "start": 85.75,
+      "end": 90.75,
+      "text": "Le statut de PPE ne signifie pas qu'une personne a commis une infraction"
+    },
+    {
+      "id": "S013",
+      "start": 91.38,
+      "end": 97.68,
+      "text": "mais il constitue un facteur de risque qui peut justifier des mesures de vigilance renforcées."
+    },
+    {
+      "id": "S014",
+      "start": 98.7,
+      "end": 105.88,
+      "text": "Nous devons alors distinguer le Customer Due Diligence, souvent abrégé CDD,"
+    },
+    {
+      "id": "S015",
+      "start": 105.94,
+      "end": 110.88,
+      "text": "de l'Unset Due Diligence ou EDD en anglais."
+    },
+    {
+      "id": "S016",
+      "start": 111.96,
+      "end": 116.64,
+      "text": "Le premier désigne des diligences de connaissance et de vigilance appliquées au client."
+    },
+    {
+      "id": "S017",
+      "start": 117.42,
+      "end": 123.82,
+      "text": "La seconde correspond à des mesures de vigilance renforcées lorsque le niveau de risque le justifie."
+    },
+    {
+      "id": "S018",
+      "start": 125.52,
+      "end": 131.0,
+      "text": "Dans la pratique, ces informations ne sont pas toujours disponibles dans un seul système."
+    },
+    {
+      "id": "S019",
+      "start": 131.0,
+      "end": 133.06,
+      "text": "Les données coïncident."
+    },
+    {
+      "id": "S020",
+      "start": 133.59,
+      "end": 143.89,
+      "text": "peuvent être répartis entre un outil de gestion, de la relation client, un référencier client, un système documentaire et une plateforme de conformité."
+    },
+    {
+      "id": "S021",
+      "start": 145.47,
+      "end": 148.09,
+      "text": "Cette fragmentation pose un problème de qualité des données."
+    },
+    {
+      "id": "S022",
+      "start": 148.27,
+      "end": 158.19,
+      "text": "Un client peut être enregistré sous plusieurs identifiants, son adresse peut être obsolète ou son activité professionnelle ne peut pas être correctement renseignée."
+    },
+    {
+      "id": "S023",
+      "start": 159.1,
+      "end": 163.44,
+      "text": "Il faut donc s'assurer que les données sont suffisamment complètes, exactes et à jour."
+    },
+    {
+      "id": "S024",
+      "start": 164.52,
+      "end": 173.34,
+      "text": "Le processus de QIC refresh ou actualisation du QIC permet de revoir périodiquement les informations relatives aux clients"
+    },
+    {
+      "id": "S025",
+      "start": 173.34,
+      "end": 180.22,
+      "text": "selon leurs profits de risque ou bien les applications applicables."
+    },
+    {
+      "id": "S026",
+      "start": 181.69,
+      "end": 190.57,
+      "text": "Enfin, la notion de source of funds désigne l'origine des fonds utilisés dans une opération ou dans la relation d'affaires."
+    },
+    {
+      "id": "S027",
+      "start": 191.29,
+      "end": 196.79,
+      "text": "La source of wealth renvoie plutôt à l'origine du patrimoine global d'une personne."
+    }
+  ],
+  "chunks": [
+    [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012"
+    ],
+    [
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025"
+    ],
+    [
+      "S026",
+      "S027"
+    ]
+  ],
+  "current_chunk": 3,
+  "summary": [
+    {
+      "text": "C'est ici qu'intervient la notion de bénéficiaire effectif",
+      "segment_ids": [
+        "S001"
+      ]
+    },
+    {
+      "text": "Il s'agit selon les critères juridiques qui sont appliqués de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société",
+      "segment_ids": [
+        "S002"
+      ]
+    },
+    {
+      "text": "Que ce soit d'une manière directe ou indirecte",
+      "segment_ids": [
+        "S003"
+      ]
+    },
+    {
+      "text": "Afin de mettre tout ça au clair, imaginons une société ou une entreprise commerciale qui est détenue par plusieurs holdings et ces holdings-là sont établis dans différents pays",
+      "segment_ids": [
+        "S004"
+      ]
+    },
+    {
+      "text": "L'analyse du bénéficiaire effectif nécessite alors de remonter la chaîne de détention, de reconstituer les liens de contrôle et de vérifier que les informations recueillies sont cohérentes",
+      "segment_ids": [
+        "S005"
+      ]
+    },
+    {
+      "text": "Cette étape peut faire appel à des registres officiels, à des documents d'identification et à des outils de filtrage spécialisés",
+      "segment_ids": [
+        "S006"
+      ]
+    },
+    {
+      "text": "Un autre concept important est celui du PPE ou Personne Politiquement Exposée",
+      "segment_ids": [
+        "S007"
+      ]
+    },
+    {
+      "text": "En anglais, on parle du PEP pour Politically Exposed Person",
+      "segment_ids": [
+        "S008"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "type": "action",
+      "what": "Mettre en place un processus de QIC refresh pour revoir périodiquement les informations relatives aux clients selon leurs profits de risque ou bien les applications applicables",
+      "who": null,
+      "when": null,
+      "quote": "Le processus de QIC refresh ou actualisation du QIC permet de revoir périodiquement les informations relatives aux clients selon leurs profits de risque ou bien les applications applicables.",
+      "segment_ids": [
+        "S024",
+        "S025"
+      ],
+      "start": 164.52,
+      "end": 180.22,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    },
+    {
+      "id": "D1",
+      "type": "decision",
+      "what": "Distancer le Customer Due Diligence (CDD) de l'Unset Due Diligence (EDD)",
+      "who": null,
+      "when": null,
+      "quote": "Nous devons alors distinguer le Customer Due Diligence, souvent abrégé CDD, de l'Unset Due Diligence ou EDD en anglais.",
+      "segment_ids": [
+        "S014",
+        "S015"
+      ],
+      "start": 98.7,
+      "end": 110.88,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "term": "Bénéficiaire effectif",
+      "definition": "Personne physique qui possède ou contrôle effectivement une entité, selon les critères légaux applicables.",
+      "category": "2. Connaissance du client et vigilance",
+      "segment_ids": [
+        "S001",
+        "S005"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Chaîne de détention",
+      "definition": "Ensemble des participations directes et indirectes permettant d’identifier la propriété d’une entité.",
+      "category": "2. Connaissance du client et vigilance",
+      "segment_ids": [
+        "S005"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "PEP",
+      "definition": "Politically Exposed Person : équivalent anglais de PPE.",
+      "category": "1. Acronymes et organismes",
+      "segment_ids": [
+        "S008"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "PPE",
+      "definition": "Personne politiquement exposée : personne exerçant ou ayant exercé certaines fonctions publiques importantes.",
+      "category": "1. Acronymes et organismes",
+      "segment_ids": [
+        "S007",
+        "S012"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "CDD",
+      "definition": "Customer Due Diligence : diligences de connaissance et de vigilance à l’égard du client.",
+      "category": "1. Acronymes et organismes",
+      "segment_ids": [
+        "S014"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Customer due diligence",
+      "definition": "Ensemble des diligences de connaissance et de vigilance concernant un client.",
+      "category": "2. Connaissance du client et vigilance",
+      "segment_ids": [
+        "S014"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "EDD",
+      "definition": "Enhanced Due Diligence : mesures de vigilance renforcée.",
+      "category": "1. Acronymes et organismes",
+      "segment_ids": [
+        "S015"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Qualité des données",
+      "definition": "Degré d’exactitude, de complétude, de cohérence et d’actualité des données.",
+      "category": "6. Données, indicateurs et Machine Learning",
+      "segment_ids": [
+        "S021"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Vigilance renforcée",
+      "definition": "Mesures supplémentaires appliquées lorsque le niveau de risque ou la réglementation le justifie.",
+      "category": "2. Connaissance du client et vigilance",
+      "segment_ids": [
+        "S013",
+        "S017"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Relation d’affaires",
+      "definition": "Relation professionnelle entre un client et un établissement assujetti, dans le cadre de ses activités.",
+      "category": "2. Connaissance du client et vigilance",
+      "segment_ids": [
+        "S026"
+      ],
+      "chunk": 2
+    },
+    {
+      "term": "Source of funds",
+      "definition": "Origine des fonds utilisés dans une opération ou une relation d’affaires.",
+      "category": "2. Connaissance du client et vigilance",
+      "segment_ids": [
+        "S026"
+      ],
+      "chunk": 2
+    },
+    {
+      "term": "Source of wealth",
+      "definition": "Origine du patrimoine global d’une personne.",
+      "category": "2. Connaissance du client et vigilance",
+      "segment_ids": [
+        "S027"
+      ],
+      "chunk": 2
+    }
+  ],
+  "rejected": [
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "Il s'agit de personnes exerçant ou ayant exercé certaines fonctions publiques importantes",
+        "segments": [
+          "S009"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "ainsi que les conditions prévues par la réglementation de membres de leur famille",
+        "segments": [
+          "S010"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "ou de personnes qui leur sont étroitement associées",
+        "segments": [
+          "S011"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "Le statut de PPE ne signifie pas qu'une personne a commis une infraction",
+        "segments": [
+          "S012"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "extract",
+      "chunk": 0,
+      "item": {
+        "type": "open_question",
+        "what": "Quel est le statut de PPE ou PEP pour les personnes qui ne sont pas des personnes physiques ?",
+        "who": null,
+        "when": null,
+        "quote": "Le statut de PPE ne signifie pas qu'une personne a commis une infraction",
+        "segments": [
+          "S012 01:26"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Quel est le processus pour garantir que les données sont suffisamment complètes, exactes et à jour ?",
+        "who": null,
+        "when": null,
+        "quote": "Il faut donc s'assurer que les données sont suffisamment complètes, exactes et à jour.",
+        "segments": [
+          "S023"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 2,
+      "item": {
+        "type": "open_question",
+        "what": "Quelle est la différence entre la notion de source of funds et la source of wealth ?",
+        "who": null,
+        "when": null,
+        "quote": "Enfin, la notion de source of funds désigne l'origine des fonds utilisés dans une op. ou dans la relation d'affaires.",
+        "segments": [
+          "S026 03:02"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 2,
+      "item": {
+        "type": "open_question",
+        "what": "Quelle est l'origine du patrimoine global d'une personne ?",
+        "who": null,
+        "when": null,
+        "quote": "La source of wealth renvoie plutôt à l'origine du patrimoine global d'une personne.",
+        "segments": [
+          "S027 03:11"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    }
+  ],
+  "status": "à valider",
+  "error": "",
+  "visited_nodes": [
+    "check_input",
+    "transcribe",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "write_minutes",
+    "done"
+  ],
+  "transitions": [
+    {
+      "from": "check_input",
+      "to": "transcribe",
+      "condition": "input_ok"
+    },
+    {
+      "from": "transcribe",
+      "to": "enrich",
+      "condition": "speech_found"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "write_minutes",
+      "condition": "all_passages_done"
+    },
+    {
+      "from": "write_minutes",
+      "to": "done",
+      "condition": "minutes_written"
+    }
+  ],
+  "timings": {
+    "asr_s": 19.3,
+    "llm_s": 23.48,
+    "llm_calls": 6
+  }
+}

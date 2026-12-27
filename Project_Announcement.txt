@@ -1,0 +1,49 @@
+Generative AI Project Proposals
+You will work in small groups of 4 or 5 students to design and implement a practical GenAI system based on one of the six proposed projects below.
+
+You can choose either Google ADK with Google Cloud Services, or Ollama.
+
+You may choose one of the following projects:
+
+1.              Domain Specific Agent Harness (4)
+
+2.              Personalized Learning Agent (4)
+
+3.              Regulatory Investigation Assistant for Credit Risk (5)
+
+4.              Market Movement Investigation Agents (5)
+
+5.              Local Meeting Transcription and Knowledge Assistant (4)
+
+6.              Typed Decision Layer for Agentic Workflows (5)
+
+Group Formation
+•    Each group must include 4 or 5 students. The number in parentheses beside each project indicates the required group size.
+
+•    Groups must select one project from the list above.
+
+•    Please fill in the Google Sheet with your group members’ names and selected project before November 16.
+
+Group registration sheet
+
+Common technical requirements
+•    All projects must use open-source or academic-friendly LLMs and tools.
+
+•    Local inference with Ollama or online access via Google AI SDK (Gemini, Vertex AI) are both accepted.
+
+•    Each submission must be fully reproducible on a standard environment.
+
+Every project must include a modular implementation, at least three reusable skills, validated tool interfaces, explicit state and workflow control, execution limits, error handling and inspectable traces. Use open-source components where practical. A web interface, desktop interface or CLI is acceptable if it supports a clear demonstration.
+
+Students may use generative AI tools to support development, but must explain their own engineering choices, testing, evaluation and limitations. The final submission must include modular code and evidence, not only a notebook or a polished interface.
+
+Deliverables
+1. Report : pdf to be submitted
+
+2. Source code: link to the Github/ Gitlab to be added to the excel sheet
+
+3. Working application and demo.
+
+4. Evaluation notebook or scripts.
+
+5. Slide deck. 

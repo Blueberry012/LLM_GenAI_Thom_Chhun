@@ -1,0 +1,77 @@
+{
+  "model": "large-v2",
+  "resolved": [
+    {
+      "at": "00:10",
+      "pdf": "reportings",
+      "whisper": "reporting",
+      "context": "les … doivent aussi permettre",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "00:21",
+      "pdf": "des risques.",
+      "whisper": "de risque. Donc,",
+      "context": "dans la couverture … ",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:35",
+      "pdf": "aux destinataires concernés.",
+      "whisper": "au destinataire.",
+      "context": "documenté et communiqué … ",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:59",
+      "pdf": "∅",
+      "whisper": "C'est-à-dire,",
+      "context": "améliorer la documentation … nous devons disposer",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:02",
+      "pdf": "métier",
+      "whisper": "métiers",
+      "context": "disposer de définitions … communes d un",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "01:29",
+      "pdf": "∅",
+      "whisper": "priorité",
+      "context": "la quatrième … consiste à améliorer",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:18",
+      "pdf": "Risques,",
+      "whisper": "risque,",
+      "context": "métiers la fonction … la finance la",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "02:49",
+      "pdf": "∅",
+      "whisper": "conformes. L'objectif final est de permettre à la banque de prendre des décisions",
+      "context": "moment et suffisamment … complètes pour identifier",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:51",
+      "pdf": "∅",
+      "whisper": "et",
+      "context": "complètes pour identifier … mesurer",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    }
+  ]
+}

@@ -1,0 +1,2693 @@
+{
+  "audio": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\audio\\ep1_cartes_1.wav",
+  "duration_s": 138.19,
+  "elapsed_s": 17.0,
+  "rtf": 0.123,
+  "settings": {
+    "language": "fr",
+    "beam_size": 5,
+    "initial_prompt": null,
+    "hotwords": null,
+    "word_timestamps": true,
+    "vad_filter": false,
+    "condition_on_previous_text": false,
+    "mode": "chunked",
+    "max_chunk_s": 25.0
+  },
+  "n_chunks": 7,
+  "chunks": [
+    [
+      0.79,
+      23.69
+    ],
+    [
+      23.9,
+      42.79
+    ],
+    [
+      43.35,
+      65.74
+    ],
+    [
+      65.82,
+      90.28
+    ],
+    [
+      90.49,
+      101.0
+    ],
+    [
+      104.54,
+      122.99
+    ],
+    [
+      122.99,
+      138.19
+    ]
+  ],
+  "text": "Et il me semble que CB veut dire carte bleue et que c'est une marque française de moyens de paiement concurrent de Visa, mais je n'ai pas le système en tête exactement. Contrairement à ce qu'on peut croire, CB, ça ne veut pas dire carte bleue, mais groupement de cartes bancaires. Carte bleue, c'était la marque de la première carte de paiement française. Elle a été absorbée par Visa en 2010. Autres instruments de paiement recensés dans la loi, les virements, les prélèvements, les chèques, les titres de restaurant et la monnaie électronique. Par exemple, l'argent stocké sur une carte cadeau. Ces instruments peuvent être conjugués à des solutions de paiement qui peuvent prendre plusieurs formes. Les portefeuilles électroniques de Google Pay ou Paypal, qui stockent une version dématérialisée de nos cartes bancaires. La solution de paiement mobile Lydia, qui propose de faire des virements à partir de nos numéros de téléphone au lieu de nos coordonnées bancaires. ou encore Wiro, une solution de paiement instantanée de compte à compte à partir d'un numéro de téléphone ou d'un e-mail. À chaque fois qu'un instrument et une solution de paiement sont utilisés, les intermédiaires sont rémunérés. C'est notamment pour ça que certaines banques proposent des cartes gratuites, parce qu'elles sont très heureuses de vous compter parmi leurs clients, mais pas que. C'est aussi parce qu'elles perçoivent des frais, dits d'interchange, à chaque fois que la dite carte est utilisée. Et les données liées à nos paiements sont aussi une source d'enrichissement. Comme les coûts liés à l'utilisation des instruments et des solutions de paiement ne sont pas toujours visibles pour nous, les utilisateurs, ce sont d'autres critères que le prix qui vont nous orienter à choisir de régler de telle ou telle façon. PayPal, je m'en sers pas mal pour tout ce qui est abonnement type Netflix, etc. Parce que si je change de carte bleue, comme ça arrivait récemment, je change juste mes cartes bleues dans Paypal et ça change du coup le moyen de paiement, enfin je veux dire automatiquement, ce qui est vide, tout le côté, l'abonnement n'est pas reconduit parce que j'ai oublié de changer la carte bleue sur tel ou tel service. C'est vachement pratique.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.79,
+      "end": 11.73,
+      "text": "Et il me semble que CB veut dire carte bleue et que c'est une marque française de moyens de paiement concurrent de Visa, mais je n'ai pas le système en tête exactement.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Et",
+          "start": 0.79,
+          "end": 1.01,
+          "p": 0.702
+        },
+        {
+          "w": "il",
+          "start": 1.01,
+          "end": 1.15,
+          "p": 1.0
+        },
+        {
+          "w": "me",
+          "start": 1.15,
+          "end": 1.31,
+          "p": 1.0
+        },
+        {
+          "w": "semble",
+          "start": 1.31,
+          "end": 1.59,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 1.59,
+          "end": 1.77,
+          "p": 1.0
+        },
+        {
+          "w": "CB",
+          "start": 1.77,
+          "end": 1.99,
+          "p": 0.965
+        },
+        {
+          "w": "veut",
+          "start": 1.99,
+          "end": 2.17,
+          "p": 0.998
+        },
+        {
+          "w": "dire",
+          "start": 2.17,
+          "end": 2.35,
+          "p": 1.0
+        },
+        {
+          "w": "carte",
+          "start": 2.35,
+          "end": 2.57,
+          "p": 0.968
+        },
+        {
+          "w": "bleue",
+          "start": 2.57,
+          "end": 2.95,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 2.95,
+          "end": 3.11,
+          "p": 0.657
+        },
+        {
+          "w": "que",
+          "start": 3.11,
+          "end": 3.31,
+          "p": 1.0
+        },
+        {
+          "w": "c",
+          "start": 3.31,
+          "end": 3.43,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 3.43,
+          "end": 3.63,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 3.63,
+          "end": 4.51,
+          "p": 0.999
+        },
+        {
+          "w": "marque",
+          "start": 4.51,
+          "end": 4.79,
+          "p": 1.0
+        },
+        {
+          "w": "française",
+          "start": 4.79,
+          "end": 5.41,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 5.41,
+          "end": 5.85,
+          "p": 0.999
+        },
+        {
+          "w": "moyens",
+          "start": 5.85,
+          "end": 6.11,
+          "p": 0.991
+        },
+        {
+          "w": "de",
+          "start": 6.11,
+          "end": 6.35,
+          "p": 1.0
+        },
+        {
+          "w": "paiement",
+          "start": 6.35,
+          "end": 6.81,
+          "p": 0.999
+        },
+        {
+          "w": "concurrent",
+          "start": 6.81,
+          "end": 7.79,
+          "p": 0.768
+        },
+        {
+          "w": "de",
+          "start": 7.79,
+          "end": 8.11,
+          "p": 0.878
+        },
+        {
+          "w": "Visa,",
+          "start": 8.11,
+          "end": 8.31,
+          "p": 0.833
+        },
+        {
+          "w": "mais",
+          "start": 8.41,
+          "end": 8.51,
+          "p": 0.996
+        },
+        {
+          "w": "je",
+          "start": 8.51,
+          "end": 8.79,
+          "p": 0.514
+        },
+        {
+          "w": "n",
+          "start": 8.79,
+          "end": 9.25,
+          "p": 0.988
+        },
+        {
+          "w": "'ai",
+          "start": 9.25,
+          "end": 10.21,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 10.21,
+          "end": 10.31,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 10.31,
+          "end": 10.37,
+          "p": 0.999
+        },
+        {
+          "w": "système",
+          "start": 10.37,
+          "end": 10.75,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 10.75,
+          "end": 11.09,
+          "p": 1.0
+        },
+        {
+          "w": "tête",
+          "start": 11.09,
+          "end": 11.35,
+          "p": 1.0
+        },
+        {
+          "w": "exactement.",
+          "start": 11.35,
+          "end": 11.73,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 13.03,
+      "end": 18.75,
+      "text": "Contrairement à ce qu'on peut croire, CB, ça ne veut pas dire carte bleue, mais groupement de cartes bancaires.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Contrairement",
+          "start": 13.03,
+          "end": 13.55,
+          "p": 0.998
+        },
+        {
+          "w": "à",
+          "start": 13.55,
+          "end": 13.69,
+          "p": 1.0
+        },
+        {
+          "w": "ce",
+          "start": 13.69,
+          "end": 13.71,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 13.71,
+          "end": 13.79,
+          "p": 1.0
+        },
+        {
+          "w": "'on",
+          "start": 13.79,
+          "end": 13.89,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 13.89,
+          "end": 13.93,
+          "p": 1.0
+        },
+        {
+          "w": "croire,",
+          "start": 13.93,
+          "end": 14.45,
+          "p": 1.0
+        },
+        {
+          "w": "CB,",
+          "start": 14.59,
+          "end": 15.13,
+          "p": 1.0
+        },
+        {
+          "w": "ça",
+          "start": 15.29,
+          "end": 15.63,
+          "p": 1.0
+        },
+        {
+          "w": "ne",
+          "start": 15.63,
+          "end": 15.75,
+          "p": 1.0
+        },
+        {
+          "w": "veut",
+          "start": 15.75,
+          "end": 15.85,
+          "p": 0.999
+        },
+        {
+          "w": "pas",
+          "start": 15.85,
+          "end": 15.99,
+          "p": 1.0
+        },
+        {
+          "w": "dire",
+          "start": 15.99,
+          "end": 16.21,
+          "p": 1.0
+        },
+        {
+          "w": "carte",
+          "start": 16.21,
+          "end": 16.49,
+          "p": 0.999
+        },
+        {
+          "w": "bleue,",
+          "start": 16.49,
+          "end": 16.97,
+          "p": 1.0
+        },
+        {
+          "w": "mais",
+          "start": 16.97,
+          "end": 17.33,
+          "p": 1.0
+        },
+        {
+          "w": "groupement",
+          "start": 17.33,
+          "end": 17.87,
+          "p": 0.994
+        },
+        {
+          "w": "de",
+          "start": 17.87,
+          "end": 17.93,
+          "p": 1.0
+        },
+        {
+          "w": "cartes",
+          "start": 17.93,
+          "end": 18.37,
+          "p": 0.921
+        },
+        {
+          "w": "bancaires.",
+          "start": 18.37,
+          "end": 18.75,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 19.49,
+      "end": 23.15,
+      "text": "Carte bleue, c'était la marque de la première carte de paiement française.",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Carte",
+          "start": 19.49,
+          "end": 20.01,
+          "p": 0.998
+        },
+        {
+          "w": "bleue,",
+          "start": 20.01,
+          "end": 20.47,
+          "p": 0.995
+        },
+        {
+          "w": "c",
+          "start": 20.47,
+          "end": 20.71,
+          "p": 1.0
+        },
+        {
+          "w": "'était",
+          "start": 20.71,
+          "end": 20.91,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 20.91,
+          "end": 21.03,
+          "p": 1.0
+        },
+        {
+          "w": "marque",
+          "start": 21.03,
+          "end": 21.37,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 21.37,
+          "end": 21.57,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 21.57,
+          "end": 21.65,
+          "p": 1.0
+        },
+        {
+          "w": "première",
+          "start": 21.65,
+          "end": 22.01,
+          "p": 0.996
+        },
+        {
+          "w": "carte",
+          "start": 22.01,
+          "end": 22.35,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 22.35,
+          "end": 22.51,
+          "p": 1.0
+        },
+        {
+          "w": "paiement",
+          "start": 22.51,
+          "end": 22.81,
+          "p": 1.0
+        },
+        {
+          "w": "française.",
+          "start": 22.81,
+          "end": 23.15,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 23.9,
+      "end": 26.28,
+      "text": "Elle a été absorbée par Visa en 2010.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Elle",
+          "start": 23.9,
+          "end": 24.16,
+          "p": 0.912
+        },
+        {
+          "w": "a",
+          "start": 24.16,
+          "end": 24.26,
+          "p": 0.999
+        },
+        {
+          "w": "été",
+          "start": 24.26,
+          "end": 24.42,
+          "p": 0.999
+        },
+        {
+          "w": "absorbée",
+          "start": 24.42,
+          "end": 24.92,
+          "p": 0.997
+        },
+        {
+          "w": "par",
+          "start": 24.92,
+          "end": 25.04,
+          "p": 0.998
+        },
+        {
+          "w": "Visa",
+          "start": 25.04,
+          "end": 25.38,
+          "p": 0.886
+        },
+        {
+          "w": "en",
+          "start": 25.38,
+          "end": 25.88,
+          "p": 0.968
+        },
+        {
+          "w": "2010.",
+          "start": 25.88,
+          "end": 26.28,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 29.56,
+      "end": 32.46,
+      "text": "Autres instruments de paiement recensés dans la loi,",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Autres",
+          "start": 29.56,
+          "end": 30.24,
+          "p": 0.915
+        },
+        {
+          "w": "instruments",
+          "start": 30.24,
+          "end": 30.62,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 30.62,
+          "end": 30.86,
+          "p": 0.999
+        },
+        {
+          "w": "paiement",
+          "start": 30.86,
+          "end": 31.3,
+          "p": 0.994
+        },
+        {
+          "w": "recensés",
+          "start": 31.3,
+          "end": 31.96,
+          "p": 0.997
+        },
+        {
+          "w": "dans",
+          "start": 31.96,
+          "end": 32.08,
+          "p": 0.999
+        },
+        {
+          "w": "la",
+          "start": 32.08,
+          "end": 32.18,
+          "p": 1.0
+        },
+        {
+          "w": "loi,",
+          "start": 32.18,
+          "end": 32.46,
+          "p": 0.985
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 33.18,
+      "end": 38.98,
+      "text": "les virements, les prélèvements, les chèques, les titres de restaurant et la monnaie électronique.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "les",
+          "start": 32.86,
+          "end": 33.2,
+          "p": 0.984
+        },
+        {
+          "w": "virements,",
+          "start": 33.2,
+          "end": 33.74,
+          "p": 0.999
+        },
+        {
+          "w": "les",
+          "start": 33.78,
+          "end": 34.34,
+          "p": 1.0
+        },
+        {
+          "w": "prélèvements,",
+          "start": 34.34,
+          "end": 35.1,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 35.16,
+          "end": 35.5,
+          "p": 1.0
+        },
+        {
+          "w": "chèques,",
+          "start": 35.5,
+          "end": 36.04,
+          "p": 0.999
+        },
+        {
+          "w": "les",
+          "start": 36.08,
+          "end": 36.5,
+          "p": 1.0
+        },
+        {
+          "w": "titres",
+          "start": 36.5,
+          "end": 36.94,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 36.94,
+          "end": 37.02,
+          "p": 1.0
+        },
+        {
+          "w": "restaurant",
+          "start": 37.02,
+          "end": 37.42,
+          "p": 0.92
+        },
+        {
+          "w": "et",
+          "start": 37.42,
+          "end": 37.92,
+          "p": 0.991
+        },
+        {
+          "w": "la",
+          "start": 37.92,
+          "end": 38.06,
+          "p": 1.0
+        },
+        {
+          "w": "monnaie",
+          "start": 38.06,
+          "end": 38.36,
+          "p": 1.0
+        },
+        {
+          "w": "électronique.",
+          "start": 38.36,
+          "end": 38.98,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 39.58,
+      "end": 42.54,
+      "text": "Par exemple, l'argent stocké sur une carte cadeau.",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Par",
+          "start": 39.28,
+          "end": 39.62,
+          "p": 0.999
+        },
+        {
+          "w": "exemple,",
+          "start": 39.62,
+          "end": 40.1,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 40.2,
+          "end": 40.62,
+          "p": 1.0
+        },
+        {
+          "w": "'argent",
+          "start": 40.62,
+          "end": 40.84,
+          "p": 1.0
+        },
+        {
+          "w": "stocké",
+          "start": 40.84,
+          "end": 41.44,
+          "p": 1.0
+        },
+        {
+          "w": "sur",
+          "start": 41.44,
+          "end": 41.76,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 41.76,
+          "end": 41.94,
+          "p": 1.0
+        },
+        {
+          "w": "carte",
+          "start": 41.94,
+          "end": 42.14,
+          "p": 1.0
+        },
+        {
+          "w": "cadeau.",
+          "start": 42.14,
+          "end": 42.54,
+          "p": 0.994
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 43.35,
+      "end": 48.93,
+      "text": "Ces instruments peuvent être conjugués à des solutions de paiement qui peuvent prendre plusieurs formes.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Ces",
+          "start": 43.35,
+          "end": 43.55,
+          "p": 0.948
+        },
+        {
+          "w": "instruments",
+          "start": 43.55,
+          "end": 44.01,
+          "p": 0.989
+        },
+        {
+          "w": "peuvent",
+          "start": 44.01,
+          "end": 44.51,
+          "p": 0.998
+        },
+        {
+          "w": "être",
+          "start": 44.51,
+          "end": 44.79,
+          "p": 0.997
+        },
+        {
+          "w": "conjugués",
+          "start": 44.79,
+          "end": 45.49,
+          "p": 0.968
+        },
+        {
+          "w": "à",
+          "start": 45.49,
+          "end": 45.65,
+          "p": 0.995
+        },
+        {
+          "w": "des",
+          "start": 45.65,
+          "end": 45.85,
+          "p": 0.999
+        },
+        {
+          "w": "solutions",
+          "start": 45.85,
+          "end": 46.33,
+          "p": 0.917
+        },
+        {
+          "w": "de",
+          "start": 46.33,
+          "end": 46.79,
+          "p": 0.999
+        },
+        {
+          "w": "paiement",
+          "start": 46.79,
+          "end": 47.25,
+          "p": 0.974
+        },
+        {
+          "w": "qui",
+          "start": 47.25,
+          "end": 47.49,
+          "p": 0.943
+        },
+        {
+          "w": "peuvent",
+          "start": 47.49,
+          "end": 47.73,
+          "p": 0.998
+        },
+        {
+          "w": "prendre",
+          "start": 47.73,
+          "end": 48.03,
+          "p": 0.999
+        },
+        {
+          "w": "plusieurs",
+          "start": 48.03,
+          "end": 48.37,
+          "p": 0.999
+        },
+        {
+          "w": "formes.",
+          "start": 48.37,
+          "end": 48.93,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 49.99,
+      "end": 56.85,
+      "text": "Les portefeuilles électroniques de Google Pay ou Paypal, qui stockent une version dématérialisée de nos cartes bancaires.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Les",
+          "start": 49.69,
+          "end": 50.01,
+          "p": 0.979
+        },
+        {
+          "w": "portefeuilles",
+          "start": 50.01,
+          "end": 50.57,
+          "p": 0.997
+        },
+        {
+          "w": "électroniques",
+          "start": 50.57,
+          "end": 51.35,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 51.35,
+          "end": 51.51,
+          "p": 0.995
+        },
+        {
+          "w": "Google",
+          "start": 51.51,
+          "end": 51.77,
+          "p": 0.982
+        },
+        {
+          "w": "Pay",
+          "start": 51.77,
+          "end": 52.21,
+          "p": 0.941
+        },
+        {
+          "w": "ou",
+          "start": 52.21,
+          "end": 52.55,
+          "p": 0.969
+        },
+        {
+          "w": "Paypal,",
+          "start": 52.55,
+          "end": 53.07,
+          "p": 0.678
+        },
+        {
+          "w": "qui",
+          "start": 53.23,
+          "end": 53.51,
+          "p": 0.998
+        },
+        {
+          "w": "stockent",
+          "start": 53.51,
+          "end": 54.03,
+          "p": 0.992
+        },
+        {
+          "w": "une",
+          "start": 54.03,
+          "end": 54.15,
+          "p": 0.998
+        },
+        {
+          "w": "version",
+          "start": 54.15,
+          "end": 54.65,
+          "p": 0.999
+        },
+        {
+          "w": "dématérialisée",
+          "start": 54.65,
+          "end": 55.69,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 55.69,
+          "end": 55.83,
+          "p": 1.0
+        },
+        {
+          "w": "nos",
+          "start": 55.83,
+          "end": 55.95,
+          "p": 1.0
+        },
+        {
+          "w": "cartes",
+          "start": 55.95,
+          "end": 56.27,
+          "p": 1.0
+        },
+        {
+          "w": "bancaires.",
+          "start": 56.27,
+          "end": 56.85,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 57.07,
+      "end": 65.21,
+      "text": "La solution de paiement mobile Lydia, qui propose de faire des virements à partir de nos numéros de téléphone au lieu de nos coordonnées bancaires.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "La",
+          "start": 57.07,
+          "end": 57.71,
+          "p": 0.997
+        },
+        {
+          "w": "solution",
+          "start": 57.71,
+          "end": 58.09,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 58.09,
+          "end": 58.27,
+          "p": 0.999
+        },
+        {
+          "w": "paiement",
+          "start": 58.27,
+          "end": 58.59,
+          "p": 1.0
+        },
+        {
+          "w": "mobile",
+          "start": 58.59,
+          "end": 58.81,
+          "p": 1.0
+        },
+        {
+          "w": "Lydia,",
+          "start": 58.81,
+          "end": 59.19,
+          "p": 0.916
+        },
+        {
+          "w": "qui",
+          "start": 59.51,
+          "end": 59.91,
+          "p": 1.0
+        },
+        {
+          "w": "propose",
+          "start": 59.91,
+          "end": 60.21,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 60.21,
+          "end": 60.37,
+          "p": 1.0
+        },
+        {
+          "w": "faire",
+          "start": 60.37,
+          "end": 60.57,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 60.57,
+          "end": 60.73,
+          "p": 1.0
+        },
+        {
+          "w": "virements",
+          "start": 60.73,
+          "end": 61.23,
+          "p": 0.999
+        },
+        {
+          "w": "à",
+          "start": 61.23,
+          "end": 61.63,
+          "p": 0.981
+        },
+        {
+          "w": "partir",
+          "start": 61.63,
+          "end": 61.97,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 61.97,
+          "end": 62.19,
+          "p": 1.0
+        },
+        {
+          "w": "nos",
+          "start": 62.19,
+          "end": 62.35,
+          "p": 1.0
+        },
+        {
+          "w": "numéros",
+          "start": 62.35,
+          "end": 62.75,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 62.75,
+          "end": 62.81,
+          "p": 1.0
+        },
+        {
+          "w": "téléphone",
+          "start": 62.81,
+          "end": 63.11,
+          "p": 0.999
+        },
+        {
+          "w": "au",
+          "start": 63.11,
+          "end": 63.73,
+          "p": 0.885
+        },
+        {
+          "w": "lieu",
+          "start": 63.73,
+          "end": 63.91,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 63.91,
+          "end": 64.01,
+          "p": 0.999
+        },
+        {
+          "w": "nos",
+          "start": 64.01,
+          "end": 64.11,
+          "p": 1.0
+        },
+        {
+          "w": "coordonnées",
+          "start": 64.11,
+          "end": 64.65,
+          "p": 1.0
+        },
+        {
+          "w": "bancaires.",
+          "start": 64.65,
+          "end": 65.21,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 65.82,
+      "end": 69.9,
+      "text": "ou encore Wiro, une solution de paiement instantanée de compte à compte",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "ou",
+          "start": 65.82,
+          "end": 66.08,
+          "p": 0.39
+        },
+        {
+          "w": "encore",
+          "start": 66.08,
+          "end": 66.34,
+          "p": 0.971
+        },
+        {
+          "w": "Wiro,",
+          "start": 66.34,
+          "end": 66.82,
+          "p": 0.76
+        },
+        {
+          "w": "une",
+          "start": 67.06,
+          "end": 67.36,
+          "p": 0.979
+        },
+        {
+          "w": "solution",
+          "start": 67.36,
+          "end": 67.82,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 67.82,
+          "end": 67.98,
+          "p": 0.998
+        },
+        {
+          "w": "paiement",
+          "start": 67.98,
+          "end": 68.28,
+          "p": 0.998
+        },
+        {
+          "w": "instantanée",
+          "start": 68.28,
+          "end": 69.06,
+          "p": 0.941
+        },
+        {
+          "w": "de",
+          "start": 69.06,
+          "end": 69.2,
+          "p": 0.894
+        },
+        {
+          "w": "compte",
+          "start": 69.2,
+          "end": 69.46,
+          "p": 0.959
+        },
+        {
+          "w": "à",
+          "start": 69.46,
+          "end": 69.64,
+          "p": 0.881
+        },
+        {
+          "w": "compte",
+          "start": 69.64,
+          "end": 69.9,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 69.9,
+      "end": 72.62,
+      "text": "à partir d'un numéro de téléphone ou d'un e-mail.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "à",
+          "start": 69.9,
+          "end": 70.28,
+          "p": 0.755
+        },
+        {
+          "w": "partir",
+          "start": 70.28,
+          "end": 70.64,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 70.64,
+          "end": 70.8,
+          "p": 0.999
+        },
+        {
+          "w": "'un",
+          "start": 70.8,
+          "end": 70.84,
+          "p": 1.0
+        },
+        {
+          "w": "numéro",
+          "start": 70.84,
+          "end": 71.08,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 71.08,
+          "end": 71.3,
+          "p": 0.999
+        },
+        {
+          "w": "téléphone",
+          "start": 71.3,
+          "end": 71.6,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 71.6,
+          "end": 72.1,
+          "p": 0.99
+        },
+        {
+          "w": "d",
+          "start": 72.1,
+          "end": 72.24,
+          "p": 0.998
+        },
+        {
+          "w": "'un",
+          "start": 72.24,
+          "end": 72.32,
+          "p": 0.957
+        },
+        {
+          "w": "e",
+          "start": 72.32,
+          "end": 72.44,
+          "p": 0.312
+        },
+        {
+          "w": "-mail.",
+          "start": 72.44,
+          "end": 72.62,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 74.76,
+      "end": 78.9,
+      "text": "À chaque fois qu'un instrument et une solution de paiement sont utilisés,",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "À",
+          "start": 74.76,
+          "end": 75.28,
+          "p": 0.561
+        },
+        {
+          "w": "chaque",
+          "start": 75.28,
+          "end": 75.52,
+          "p": 1.0
+        },
+        {
+          "w": "fois",
+          "start": 75.52,
+          "end": 75.74,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 75.74,
+          "end": 75.84,
+          "p": 0.999
+        },
+        {
+          "w": "'un",
+          "start": 75.84,
+          "end": 75.88,
+          "p": 1.0
+        },
+        {
+          "w": "instrument",
+          "start": 75.88,
+          "end": 76.26,
+          "p": 0.998
+        },
+        {
+          "w": "et",
+          "start": 76.26,
+          "end": 76.78,
+          "p": 0.994
+        },
+        {
+          "w": "une",
+          "start": 76.78,
+          "end": 76.94,
+          "p": 0.997
+        },
+        {
+          "w": "solution",
+          "start": 76.94,
+          "end": 77.4,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 77.4,
+          "end": 77.6,
+          "p": 0.999
+        },
+        {
+          "w": "paiement",
+          "start": 77.6,
+          "end": 78.02,
+          "p": 0.999
+        },
+        {
+          "w": "sont",
+          "start": 78.02,
+          "end": 78.14,
+          "p": 1.0
+        },
+        {
+          "w": "utilisés,",
+          "start": 78.14,
+          "end": 78.9,
+          "p": 0.955
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 78.92,
+      "end": 80.9,
+      "text": "les intermédiaires sont rémunérés.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "les",
+          "start": 78.92,
+          "end": 79.28,
+          "p": 1.0
+        },
+        {
+          "w": "intermédiaires",
+          "start": 79.28,
+          "end": 80.08,
+          "p": 1.0
+        },
+        {
+          "w": "sont",
+          "start": 80.08,
+          "end": 80.26,
+          "p": 0.999
+        },
+        {
+          "w": "rémunérés.",
+          "start": 80.26,
+          "end": 80.9,
+          "p": 0.997
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 81.12,
+      "end": 85.54,
+      "text": "C'est notamment pour ça que certaines banques proposent des cartes gratuites,",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "C",
+          "start": 81.12,
+          "end": 81.64,
+          "p": 0.999
+        },
+        {
+          "w": "'est",
+          "start": 81.64,
+          "end": 81.78,
+          "p": 1.0
+        },
+        {
+          "w": "notamment",
+          "start": 81.78,
+          "end": 82.0,
+          "p": 0.998
+        },
+        {
+          "w": "pour",
+          "start": 82.0,
+          "end": 82.3,
+          "p": 1.0
+        },
+        {
+          "w": "ça",
+          "start": 82.3,
+          "end": 82.54,
+          "p": 0.974
+        },
+        {
+          "w": "que",
+          "start": 82.54,
+          "end": 82.9,
+          "p": 0.995
+        },
+        {
+          "w": "certaines",
+          "start": 82.9,
+          "end": 83.24,
+          "p": 0.998
+        },
+        {
+          "w": "banques",
+          "start": 83.24,
+          "end": 83.76,
+          "p": 1.0
+        },
+        {
+          "w": "proposent",
+          "start": 83.76,
+          "end": 84.42,
+          "p": 0.999
+        },
+        {
+          "w": "des",
+          "start": 84.42,
+          "end": 84.6,
+          "p": 0.998
+        },
+        {
+          "w": "cartes",
+          "start": 84.6,
+          "end": 84.9,
+          "p": 0.999
+        },
+        {
+          "w": "gratuites,",
+          "start": 84.9,
+          "end": 85.54,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 86.1,
+      "end": 89.76,
+      "text": "parce qu'elles sont très heureuses de vous compter parmi leurs clients, mais pas que.",
+      "avg_logprob": -0.122,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "parce",
+          "start": 85.96,
+          "end": 86.22,
+          "p": 0.995
+        },
+        {
+          "w": "qu",
+          "start": 86.22,
+          "end": 86.38,
+          "p": 1.0
+        },
+        {
+          "w": "'elles",
+          "start": 86.38,
+          "end": 86.4,
+          "p": 1.0
+        },
+        {
+          "w": "sont",
+          "start": 86.4,
+          "end": 86.56,
+          "p": 1.0
+        },
+        {
+          "w": "très",
+          "start": 86.56,
+          "end": 86.82,
+          "p": 0.999
+        },
+        {
+          "w": "heureuses",
+          "start": 86.82,
+          "end": 87.52,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 87.52,
+          "end": 87.66,
+          "p": 1.0
+        },
+        {
+          "w": "vous",
+          "start": 87.66,
+          "end": 87.76,
+          "p": 1.0
+        },
+        {
+          "w": "compter",
+          "start": 87.76,
+          "end": 88.1,
+          "p": 0.999
+        },
+        {
+          "w": "parmi",
+          "start": 88.1,
+          "end": 88.42,
+          "p": 0.999
+        },
+        {
+          "w": "leurs",
+          "start": 88.42,
+          "end": 88.56,
+          "p": 0.997
+        },
+        {
+          "w": "clients,",
+          "start": 88.56,
+          "end": 88.94,
+          "p": 1.0
+        },
+        {
+          "w": "mais",
+          "start": 89.06,
+          "end": 89.46,
+          "p": 0.999
+        },
+        {
+          "w": "pas",
+          "start": 89.46,
+          "end": 89.66,
+          "p": 1.0
+        },
+        {
+          "w": "que.",
+          "start": 89.66,
+          "end": 89.76,
+          "p": 0.87
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 90.49,
+      "end": 96.27,
+      "text": "C'est aussi parce qu'elles perçoivent des frais, dits d'interchange, à chaque fois que la dite carte est utilisée.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "C",
+          "start": 90.49,
+          "end": 90.65,
+          "p": 0.968
+        },
+        {
+          "w": "'est",
+          "start": 90.65,
+          "end": 90.75,
+          "p": 1.0
+        },
+        {
+          "w": "aussi",
+          "start": 90.75,
+          "end": 90.93,
+          "p": 0.999
+        },
+        {
+          "w": "parce",
+          "start": 90.93,
+          "end": 91.13,
+          "p": 0.997
+        },
+        {
+          "w": "qu",
+          "start": 91.13,
+          "end": 91.27,
+          "p": 1.0
+        },
+        {
+          "w": "'elles",
+          "start": 91.27,
+          "end": 91.31,
+          "p": 0.973
+        },
+        {
+          "w": "perçoivent",
+          "start": 91.31,
+          "end": 91.81,
+          "p": 0.999
+        },
+        {
+          "w": "des",
+          "start": 91.81,
+          "end": 91.91,
+          "p": 0.999
+        },
+        {
+          "w": "frais,",
+          "start": 91.91,
+          "end": 92.35,
+          "p": 0.996
+        },
+        {
+          "w": "dits",
+          "start": 92.35,
+          "end": 92.81,
+          "p": 0.614
+        },
+        {
+          "w": "d",
+          "start": 92.81,
+          "end": 92.87,
+          "p": 0.933
+        },
+        {
+          "w": "'interchange,",
+          "start": 92.87,
+          "end": 93.45,
+          "p": 0.987
+        },
+        {
+          "w": "à",
+          "start": 93.61,
+          "end": 94.05,
+          "p": 0.998
+        },
+        {
+          "w": "chaque",
+          "start": 94.05,
+          "end": 94.25,
+          "p": 1.0
+        },
+        {
+          "w": "fois",
+          "start": 94.25,
+          "end": 94.45,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 94.45,
+          "end": 94.59,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 94.59,
+          "end": 94.67,
+          "p": 0.756
+        },
+        {
+          "w": "dite",
+          "start": 94.67,
+          "end": 95.01,
+          "p": 0.998
+        },
+        {
+          "w": "carte",
+          "start": 95.01,
+          "end": 95.25,
+          "p": 0.999
+        },
+        {
+          "w": "est",
+          "start": 95.25,
+          "end": 95.57,
+          "p": 1.0
+        },
+        {
+          "w": "utilisée.",
+          "start": 95.57,
+          "end": 96.27,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 96.69,
+      "end": 100.73,
+      "text": "Et les données liées à nos paiements sont aussi une source d'enrichissement.",
+      "avg_logprob": -0.098,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Et",
+          "start": 96.69,
+          "end": 97.09,
+          "p": 0.995
+        },
+        {
+          "w": "les",
+          "start": 97.09,
+          "end": 97.23,
+          "p": 1.0
+        },
+        {
+          "w": "données",
+          "start": 97.23,
+          "end": 97.61,
+          "p": 0.999
+        },
+        {
+          "w": "liées",
+          "start": 97.61,
+          "end": 98.35,
+          "p": 0.959
+        },
+        {
+          "w": "à",
+          "start": 98.35,
+          "end": 98.39,
+          "p": 1.0
+        },
+        {
+          "w": "nos",
+          "start": 98.39,
+          "end": 98.51,
+          "p": 1.0
+        },
+        {
+          "w": "paiements",
+          "start": 98.51,
+          "end": 98.89,
+          "p": 1.0
+        },
+        {
+          "w": "sont",
+          "start": 98.89,
+          "end": 99.41,
+          "p": 0.998
+        },
+        {
+          "w": "aussi",
+          "start": 99.41,
+          "end": 99.77,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 99.77,
+          "end": 99.97,
+          "p": 1.0
+        },
+        {
+          "w": "source",
+          "start": 99.97,
+          "end": 100.13,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 100.13,
+          "end": 100.25,
+          "p": 1.0
+        },
+        {
+          "w": "'enrichissement.",
+          "start": 100.25,
+          "end": 100.73,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 104.54,
+      "end": 111.3,
+      "text": "Comme les coûts liés à l'utilisation des instruments et des solutions de paiement ne sont pas toujours visibles pour nous, les utilisateurs,",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Comme",
+          "start": 104.54,
+          "end": 104.68,
+          "p": 0.873
+        },
+        {
+          "w": "les",
+          "start": 104.68,
+          "end": 104.76,
+          "p": 1.0
+        },
+        {
+          "w": "coûts",
+          "start": 104.76,
+          "end": 105.12,
+          "p": 1.0
+        },
+        {
+          "w": "liés",
+          "start": 105.12,
+          "end": 105.28,
+          "p": 0.998
+        },
+        {
+          "w": "à",
+          "start": 105.28,
+          "end": 105.32,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 105.32,
+          "end": 105.44,
+          "p": 1.0
+        },
+        {
+          "w": "'utilisation",
+          "start": 105.44,
+          "end": 106.02,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 106.02,
+          "end": 106.28,
+          "p": 0.999
+        },
+        {
+          "w": "instruments",
+          "start": 106.28,
+          "end": 106.66,
+          "p": 0.999
+        },
+        {
+          "w": "et",
+          "start": 106.66,
+          "end": 107.06,
+          "p": 0.998
+        },
+        {
+          "w": "des",
+          "start": 107.06,
+          "end": 107.18,
+          "p": 0.998
+        },
+        {
+          "w": "solutions",
+          "start": 107.18,
+          "end": 107.54,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 107.54,
+          "end": 107.78,
+          "p": 0.999
+        },
+        {
+          "w": "paiement",
+          "start": 107.78,
+          "end": 108.1,
+          "p": 0.993
+        },
+        {
+          "w": "ne",
+          "start": 108.1,
+          "end": 108.22,
+          "p": 0.999
+        },
+        {
+          "w": "sont",
+          "start": 108.22,
+          "end": 108.4,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 108.4,
+          "end": 108.56,
+          "p": 1.0
+        },
+        {
+          "w": "toujours",
+          "start": 108.56,
+          "end": 108.8,
+          "p": 0.999
+        },
+        {
+          "w": "visibles",
+          "start": 108.8,
+          "end": 109.56,
+          "p": 0.993
+        },
+        {
+          "w": "pour",
+          "start": 109.56,
+          "end": 109.78,
+          "p": 0.997
+        },
+        {
+          "w": "nous,",
+          "start": 109.78,
+          "end": 110.08,
+          "p": 0.999
+        },
+        {
+          "w": "les",
+          "start": 110.18,
+          "end": 110.44,
+          "p": 0.996
+        },
+        {
+          "w": "utilisateurs,",
+          "start": 110.44,
+          "end": 111.3,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 112.08,
+      "end": 117.4,
+      "text": "ce sont d'autres critères que le prix qui vont nous orienter à choisir de régler de telle ou telle façon.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "ce",
+          "start": 111.9,
+          "end": 112.1,
+          "p": 0.996
+        },
+        {
+          "w": "sont",
+          "start": 112.1,
+          "end": 112.3,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 112.3,
+          "end": 112.46,
+          "p": 1.0
+        },
+        {
+          "w": "'autres",
+          "start": 112.46,
+          "end": 112.6,
+          "p": 1.0
+        },
+        {
+          "w": "critères",
+          "start": 112.6,
+          "end": 113.18,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 113.18,
+          "end": 113.3,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 113.3,
+          "end": 113.42,
+          "p": 1.0
+        },
+        {
+          "w": "prix",
+          "start": 113.42,
+          "end": 113.72,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 113.72,
+          "end": 114.12,
+          "p": 0.992
+        },
+        {
+          "w": "vont",
+          "start": 114.12,
+          "end": 114.3,
+          "p": 0.999
+        },
+        {
+          "w": "nous",
+          "start": 114.3,
+          "end": 114.4,
+          "p": 0.998
+        },
+        {
+          "w": "orienter",
+          "start": 114.4,
+          "end": 115.1,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 115.1,
+          "end": 115.32,
+          "p": 0.999
+        },
+        {
+          "w": "choisir",
+          "start": 115.32,
+          "end": 115.74,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 115.74,
+          "end": 115.82,
+          "p": 1.0
+        },
+        {
+          "w": "régler",
+          "start": 115.82,
+          "end": 116.24,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 116.24,
+          "end": 116.4,
+          "p": 0.999
+        },
+        {
+          "w": "telle",
+          "start": 116.4,
+          "end": 116.9,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 116.9,
+          "end": 116.9,
+          "p": 0.996
+        },
+        {
+          "w": "telle",
+          "start": 116.9,
+          "end": 117.2,
+          "p": 0.999
+        },
+        {
+          "w": "façon.",
+          "start": 117.2,
+          "end": 117.4,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 118.04,
+      "end": 122.32,
+      "text": "PayPal, je m'en sers pas mal pour tout ce qui est abonnement type Netflix, etc.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "PayPal,",
+          "start": 118.04,
+          "end": 118.44,
+          "p": 0.666
+        },
+        {
+          "w": "je",
+          "start": 118.54,
+          "end": 118.68,
+          "p": 0.997
+        },
+        {
+          "w": "m",
+          "start": 118.68,
+          "end": 118.76,
+          "p": 0.999
+        },
+        {
+          "w": "'en",
+          "start": 118.76,
+          "end": 118.82,
+          "p": 1.0
+        },
+        {
+          "w": "sers",
+          "start": 118.82,
+          "end": 119.04,
+          "p": 0.999
+        },
+        {
+          "w": "pas",
+          "start": 119.04,
+          "end": 119.32,
+          "p": 0.991
+        },
+        {
+          "w": "mal",
+          "start": 119.32,
+          "end": 119.5,
+          "p": 1.0
+        },
+        {
+          "w": "pour",
+          "start": 119.5,
+          "end": 119.66,
+          "p": 0.999
+        },
+        {
+          "w": "tout",
+          "start": 119.66,
+          "end": 119.8,
+          "p": 1.0
+        },
+        {
+          "w": "ce",
+          "start": 119.8,
+          "end": 119.88,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 119.88,
+          "end": 119.94,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 119.94,
+          "end": 120.12,
+          "p": 1.0
+        },
+        {
+          "w": "abonnement",
+          "start": 120.12,
+          "end": 121.36,
+          "p": 0.847
+        },
+        {
+          "w": "type",
+          "start": 121.36,
+          "end": 121.56,
+          "p": 0.855
+        },
+        {
+          "w": "Netflix,",
+          "start": 121.56,
+          "end": 121.98,
+          "p": 1.0
+        },
+        {
+          "w": "etc.",
+          "start": 122.1,
+          "end": 122.32,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 122.99,
+      "end": 125.75,
+      "text": "Parce que si je change de carte bleue, comme ça arrivait récemment,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.041,
+      "words": [
+        {
+          "w": "Parce",
+          "start": 122.99,
+          "end": 123.27,
+          "p": 0.741
+        },
+        {
+          "w": "que",
+          "start": 123.27,
+          "end": 123.43,
+          "p": 1.0
+        },
+        {
+          "w": "si",
+          "start": 123.43,
+          "end": 123.93,
+          "p": 0.946
+        },
+        {
+          "w": "je",
+          "start": 123.93,
+          "end": 124.05,
+          "p": 0.999
+        },
+        {
+          "w": "change",
+          "start": 124.05,
+          "end": 124.27,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 124.27,
+          "end": 124.37,
+          "p": 0.535
+        },
+        {
+          "w": "carte",
+          "start": 124.37,
+          "end": 124.51,
+          "p": 1.0
+        },
+        {
+          "w": "bleue,",
+          "start": 124.51,
+          "end": 124.83,
+          "p": 0.999
+        },
+        {
+          "w": "comme",
+          "start": 124.83,
+          "end": 124.95,
+          "p": 0.999
+        },
+        {
+          "w": "ça",
+          "start": 124.95,
+          "end": 125.05,
+          "p": 0.986
+        },
+        {
+          "w": "arrivait",
+          "start": 125.05,
+          "end": 125.31,
+          "p": 0.758
+        },
+        {
+          "w": "récemment,",
+          "start": 125.31,
+          "end": 125.75,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 125.79,
+      "end": 127.81,
+      "text": "je change juste mes cartes bleues dans Paypal et ça change du coup",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.041,
+      "words": [
+        {
+          "w": "je",
+          "start": 125.79,
+          "end": 126.05,
+          "p": 0.92
+        },
+        {
+          "w": "change",
+          "start": 126.05,
+          "end": 126.21,
+          "p": 0.986
+        },
+        {
+          "w": "juste",
+          "start": 126.21,
+          "end": 126.33,
+          "p": 0.992
+        },
+        {
+          "w": "mes",
+          "start": 126.33,
+          "end": 126.41,
+          "p": 0.981
+        },
+        {
+          "w": "cartes",
+          "start": 126.41,
+          "end": 126.61,
+          "p": 1.0
+        },
+        {
+          "w": "bleues",
+          "start": 126.61,
+          "end": 126.71,
+          "p": 1.0
+        },
+        {
+          "w": "dans",
+          "start": 126.71,
+          "end": 126.77,
+          "p": 0.995
+        },
+        {
+          "w": "Paypal",
+          "start": 126.77,
+          "end": 127.07,
+          "p": 0.937
+        },
+        {
+          "w": "et",
+          "start": 127.07,
+          "end": 127.15,
+          "p": 0.753
+        },
+        {
+          "w": "ça",
+          "start": 127.15,
+          "end": 127.25,
+          "p": 1.0
+        },
+        {
+          "w": "change",
+          "start": 127.25,
+          "end": 127.51,
+          "p": 1.0
+        },
+        {
+          "w": "du",
+          "start": 127.51,
+          "end": 127.63,
+          "p": 0.984
+        },
+        {
+          "w": "coup",
+          "start": 127.63,
+          "end": 127.81,
+          "p": 0.984
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 127.81,
+      "end": 130.33,
+      "text": "le moyen de paiement, enfin je veux dire automatiquement,",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.041,
+      "words": [
+        {
+          "w": "le",
+          "start": 127.81,
+          "end": 128.07,
+          "p": 0.203
+        },
+        {
+          "w": "moyen",
+          "start": 128.07,
+          "end": 128.59,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 128.59,
+          "end": 128.73,
+          "p": 1.0
+        },
+        {
+          "w": "paiement,",
+          "start": 128.73,
+          "end": 129.09,
+          "p": 1.0
+        },
+        {
+          "w": "enfin",
+          "start": 129.09,
+          "end": 129.47,
+          "p": 0.658
+        },
+        {
+          "w": "je",
+          "start": 129.47,
+          "end": 129.59,
+          "p": 0.95
+        },
+        {
+          "w": "veux",
+          "start": 129.59,
+          "end": 129.65,
+          "p": 0.982
+        },
+        {
+          "w": "dire",
+          "start": 129.65,
+          "end": 129.71,
+          "p": 1.0
+        },
+        {
+          "w": "automatiquement,",
+          "start": 129.71,
+          "end": 130.33,
+          "p": 0.979
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 130.39,
+      "end": 133.61,
+      "text": "ce qui est vide, tout le côté, l'abonnement n'est pas reconduit",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.041,
+      "words": [
+        {
+          "w": "ce",
+          "start": 130.39,
+          "end": 130.85,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 130.85,
+          "end": 130.97,
+          "p": 0.999
+        },
+        {
+          "w": "est",
+          "start": 130.97,
+          "end": 130.99,
+          "p": 0.767
+        },
+        {
+          "w": "vide,",
+          "start": 130.99,
+          "end": 131.21,
+          "p": 0.904
+        },
+        {
+          "w": "tout",
+          "start": 131.25,
+          "end": 131.33,
+          "p": 0.996
+        },
+        {
+          "w": "le",
+          "start": 131.33,
+          "end": 131.43,
+          "p": 1.0
+        },
+        {
+          "w": "côté,",
+          "start": 131.43,
+          "end": 131.67,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 131.75,
+          "end": 131.97,
+          "p": 1.0
+        },
+        {
+          "w": "'abonnement",
+          "start": 131.97,
+          "end": 132.43,
+          "p": 1.0
+        },
+        {
+          "w": "n",
+          "start": 132.43,
+          "end": 132.85,
+          "p": 0.999
+        },
+        {
+          "w": "'est",
+          "start": 132.85,
+          "end": 133.01,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 133.01,
+          "end": 133.11,
+          "p": 1.0
+        },
+        {
+          "w": "reconduit",
+          "start": 133.11,
+          "end": 133.61,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 133.61,
+      "end": 137.35,
+      "text": "parce que j'ai oublié de changer la carte bleue sur tel ou tel service.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.041,
+      "words": [
+        {
+          "w": "parce",
+          "start": 133.61,
+          "end": 133.79,
+          "p": 0.989
+        },
+        {
+          "w": "que",
+          "start": 133.79,
+          "end": 134.07,
+          "p": 1.0
+        },
+        {
+          "w": "j",
+          "start": 134.07,
+          "end": 134.81,
+          "p": 1.0
+        },
+        {
+          "w": "'ai",
+          "start": 134.81,
+          "end": 134.91,
+          "p": 1.0
+        },
+        {
+          "w": "oublié",
+          "start": 134.91,
+          "end": 135.23,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 135.23,
+          "end": 135.33,
+          "p": 1.0
+        },
+        {
+          "w": "changer",
+          "start": 135.33,
+          "end": 135.67,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 135.67,
+          "end": 135.81,
+          "p": 1.0
+        },
+        {
+          "w": "carte",
+          "start": 135.81,
+          "end": 135.99,
+          "p": 1.0
+        },
+        {
+          "w": "bleue",
+          "start": 135.99,
+          "end": 136.45,
+          "p": 1.0
+        },
+        {
+          "w": "sur",
+          "start": 136.45,
+          "end": 136.73,
+          "p": 1.0
+        },
+        {
+          "w": "tel",
+          "start": 136.73,
+          "end": 136.89,
+          "p": 0.994
+        },
+        {
+          "w": "ou",
+          "start": 136.89,
+          "end": 136.97,
+          "p": 0.995
+        },
+        {
+          "w": "tel",
+          "start": 136.97,
+          "end": 137.07,
+          "p": 1.0
+        },
+        {
+          "w": "service.",
+          "start": 137.07,
+          "end": 137.35,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 137.53,
+      "end": 138.07,
+      "text": "C'est vachement pratique.",
+      "avg_logprob": -0.126,
+      "no_speech_prob": 0.041,
+      "words": [
+        {
+          "w": "C",
+          "start": 137.53,
+          "end": 137.69,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 137.69,
+          "end": 137.77,
+          "p": 1.0
+        },
+        {
+          "w": "vachement",
+          "start": 137.77,
+          "end": 138.01,
+          "p": 1.0
+        },
+        {
+          "w": "pratique.",
+          "start": 138.01,
+          "end": 138.07,
+          "p": 0.477
+        }
+      ]
+    }
+  ],
+  "dropped_segments": [],
+  "excerpt_id": "ep1_cartes_1",
+  "variant": "baseline",
+  "adaptation": {},
+  "hyp_terms": {
+    "CB": 2,
+    "Carte bleue": 6,
+    "Moyen de paiement": 2,
+    "Visa / Mastercard": 2,
+    "Carte bancaire": 2,
+    "Instrument de paiement": 1,
+    "Virement": 2,
+    "Prélèvement": 1,
+    "Monnaie électronique": 1,
+    "Solution de paiement": 5,
+    "Portefeuille électronique": 1,
+    "Apple Pay / Google Pay": 1,
+    "PayPal": 3,
+    "Lydia": 1,
+    "Intermédiaire": 1
+  },
+  "terms_expected": 31,
+  "terms_found": 31,
+  "terms_invented": 0,
+  "term_recall": 1.0,
+  "missed_terms": []
+}

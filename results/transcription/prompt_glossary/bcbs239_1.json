@@ -1,0 +1,2936 @@
+{
+  "audio": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\audio\\bcbs239_1.wav",
+  "duration_s": 196.76,
+  "elapsed_s": 22.9,
+  "rtf": 0.117,
+  "settings": {
+    "language": "fr",
+    "beam_size": 5,
+    "initial_prompt": "Échange en français, finance et banque. Vocabulaire : BCBS 239, Basel Committee on Banking Supervision, Comité de Bâle, Agrégation des données de risque, Risk Data Aggregation, Reporting des risques, Reporting prudentiel, Risque de crédit, Risque de marché, Risque de liquidité, Risque opérationnel, Exposition, Stress testing, Profil de risque, Superviseur, Data Governance, Data Owner, Data Steward, Data Catalog, Dictionnaire de données, Métadonnées, Référentiel, Règle de gestion, Donnée critique, Criticité des données, Data Lineage, Cartographie des flux, Système source, Ligne métier, DSI, Data Quality, Data Quality KPI, Exactitude, Complétude, Cohérence, Data freshness.",
+    "hotwords": null,
+    "word_timestamps": true,
+    "vad_filter": false,
+    "condition_on_previous_text": false,
+    "mode": "chunked",
+    "max_chunk_s": 25.0
+  },
+  "n_chunks": 9,
+  "chunks": [
+    [
+      0.86,
+      23.91
+    ],
+    [
+      24.28,
+      48.78
+    ],
+    [
+      49.21,
+      72.81
+    ],
+    [
+      72.82,
+      97.54
+    ],
+    [
+      97.98,
+      121.22
+    ],
+    [
+      121.53,
+      145.3
+    ],
+    [
+      145.3,
+      167.72
+    ],
+    [
+      168.6,
+      193.48
+    ],
+    [
+      193.59,
+      196.76
+    ]
+  ],
+  "text": "Enfin, nous devons contrôler l'intégrité des données, c'est-à-dire nous assurer qu'elles ne sont pas modifiées de manière non autorisée et que leur fiabilité est préservée. Pour suivre ces dimensions, nous pouvons définir des indicateurs de qualité ou Data Quality KPIs, par exemple le Taux de Complétude des chances obligatoires, le Nombre, Identifiant en doublant le pourcentage d'enregistrements rejetés ou le nombre d'anomalies non résolues. Ces indicateurs doivent être associés à des seuils d'alerte et à des règles d'escalade. Lorsqu'un seuil est dépassé, une notification doit être adressée au responsable concerné afin qu'une analyse de cause soit réalisée. L'objectif n'est pas simplement de mesurer les anomalies, il faut aussi définir un plan de remédiation et identifier un responsable et suivre la résolution jusqu'à la clôture. Le troisième sujet de cette réunion concerne l'architecture des données. Dans certaines banques, les données sont réparties entre des applications historiques, des bases relationnelles, Ou bien des entrepôts de données, ou bien plus, des plateformes qui sont plus récentes. Cette architecture peut rendre justement difficile l'obtention d'une vue consolidée des risques. Donc nous devons cartographier des flux de données, documenter les systèmes sources et identifier les transformations appliquées à chaque étape. Prenons un flux. Très simple. Les données de crédit sont d'abord extraites du système de gestion des prêts, ensuite, elles sont intégrées dans une plateforme de données puis enrichies avec les informations du référentiel client et à la fin, elles sont agrégées pour produire un indicateur d'exposition. A chaque étape, des contrôles doivent être réalisés. Par exemple, le nombre d'enregistrements reçus doit être comparé au nombre d'enregistrements intégrés. Les montants agrégués peuvent être rapprochés des données de référence. Les rejets ensuite doivent être documentés et les écarts significatifs doivent faire l'objet d'une investigation. Ces contrôles participent à la réconciliation des données, c'est-à-dire A la comparaison de résultats issus de plusieurs sources ou traitements afin d'expliquer les différences constatées. L'automatisation est également un enjeu majeur. Des manipulations manuelles répétées dans des fichiers Excel peuvent introduire des erreurs, rendre les traitements difficiles à reproduire et limiter la traçabilité. Cela ne signifie pas que toute intervention humaine doit être sublue. Certaines analyses nécessitent un jugement expert. En revanche, les traitements manuels critiques doivent être documentés, contrôlés et réduits lorsque cela est possible. L'architecture doit être aussi suffisamment adaptable pour répondre à une demande d'urgence de la direction ou du superviseur, y compris Abordons maintenant le reporting des risques.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.86,
+      "end": 11.6,
+      "text": "Enfin, nous devons contrôler l'intégrité des données, c'est-à-dire nous assurer qu'elles ne sont pas modifiées de manière non autorisée et que leur fiabilité est préservée.",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Enfin,",
+          "start": 0.86,
+          "end": 1.24,
+          "p": 0.996
+        },
+        {
+          "w": "nous",
+          "start": 1.42,
+          "end": 1.88,
+          "p": 1.0
+        },
+        {
+          "w": "devons",
+          "start": 1.88,
+          "end": 2.26,
+          "p": 1.0
+        },
+        {
+          "w": "contrôler",
+          "start": 2.26,
+          "end": 2.8,
+          "p": 0.999
+        },
+        {
+          "w": "l",
+          "start": 2.8,
+          "end": 2.86,
+          "p": 1.0
+        },
+        {
+          "w": "'intégrité",
+          "start": 2.86,
+          "end": 3.46,
+          "p": 0.999
+        },
+        {
+          "w": "des",
+          "start": 3.46,
+          "end": 3.62,
+          "p": 1.0
+        },
+        {
+          "w": "données,",
+          "start": 3.62,
+          "end": 3.82,
+          "p": 1.0
+        },
+        {
+          "w": "c",
+          "start": 3.98,
+          "end": 4.16,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 4.16,
+          "end": 4.24,
+          "p": 1.0
+        },
+        {
+          "w": "-à",
+          "start": 4.24,
+          "end": 4.38,
+          "p": 0.994
+        },
+        {
+          "w": "-dire",
+          "start": 4.38,
+          "end": 4.64,
+          "p": 1.0
+        },
+        {
+          "w": "nous",
+          "start": 4.64,
+          "end": 5.3,
+          "p": 0.998
+        },
+        {
+          "w": "assurer",
+          "start": 5.3,
+          "end": 5.8,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 5.8,
+          "end": 6.04,
+          "p": 1.0
+        },
+        {
+          "w": "'elles",
+          "start": 6.04,
+          "end": 6.1,
+          "p": 1.0
+        },
+        {
+          "w": "ne",
+          "start": 6.1,
+          "end": 6.16,
+          "p": 1.0
+        },
+        {
+          "w": "sont",
+          "start": 6.16,
+          "end": 6.36,
+          "p": 0.998
+        },
+        {
+          "w": "pas",
+          "start": 6.36,
+          "end": 6.54,
+          "p": 1.0
+        },
+        {
+          "w": "modifiées",
+          "start": 6.54,
+          "end": 7.02,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 7.02,
+          "end": 7.12,
+          "p": 1.0
+        },
+        {
+          "w": "manière",
+          "start": 7.12,
+          "end": 7.38,
+          "p": 1.0
+        },
+        {
+          "w": "non",
+          "start": 7.38,
+          "end": 7.8,
+          "p": 0.994
+        },
+        {
+          "w": "autorisée",
+          "start": 7.8,
+          "end": 8.32,
+          "p": 0.991
+        },
+        {
+          "w": "et",
+          "start": 8.32,
+          "end": 8.88,
+          "p": 0.987
+        },
+        {
+          "w": "que",
+          "start": 8.88,
+          "end": 9.0,
+          "p": 1.0
+        },
+        {
+          "w": "leur",
+          "start": 9.0,
+          "end": 9.2,
+          "p": 1.0
+        },
+        {
+          "w": "fiabilité",
+          "start": 9.2,
+          "end": 10.08,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 10.08,
+          "end": 10.52,
+          "p": 0.984
+        },
+        {
+          "w": "préservée.",
+          "start": 10.52,
+          "end": 11.6,
+          "p": 0.992
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 12.46,
+      "end": 23.62,
+      "text": "Pour suivre ces dimensions, nous pouvons définir des indicateurs de qualité ou Data Quality KPIs, par exemple le Taux de Complétude des chances obligatoires, le Nombre,",
+      "avg_logprob": -0.149,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Pour",
+          "start": 12.46,
+          "end": 13.06,
+          "p": 0.999
+        },
+        {
+          "w": "suivre",
+          "start": 13.06,
+          "end": 13.36,
+          "p": 0.994
+        },
+        {
+          "w": "ces",
+          "start": 13.36,
+          "end": 13.56,
+          "p": 0.999
+        },
+        {
+          "w": "dimensions,",
+          "start": 13.56,
+          "end": 13.86,
+          "p": 1.0
+        },
+        {
+          "w": "nous",
+          "start": 14.16,
+          "end": 14.34,
+          "p": 1.0
+        },
+        {
+          "w": "pouvons",
+          "start": 14.34,
+          "end": 14.7,
+          "p": 1.0
+        },
+        {
+          "w": "définir",
+          "start": 14.7,
+          "end": 15.28,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 15.28,
+          "end": 15.44,
+          "p": 1.0
+        },
+        {
+          "w": "indicateurs",
+          "start": 15.44,
+          "end": 16.14,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 16.14,
+          "end": 16.22,
+          "p": 1.0
+        },
+        {
+          "w": "qualité",
+          "start": 16.22,
+          "end": 16.5,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 16.5,
+          "end": 16.86,
+          "p": 0.993
+        },
+        {
+          "w": "Data",
+          "start": 16.86,
+          "end": 17.76,
+          "p": 0.753
+        },
+        {
+          "w": "Quality",
+          "start": 17.76,
+          "end": 18.1,
+          "p": 0.986
+        },
+        {
+          "w": "KPIs,",
+          "start": 18.1,
+          "end": 18.8,
+          "p": 0.882
+        },
+        {
+          "w": "par",
+          "start": 18.92,
+          "end": 19.58,
+          "p": 1.0
+        },
+        {
+          "w": "exemple",
+          "start": 19.58,
+          "end": 19.94,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 19.94,
+          "end": 20.34,
+          "p": 0.982
+        },
+        {
+          "w": "Taux",
+          "start": 20.34,
+          "end": 20.56,
+          "p": 0.369
+        },
+        {
+          "w": "de",
+          "start": 20.56,
+          "end": 20.6,
+          "p": 0.999
+        },
+        {
+          "w": "Complétude",
+          "start": 20.6,
+          "end": 21.22,
+          "p": 0.884
+        },
+        {
+          "w": "des",
+          "start": 21.22,
+          "end": 21.66,
+          "p": 0.991
+        },
+        {
+          "w": "chances",
+          "start": 21.66,
+          "end": 21.82,
+          "p": 0.38
+        },
+        {
+          "w": "obligatoires,",
+          "start": 21.82,
+          "end": 22.66,
+          "p": 0.995
+        },
+        {
+          "w": "le",
+          "start": 22.7,
+          "end": 23.16,
+          "p": 0.997
+        },
+        {
+          "w": "Nombre,",
+          "start": 23.16,
+          "end": 23.62,
+          "p": 0.678
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 24.28,
+      "end": 30.7,
+      "text": "Identifiant en doublant le pourcentage d'enregistrements rejetés ou le nombre d'anomalies non résolues.",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Identifiant",
+          "start": 24.28,
+          "end": 25.06,
+          "p": 0.62
+        },
+        {
+          "w": "en",
+          "start": 25.06,
+          "end": 25.16,
+          "p": 0.389
+        },
+        {
+          "w": "doublant",
+          "start": 25.16,
+          "end": 25.58,
+          "p": 0.994
+        },
+        {
+          "w": "le",
+          "start": 25.58,
+          "end": 25.92,
+          "p": 0.94
+        },
+        {
+          "w": "pourcentage",
+          "start": 25.92,
+          "end": 26.58,
+          "p": 0.998
+        },
+        {
+          "w": "d",
+          "start": 26.58,
+          "end": 26.62,
+          "p": 0.996
+        },
+        {
+          "w": "'enregistrements",
+          "start": 26.62,
+          "end": 27.12,
+          "p": 0.883
+        },
+        {
+          "w": "rejetés",
+          "start": 27.12,
+          "end": 27.72,
+          "p": 0.992
+        },
+        {
+          "w": "ou",
+          "start": 27.72,
+          "end": 28.06,
+          "p": 0.989
+        },
+        {
+          "w": "le",
+          "start": 28.06,
+          "end": 28.52,
+          "p": 1.0
+        },
+        {
+          "w": "nombre",
+          "start": 28.52,
+          "end": 28.84,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 28.84,
+          "end": 29.04,
+          "p": 1.0
+        },
+        {
+          "w": "'anomalies",
+          "start": 29.04,
+          "end": 29.44,
+          "p": 0.999
+        },
+        {
+          "w": "non",
+          "start": 29.44,
+          "end": 30.28,
+          "p": 0.998
+        },
+        {
+          "w": "résolues.",
+          "start": 30.28,
+          "end": 30.7,
+          "p": 0.958
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 31.18,
+      "end": 37.6,
+      "text": "Ces indicateurs doivent être associés à des seuils d'alerte et à des règles d'escalade.",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Ces",
+          "start": 31.18,
+          "end": 31.88,
+          "p": 1.0
+        },
+        {
+          "w": "indicateurs",
+          "start": 31.88,
+          "end": 32.64,
+          "p": 1.0
+        },
+        {
+          "w": "doivent",
+          "start": 32.64,
+          "end": 33.26,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 33.26,
+          "end": 33.46,
+          "p": 1.0
+        },
+        {
+          "w": "associés",
+          "start": 33.46,
+          "end": 34.1,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 34.1,
+          "end": 34.8,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 34.8,
+          "end": 34.98,
+          "p": 1.0
+        },
+        {
+          "w": "seuils",
+          "start": 34.98,
+          "end": 35.26,
+          "p": 0.999
+        },
+        {
+          "w": "d",
+          "start": 35.26,
+          "end": 35.4,
+          "p": 1.0
+        },
+        {
+          "w": "'alerte",
+          "start": 35.4,
+          "end": 35.76,
+          "p": 0.999
+        },
+        {
+          "w": "et",
+          "start": 35.76,
+          "end": 36.1,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 36.1,
+          "end": 36.2,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 36.2,
+          "end": 36.4,
+          "p": 1.0
+        },
+        {
+          "w": "règles",
+          "start": 36.4,
+          "end": 36.92,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 36.92,
+          "end": 37.0,
+          "p": 1.0
+        },
+        {
+          "w": "'escalade.",
+          "start": 37.0,
+          "end": 37.6,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 38.0,
+      "end": 48.42,
+      "text": "Lorsqu'un seuil est dépassé, une notification doit être adressée au responsable concerné afin qu'une analyse de cause soit réalisée.",
+      "avg_logprob": -0.171,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Lorsqu",
+          "start": 38.0,
+          "end": 38.7,
+          "p": 1.0
+        },
+        {
+          "w": "'un",
+          "start": 38.7,
+          "end": 38.82,
+          "p": 1.0
+        },
+        {
+          "w": "seuil",
+          "start": 38.82,
+          "end": 39.22,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 39.22,
+          "end": 39.38,
+          "p": 1.0
+        },
+        {
+          "w": "dépassé,",
+          "start": 39.38,
+          "end": 39.94,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 39.96,
+          "end": 40.22,
+          "p": 1.0
+        },
+        {
+          "w": "notification",
+          "start": 40.22,
+          "end": 40.68,
+          "p": 1.0
+        },
+        {
+          "w": "doit",
+          "start": 40.68,
+          "end": 41.42,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 41.42,
+          "end": 41.66,
+          "p": 1.0
+        },
+        {
+          "w": "adressée",
+          "start": 41.66,
+          "end": 42.36,
+          "p": 1.0
+        },
+        {
+          "w": "au",
+          "start": 42.36,
+          "end": 42.5,
+          "p": 0.366
+        },
+        {
+          "w": "responsable",
+          "start": 42.5,
+          "end": 43.24,
+          "p": 1.0
+        },
+        {
+          "w": "concerné",
+          "start": 43.24,
+          "end": 43.84,
+          "p": 1.0
+        },
+        {
+          "w": "afin",
+          "start": 43.84,
+          "end": 44.72,
+          "p": 0.949
+        },
+        {
+          "w": "qu",
+          "start": 44.72,
+          "end": 45.04,
+          "p": 1.0
+        },
+        {
+          "w": "'une",
+          "start": 45.04,
+          "end": 45.1,
+          "p": 1.0
+        },
+        {
+          "w": "analyse",
+          "start": 45.1,
+          "end": 45.44,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 45.44,
+          "end": 45.66,
+          "p": 1.0
+        },
+        {
+          "w": "cause",
+          "start": 45.66,
+          "end": 45.92,
+          "p": 0.999
+        },
+        {
+          "w": "soit",
+          "start": 45.92,
+          "end": 47.08,
+          "p": 1.0
+        },
+        {
+          "w": "réalisée.",
+          "start": 47.08,
+          "end": 48.42,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 49.21,
+      "end": 61.47,
+      "text": "L'objectif n'est pas simplement de mesurer les anomalies, il faut aussi définir un plan de remédiation et identifier un responsable et suivre la résolution jusqu'à la clôture.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "L",
+          "start": 49.21,
+          "end": 49.39,
+          "p": 0.982
+        },
+        {
+          "w": "'objectif",
+          "start": 49.39,
+          "end": 50.01,
+          "p": 1.0
+        },
+        {
+          "w": "n",
+          "start": 50.01,
+          "end": 50.15,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 50.15,
+          "end": 50.45,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 50.45,
+          "end": 50.55,
+          "p": 1.0
+        },
+        {
+          "w": "simplement",
+          "start": 50.55,
+          "end": 50.87,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 50.87,
+          "end": 51.51,
+          "p": 1.0
+        },
+        {
+          "w": "mesurer",
+          "start": 51.51,
+          "end": 52.05,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 52.05,
+          "end": 52.19,
+          "p": 1.0
+        },
+        {
+          "w": "anomalies,",
+          "start": 52.19,
+          "end": 52.71,
+          "p": 1.0
+        },
+        {
+          "w": "il",
+          "start": 52.79,
+          "end": 53.27,
+          "p": 0.999
+        },
+        {
+          "w": "faut",
+          "start": 53.27,
+          "end": 53.43,
+          "p": 0.997
+        },
+        {
+          "w": "aussi",
+          "start": 53.43,
+          "end": 53.65,
+          "p": 1.0
+        },
+        {
+          "w": "définir",
+          "start": 53.65,
+          "end": 54.19,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 54.19,
+          "end": 54.27,
+          "p": 1.0
+        },
+        {
+          "w": "plan",
+          "start": 54.27,
+          "end": 54.45,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 54.45,
+          "end": 54.61,
+          "p": 1.0
+        },
+        {
+          "w": "remédiation",
+          "start": 54.61,
+          "end": 55.29,
+          "p": 0.968
+        },
+        {
+          "w": "et",
+          "start": 55.29,
+          "end": 55.83,
+          "p": 0.951
+        },
+        {
+          "w": "identifier",
+          "start": 55.83,
+          "end": 56.47,
+          "p": 0.998
+        },
+        {
+          "w": "un",
+          "start": 56.47,
+          "end": 56.85,
+          "p": 0.999
+        },
+        {
+          "w": "responsable",
+          "start": 56.85,
+          "end": 57.67,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 57.67,
+          "end": 58.05,
+          "p": 0.981
+        },
+        {
+          "w": "suivre",
+          "start": 58.05,
+          "end": 58.89,
+          "p": 0.999
+        },
+        {
+          "w": "la",
+          "start": 58.89,
+          "end": 59.49,
+          "p": 1.0
+        },
+        {
+          "w": "résolution",
+          "start": 59.49,
+          "end": 59.99,
+          "p": 1.0
+        },
+        {
+          "w": "jusqu",
+          "start": 59.99,
+          "end": 60.65,
+          "p": 0.999
+        },
+        {
+          "w": "'à",
+          "start": 60.65,
+          "end": 60.95,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 60.95,
+          "end": 61.03,
+          "p": 1.0
+        },
+        {
+          "w": "clôture.",
+          "start": 61.03,
+          "end": 61.47,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 61.59,
+      "end": 72.57,
+      "text": "Le troisième sujet de cette réunion concerne l'architecture des données. Dans certaines banques, les données sont réparties entre des applications historiques, des bases relationnelles,",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Le",
+          "start": 61.59,
+          "end": 61.87,
+          "p": 0.996
+        },
+        {
+          "w": "troisième",
+          "start": 61.87,
+          "end": 62.25,
+          "p": 0.999
+        },
+        {
+          "w": "sujet",
+          "start": 62.25,
+          "end": 62.49,
+          "p": 0.967
+        },
+        {
+          "w": "de",
+          "start": 62.49,
+          "end": 62.81,
+          "p": 1.0
+        },
+        {
+          "w": "cette",
+          "start": 62.81,
+          "end": 62.95,
+          "p": 0.999
+        },
+        {
+          "w": "réunion",
+          "start": 62.95,
+          "end": 63.37,
+          "p": 1.0
+        },
+        {
+          "w": "concerne",
+          "start": 63.37,
+          "end": 64.79,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 64.79,
+          "end": 64.99,
+          "p": 1.0
+        },
+        {
+          "w": "'architecture",
+          "start": 64.99,
+          "end": 65.63,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 65.63,
+          "end": 65.73,
+          "p": 1.0
+        },
+        {
+          "w": "données.",
+          "start": 65.73,
+          "end": 65.95,
+          "p": 1.0
+        },
+        {
+          "w": "Dans",
+          "start": 66.19,
+          "end": 66.85,
+          "p": 1.0
+        },
+        {
+          "w": "certaines",
+          "start": 66.85,
+          "end": 67.19,
+          "p": 1.0
+        },
+        {
+          "w": "banques,",
+          "start": 67.19,
+          "end": 67.69,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 67.69,
+          "end": 68.09,
+          "p": 1.0
+        },
+        {
+          "w": "données",
+          "start": 68.09,
+          "end": 68.39,
+          "p": 1.0
+        },
+        {
+          "w": "sont",
+          "start": 68.39,
+          "end": 68.57,
+          "p": 1.0
+        },
+        {
+          "w": "réparties",
+          "start": 68.57,
+          "end": 69.13,
+          "p": 1.0
+        },
+        {
+          "w": "entre",
+          "start": 69.13,
+          "end": 69.37,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 69.37,
+          "end": 69.57,
+          "p": 1.0
+        },
+        {
+          "w": "applications",
+          "start": 69.57,
+          "end": 69.93,
+          "p": 1.0
+        },
+        {
+          "w": "historiques,",
+          "start": 69.93,
+          "end": 70.89,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 70.95,
+          "end": 71.53,
+          "p": 1.0
+        },
+        {
+          "w": "bases",
+          "start": 71.53,
+          "end": 71.75,
+          "p": 1.0
+        },
+        {
+          "w": "relationnelles,",
+          "start": 71.75,
+          "end": 72.57,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 72.82,
+      "end": 78.48,
+      "text": "Ou bien des entrepôts de données, ou bien plus, des plateformes qui sont plus récentes.",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Ou",
+          "start": 72.82,
+          "end": 73.02,
+          "p": 0.021
+        },
+        {
+          "w": "bien",
+          "start": 73.02,
+          "end": 73.22,
+          "p": 0.99
+        },
+        {
+          "w": "des",
+          "start": 73.22,
+          "end": 73.52,
+          "p": 0.985
+        },
+        {
+          "w": "entrepôts",
+          "start": 73.52,
+          "end": 74.04,
+          "p": 0.996
+        },
+        {
+          "w": "de",
+          "start": 74.04,
+          "end": 74.08,
+          "p": 0.99
+        },
+        {
+          "w": "données,",
+          "start": 74.08,
+          "end": 74.36,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 74.46,
+          "end": 75.18,
+          "p": 0.993
+        },
+        {
+          "w": "bien",
+          "start": 75.18,
+          "end": 75.34,
+          "p": 0.998
+        },
+        {
+          "w": "plus,",
+          "start": 75.34,
+          "end": 75.54,
+          "p": 0.995
+        },
+        {
+          "w": "des",
+          "start": 75.8,
+          "end": 76.28,
+          "p": 0.978
+        },
+        {
+          "w": "plateformes",
+          "start": 76.28,
+          "end": 76.98,
+          "p": 0.999
+        },
+        {
+          "w": "qui",
+          "start": 76.98,
+          "end": 77.22,
+          "p": 0.988
+        },
+        {
+          "w": "sont",
+          "start": 77.22,
+          "end": 77.44,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 77.44,
+          "end": 77.88,
+          "p": 0.999
+        },
+        {
+          "w": "récentes.",
+          "start": 77.88,
+          "end": 78.48,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 79.08,
+      "end": 85.28,
+      "text": "Cette architecture peut rendre justement difficile l'obtention d'une vue consolidée des risques.",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Cette",
+          "start": 79.08,
+          "end": 79.72,
+          "p": 0.999
+        },
+        {
+          "w": "architecture",
+          "start": 79.72,
+          "end": 80.26,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 80.26,
+          "end": 81.06,
+          "p": 0.999
+        },
+        {
+          "w": "rendre",
+          "start": 81.06,
+          "end": 81.26,
+          "p": 0.998
+        },
+        {
+          "w": "justement",
+          "start": 81.26,
+          "end": 81.66,
+          "p": 0.843
+        },
+        {
+          "w": "difficile",
+          "start": 81.66,
+          "end": 82.14,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 82.14,
+          "end": 82.6,
+          "p": 1.0
+        },
+        {
+          "w": "'obtention",
+          "start": 82.6,
+          "end": 83.12,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 83.12,
+          "end": 83.36,
+          "p": 1.0
+        },
+        {
+          "w": "'une",
+          "start": 83.36,
+          "end": 83.44,
+          "p": 1.0
+        },
+        {
+          "w": "vue",
+          "start": 83.44,
+          "end": 83.7,
+          "p": 1.0
+        },
+        {
+          "w": "consolidée",
+          "start": 83.7,
+          "end": 84.82,
+          "p": 0.998
+        },
+        {
+          "w": "des",
+          "start": 84.82,
+          "end": 84.9,
+          "p": 0.995
+        },
+        {
+          "w": "risques.",
+          "start": 84.9,
+          "end": 85.28,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 85.9,
+      "end": 95.06,
+      "text": "Donc nous devons cartographier des flux de données, documenter les systèmes sources et identifier les transformations appliquées à chaque étape.",
+      "avg_logprob": -0.181,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Donc",
+          "start": 85.9,
+          "end": 86.54,
+          "p": 0.999
+        },
+        {
+          "w": "nous",
+          "start": 86.54,
+          "end": 86.88,
+          "p": 0.242
+        },
+        {
+          "w": "devons",
+          "start": 86.88,
+          "end": 87.32,
+          "p": 1.0
+        },
+        {
+          "w": "cartographier",
+          "start": 87.32,
+          "end": 88.6,
+          "p": 0.996
+        },
+        {
+          "w": "des",
+          "start": 88.6,
+          "end": 88.7,
+          "p": 0.49
+        },
+        {
+          "w": "flux",
+          "start": 88.7,
+          "end": 88.84,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 88.84,
+          "end": 88.96,
+          "p": 0.966
+        },
+        {
+          "w": "données,",
+          "start": 88.96,
+          "end": 89.2,
+          "p": 1.0
+        },
+        {
+          "w": "documenter",
+          "start": 89.28,
+          "end": 90.44,
+          "p": 0.997
+        },
+        {
+          "w": "les",
+          "start": 90.44,
+          "end": 90.52,
+          "p": 0.901
+        },
+        {
+          "w": "systèmes",
+          "start": 90.52,
+          "end": 90.9,
+          "p": 1.0
+        },
+        {
+          "w": "sources",
+          "start": 90.9,
+          "end": 91.14,
+          "p": 0.859
+        },
+        {
+          "w": "et",
+          "start": 91.14,
+          "end": 91.52,
+          "p": 0.925
+        },
+        {
+          "w": "identifier",
+          "start": 91.52,
+          "end": 91.92,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 91.92,
+          "end": 92.26,
+          "p": 1.0
+        },
+        {
+          "w": "transformations",
+          "start": 92.26,
+          "end": 92.64,
+          "p": 1.0
+        },
+        {
+          "w": "appliquées",
+          "start": 92.64,
+          "end": 94.18,
+          "p": 0.983
+        },
+        {
+          "w": "à",
+          "start": 94.18,
+          "end": 94.5,
+          "p": 1.0
+        },
+        {
+          "w": "chaque",
+          "start": 94.5,
+          "end": 94.76,
+          "p": 1.0
+        },
+        {
+          "w": "étape.",
+          "start": 94.76,
+          "end": 95.06,
+          "p": 0.831
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 96.04,
+      "end": 97.12,
+      "text": "Prenons un flux.",
+      "avg_logprob": -0.189,
+      "no_speech_prob": 0.055,
+      "words": [
+        {
+          "w": "Prenons",
+          "start": 96.04,
+          "end": 96.58,
+          "p": 0.98
+        },
+        {
+          "w": "un",
+          "start": 96.58,
+          "end": 96.88,
+          "p": 0.999
+        },
+        {
+          "w": "flux.",
+          "start": 96.88,
+          "end": 97.12,
+          "p": 0.982
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 97.98,
+      "end": 116.84,
+      "text": "Très simple. Les données de crédit sont d'abord extraites du système de gestion des prêts, ensuite, elles sont intégrées dans une plateforme de données puis enrichies avec les informations du référentiel client et à la fin, elles sont agrégées pour produire un indicateur d'exposition.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Très",
+          "start": 97.98,
+          "end": 98.22,
+          "p": 0.944
+        },
+        {
+          "w": "simple.",
+          "start": 98.22,
+          "end": 98.48,
+          "p": 0.998
+        },
+        {
+          "w": "Les",
+          "start": 99.18,
+          "end": 99.76,
+          "p": 1.0
+        },
+        {
+          "w": "données",
+          "start": 99.76,
+          "end": 100.06,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 100.06,
+          "end": 100.18,
+          "p": 0.999
+        },
+        {
+          "w": "crédit",
+          "start": 100.18,
+          "end": 100.54,
+          "p": 0.988
+        },
+        {
+          "w": "sont",
+          "start": 100.54,
+          "end": 100.64,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 100.64,
+          "end": 100.76,
+          "p": 1.0
+        },
+        {
+          "w": "'abord",
+          "start": 100.76,
+          "end": 100.98,
+          "p": 1.0
+        },
+        {
+          "w": "extraites",
+          "start": 100.98,
+          "end": 101.46,
+          "p": 0.998
+        },
+        {
+          "w": "du",
+          "start": 101.46,
+          "end": 101.58,
+          "p": 1.0
+        },
+        {
+          "w": "système",
+          "start": 101.58,
+          "end": 101.86,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 101.86,
+          "end": 101.98,
+          "p": 1.0
+        },
+        {
+          "w": "gestion",
+          "start": 101.98,
+          "end": 102.4,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 102.4,
+          "end": 102.76,
+          "p": 0.998
+        },
+        {
+          "w": "prêts,",
+          "start": 102.76,
+          "end": 102.98,
+          "p": 0.985
+        },
+        {
+          "w": "ensuite,",
+          "start": 103.04,
+          "end": 104.4,
+          "p": 0.981
+        },
+        {
+          "w": "elles",
+          "start": 104.64,
+          "end": 105.16,
+          "p": 0.975
+        },
+        {
+          "w": "sont",
+          "start": 105.16,
+          "end": 105.32,
+          "p": 1.0
+        },
+        {
+          "w": "intégrées",
+          "start": 105.32,
+          "end": 105.86,
+          "p": 0.997
+        },
+        {
+          "w": "dans",
+          "start": 105.86,
+          "end": 106.02,
+          "p": 0.999
+        },
+        {
+          "w": "une",
+          "start": 106.02,
+          "end": 106.14,
+          "p": 0.999
+        },
+        {
+          "w": "plateforme",
+          "start": 106.14,
+          "end": 106.56,
+          "p": 0.951
+        },
+        {
+          "w": "de",
+          "start": 106.56,
+          "end": 106.7,
+          "p": 0.997
+        },
+        {
+          "w": "données",
+          "start": 106.7,
+          "end": 106.98,
+          "p": 0.994
+        },
+        {
+          "w": "puis",
+          "start": 106.98,
+          "end": 107.68,
+          "p": 0.176
+        },
+        {
+          "w": "enrichies",
+          "start": 107.68,
+          "end": 108.38,
+          "p": 0.979
+        },
+        {
+          "w": "avec",
+          "start": 108.38,
+          "end": 108.68,
+          "p": 0.994
+        },
+        {
+          "w": "les",
+          "start": 108.68,
+          "end": 109.34,
+          "p": 0.96
+        },
+        {
+          "w": "informations",
+          "start": 109.34,
+          "end": 109.66,
+          "p": 0.993
+        },
+        {
+          "w": "du",
+          "start": 109.66,
+          "end": 110.12,
+          "p": 0.991
+        },
+        {
+          "w": "référentiel",
+          "start": 110.12,
+          "end": 110.76,
+          "p": 0.993
+        },
+        {
+          "w": "client",
+          "start": 110.76,
+          "end": 110.98,
+          "p": 0.623
+        },
+        {
+          "w": "et",
+          "start": 110.98,
+          "end": 111.4,
+          "p": 0.779
+        },
+        {
+          "w": "à",
+          "start": 111.4,
+          "end": 111.76,
+          "p": 0.803
+        },
+        {
+          "w": "la",
+          "start": 111.76,
+          "end": 111.9,
+          "p": 0.999
+        },
+        {
+          "w": "fin,",
+          "start": 111.9,
+          "end": 112.12,
+          "p": 1.0
+        },
+        {
+          "w": "elles",
+          "start": 112.24,
+          "end": 113.08,
+          "p": 0.812
+        },
+        {
+          "w": "sont",
+          "start": 113.08,
+          "end": 113.26,
+          "p": 0.998
+        },
+        {
+          "w": "agrégées",
+          "start": 113.26,
+          "end": 113.82,
+          "p": 0.882
+        },
+        {
+          "w": "pour",
+          "start": 113.82,
+          "end": 114.5,
+          "p": 0.993
+        },
+        {
+          "w": "produire",
+          "start": 114.5,
+          "end": 115.08,
+          "p": 0.996
+        },
+        {
+          "w": "un",
+          "start": 115.08,
+          "end": 115.28,
+          "p": 0.998
+        },
+        {
+          "w": "indicateur",
+          "start": 115.28,
+          "end": 116.06,
+          "p": 0.999
+        },
+        {
+          "w": "d",
+          "start": 116.06,
+          "end": 116.18,
+          "p": 0.999
+        },
+        {
+          "w": "'exposition.",
+          "start": 116.18,
+          "end": 116.84,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 117.58,
+      "end": 120.94,
+      "text": "A chaque étape, des contrôles doivent être réalisés.",
+      "avg_logprob": -0.199,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "A",
+          "start": 117.58,
+          "end": 118.16,
+          "p": 0.585
+        },
+        {
+          "w": "chaque",
+          "start": 118.16,
+          "end": 118.34,
+          "p": 1.0
+        },
+        {
+          "w": "étape,",
+          "start": 118.34,
+          "end": 118.88,
+          "p": 0.999
+        },
+        {
+          "w": "des",
+          "start": 118.88,
+          "end": 119.14,
+          "p": 0.931
+        },
+        {
+          "w": "contrôles",
+          "start": 119.14,
+          "end": 119.74,
+          "p": 0.998
+        },
+        {
+          "w": "doivent",
+          "start": 119.74,
+          "end": 120.28,
+          "p": 0.984
+        },
+        {
+          "w": "être",
+          "start": 120.28,
+          "end": 120.44,
+          "p": 0.999
+        },
+        {
+          "w": "réalisés.",
+          "start": 120.44,
+          "end": 120.94,
+          "p": 0.997
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 121.53,
+      "end": 126.93,
+      "text": "Par exemple, le nombre d'enregistrements reçus doit être comparé au nombre d'enregistrements intégrés.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Par",
+          "start": 121.53,
+          "end": 121.75,
+          "p": 0.997
+        },
+        {
+          "w": "exemple,",
+          "start": 121.75,
+          "end": 122.07,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 122.33,
+          "end": 122.53,
+          "p": 1.0
+        },
+        {
+          "w": "nombre",
+          "start": 122.53,
+          "end": 122.79,
+          "p": 0.999
+        },
+        {
+          "w": "d",
+          "start": 122.79,
+          "end": 122.95,
+          "p": 1.0
+        },
+        {
+          "w": "'enregistrements",
+          "start": 122.95,
+          "end": 123.49,
+          "p": 0.999
+        },
+        {
+          "w": "reçus",
+          "start": 123.49,
+          "end": 124.03,
+          "p": 1.0
+        },
+        {
+          "w": "doit",
+          "start": 124.03,
+          "end": 124.41,
+          "p": 0.999
+        },
+        {
+          "w": "être",
+          "start": 124.41,
+          "end": 124.61,
+          "p": 1.0
+        },
+        {
+          "w": "comparé",
+          "start": 124.61,
+          "end": 125.25,
+          "p": 1.0
+        },
+        {
+          "w": "au",
+          "start": 125.25,
+          "end": 125.33,
+          "p": 0.86
+        },
+        {
+          "w": "nombre",
+          "start": 125.33,
+          "end": 125.71,
+          "p": 0.999
+        },
+        {
+          "w": "d",
+          "start": 125.71,
+          "end": 125.95,
+          "p": 1.0
+        },
+        {
+          "w": "'enregistrements",
+          "start": 125.95,
+          "end": 126.45,
+          "p": 1.0
+        },
+        {
+          "w": "intégrés.",
+          "start": 126.45,
+          "end": 126.93,
+          "p": 0.989
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 127.23,
+      "end": 132.61,
+      "text": "Les montants agrégués peuvent être rapprochés des données de référence.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Les",
+          "start": 127.23,
+          "end": 127.87,
+          "p": 1.0
+        },
+        {
+          "w": "montants",
+          "start": 127.87,
+          "end": 128.23,
+          "p": 0.998
+        },
+        {
+          "w": "agrégués",
+          "start": 128.23,
+          "end": 129.27,
+          "p": 0.789
+        },
+        {
+          "w": "peuvent",
+          "start": 129.27,
+          "end": 129.53,
+          "p": 0.983
+        },
+        {
+          "w": "être",
+          "start": 129.53,
+          "end": 130.37,
+          "p": 1.0
+        },
+        {
+          "w": "rapprochés",
+          "start": 130.37,
+          "end": 131.15,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 131.15,
+          "end": 131.75,
+          "p": 1.0
+        },
+        {
+          "w": "données",
+          "start": 131.75,
+          "end": 132.03,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 132.03,
+          "end": 132.17,
+          "p": 1.0
+        },
+        {
+          "w": "référence.",
+          "start": 132.17,
+          "end": 132.61,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 133.11,
+      "end": 140.39,
+      "text": "Les rejets ensuite doivent être documentés et les écarts significatifs doivent faire l'objet d'une investigation.",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Les",
+          "start": 133.11,
+          "end": 133.75,
+          "p": 1.0
+        },
+        {
+          "w": "rejets",
+          "start": 133.75,
+          "end": 134.07,
+          "p": 0.995
+        },
+        {
+          "w": "ensuite",
+          "start": 134.07,
+          "end": 134.33,
+          "p": 0.827
+        },
+        {
+          "w": "doivent",
+          "start": 134.33,
+          "end": 134.97,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 134.97,
+          "end": 135.19,
+          "p": 1.0
+        },
+        {
+          "w": "documentés",
+          "start": 135.19,
+          "end": 135.99,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 135.99,
+          "end": 136.29,
+          "p": 0.992
+        },
+        {
+          "w": "les",
+          "start": 136.29,
+          "end": 136.37,
+          "p": 1.0
+        },
+        {
+          "w": "écarts",
+          "start": 136.37,
+          "end": 136.75,
+          "p": 0.998
+        },
+        {
+          "w": "significatifs",
+          "start": 136.75,
+          "end": 137.51,
+          "p": 1.0
+        },
+        {
+          "w": "doivent",
+          "start": 137.51,
+          "end": 138.03,
+          "p": 0.996
+        },
+        {
+          "w": "faire",
+          "start": 138.03,
+          "end": 138.47,
+          "p": 0.921
+        },
+        {
+          "w": "l",
+          "start": 138.47,
+          "end": 138.83,
+          "p": 1.0
+        },
+        {
+          "w": "'objet",
+          "start": 138.83,
+          "end": 139.63,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 139.63,
+          "end": 139.69,
+          "p": 1.0
+        },
+        {
+          "w": "'une",
+          "start": 139.69,
+          "end": 139.97,
+          "p": 1.0
+        },
+        {
+          "w": "investigation.",
+          "start": 139.97,
+          "end": 140.39,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 141.93,
+      "end": 144.97,
+      "text": "Ces contrôles participent à la réconciliation des données, c'est-à-dire",
+      "avg_logprob": -0.159,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Ces",
+          "start": 141.73,
+          "end": 142.05,
+          "p": 0.91
+        },
+        {
+          "w": "contrôles",
+          "start": 142.05,
+          "end": 142.53,
+          "p": 1.0
+        },
+        {
+          "w": "participent",
+          "start": 142.53,
+          "end": 143.09,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 143.09,
+          "end": 143.17,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 143.17,
+          "end": 143.27,
+          "p": 1.0
+        },
+        {
+          "w": "réconciliation",
+          "start": 143.27,
+          "end": 143.81,
+          "p": 0.999
+        },
+        {
+          "w": "des",
+          "start": 143.81,
+          "end": 144.13,
+          "p": 1.0
+        },
+        {
+          "w": "données,",
+          "start": 144.13,
+          "end": 144.35,
+          "p": 1.0
+        },
+        {
+          "w": "c",
+          "start": 144.47,
+          "end": 144.59,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 144.59,
+          "end": 144.71,
+          "p": 1.0
+        },
+        {
+          "w": "-à",
+          "start": 144.71,
+          "end": 144.81,
+          "p": 0.999
+        },
+        {
+          "w": "-dire",
+          "start": 144.81,
+          "end": 144.97,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 145.3,
+      "end": 152.96,
+      "text": "A la comparaison de résultats issus de plusieurs sources ou traitements afin d'expliquer les différences constatées.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "A",
+          "start": 145.3,
+          "end": 145.46,
+          "p": 0.005
+        },
+        {
+          "w": "la",
+          "start": 145.46,
+          "end": 145.58,
+          "p": 0.981
+        },
+        {
+          "w": "comparaison",
+          "start": 145.58,
+          "end": 146.4,
+          "p": 0.997
+        },
+        {
+          "w": "de",
+          "start": 146.4,
+          "end": 146.76,
+          "p": 0.942
+        },
+        {
+          "w": "résultats",
+          "start": 146.76,
+          "end": 147.38,
+          "p": 0.994
+        },
+        {
+          "w": "issus",
+          "start": 147.38,
+          "end": 147.76,
+          "p": 0.993
+        },
+        {
+          "w": "de",
+          "start": 147.76,
+          "end": 147.88,
+          "p": 0.992
+        },
+        {
+          "w": "plusieurs",
+          "start": 147.88,
+          "end": 148.16,
+          "p": 0.999
+        },
+        {
+          "w": "sources",
+          "start": 148.16,
+          "end": 148.56,
+          "p": 0.994
+        },
+        {
+          "w": "ou",
+          "start": 148.56,
+          "end": 148.88,
+          "p": 0.959
+        },
+        {
+          "w": "traitements",
+          "start": 148.88,
+          "end": 149.38,
+          "p": 0.989
+        },
+        {
+          "w": "afin",
+          "start": 149.38,
+          "end": 150.02,
+          "p": 0.839
+        },
+        {
+          "w": "d",
+          "start": 150.02,
+          "end": 150.32,
+          "p": 0.994
+        },
+        {
+          "w": "'expliquer",
+          "start": 150.32,
+          "end": 151.12,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 151.12,
+          "end": 151.64,
+          "p": 0.998
+        },
+        {
+          "w": "différences",
+          "start": 151.64,
+          "end": 152.1,
+          "p": 0.999
+        },
+        {
+          "w": "constatées.",
+          "start": 152.1,
+          "end": 152.96,
+          "p": 0.997
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 153.8,
+      "end": 167.46,
+      "text": "L'automatisation est également un enjeu majeur. Des manipulations manuelles répétées dans des fichiers Excel peuvent introduire des erreurs, rendre les traitements difficiles à reproduire et limiter la traçabilité.",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "L",
+          "start": 153.8,
+          "end": 154.6,
+          "p": 0.996
+        },
+        {
+          "w": "'automatisation",
+          "start": 154.6,
+          "end": 155.28,
+          "p": 0.999
+        },
+        {
+          "w": "est",
+          "start": 155.28,
+          "end": 155.62,
+          "p": 0.999
+        },
+        {
+          "w": "également",
+          "start": 155.62,
+          "end": 155.9,
+          "p": 0.998
+        },
+        {
+          "w": "un",
+          "start": 155.9,
+          "end": 156.16,
+          "p": 1.0
+        },
+        {
+          "w": "enjeu",
+          "start": 156.16,
+          "end": 156.44,
+          "p": 0.999
+        },
+        {
+          "w": "majeur.",
+          "start": 156.44,
+          "end": 156.82,
+          "p": 0.998
+        },
+        {
+          "w": "Des",
+          "start": 156.88,
+          "end": 157.38,
+          "p": 0.974
+        },
+        {
+          "w": "manipulations",
+          "start": 157.38,
+          "end": 158.1,
+          "p": 0.999
+        },
+        {
+          "w": "manuelles",
+          "start": 158.1,
+          "end": 158.58,
+          "p": 1.0
+        },
+        {
+          "w": "répétées",
+          "start": 158.58,
+          "end": 158.96,
+          "p": 0.999
+        },
+        {
+          "w": "dans",
+          "start": 158.96,
+          "end": 159.12,
+          "p": 0.997
+        },
+        {
+          "w": "des",
+          "start": 159.12,
+          "end": 159.58,
+          "p": 0.972
+        },
+        {
+          "w": "fichiers",
+          "start": 159.58,
+          "end": 159.9,
+          "p": 1.0
+        },
+        {
+          "w": "Excel",
+          "start": 159.9,
+          "end": 160.18,
+          "p": 0.997
+        },
+        {
+          "w": "peuvent",
+          "start": 160.18,
+          "end": 160.8,
+          "p": 0.999
+        },
+        {
+          "w": "introduire",
+          "start": 160.8,
+          "end": 161.64,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 161.64,
+          "end": 161.8,
+          "p": 1.0
+        },
+        {
+          "w": "erreurs,",
+          "start": 161.8,
+          "end": 162.2,
+          "p": 1.0
+        },
+        {
+          "w": "rendre",
+          "start": 162.22,
+          "end": 162.7,
+          "p": 0.992
+        },
+        {
+          "w": "les",
+          "start": 162.7,
+          "end": 163.0,
+          "p": 1.0
+        },
+        {
+          "w": "traitements",
+          "start": 163.0,
+          "end": 163.38,
+          "p": 1.0
+        },
+        {
+          "w": "difficiles",
+          "start": 163.38,
+          "end": 164.04,
+          "p": 0.998
+        },
+        {
+          "w": "à",
+          "start": 164.04,
+          "end": 164.54,
+          "p": 0.999
+        },
+        {
+          "w": "reproduire",
+          "start": 164.54,
+          "end": 165.3,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 165.3,
+          "end": 165.56,
+          "p": 0.997
+        },
+        {
+          "w": "limiter",
+          "start": 165.56,
+          "end": 166.2,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 166.2,
+          "end": 166.66,
+          "p": 0.999
+        },
+        {
+          "w": "traçabilité.",
+          "start": 166.66,
+          "end": 167.46,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 168.6,
+      "end": 182.48,
+      "text": "Cela ne signifie pas que toute intervention humaine doit être sublue. Certaines analyses nécessitent un jugement expert. En revanche, les traitements manuels critiques doivent être documentés, contrôlés et réduits lorsque cela est possible.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Cela",
+          "start": 168.6,
+          "end": 168.84,
+          "p": 0.981
+        },
+        {
+          "w": "ne",
+          "start": 168.84,
+          "end": 169.06,
+          "p": 1.0
+        },
+        {
+          "w": "signifie",
+          "start": 169.06,
+          "end": 169.5,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 169.5,
+          "end": 169.76,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 169.76,
+          "end": 169.94,
+          "p": 1.0
+        },
+        {
+          "w": "toute",
+          "start": 169.94,
+          "end": 170.16,
+          "p": 1.0
+        },
+        {
+          "w": "intervention",
+          "start": 170.16,
+          "end": 170.58,
+          "p": 1.0
+        },
+        {
+          "w": "humaine",
+          "start": 170.58,
+          "end": 171.22,
+          "p": 1.0
+        },
+        {
+          "w": "doit",
+          "start": 171.22,
+          "end": 171.38,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 171.38,
+          "end": 171.54,
+          "p": 0.999
+        },
+        {
+          "w": "sublue.",
+          "start": 171.54,
+          "end": 171.86,
+          "p": 0.5
+        },
+        {
+          "w": "Certaines",
+          "start": 172.58,
+          "end": 173.22,
+          "p": 0.994
+        },
+        {
+          "w": "analyses",
+          "start": 173.22,
+          "end": 173.6,
+          "p": 1.0
+        },
+        {
+          "w": "nécessitent",
+          "start": 173.6,
+          "end": 174.44,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 174.44,
+          "end": 174.52,
+          "p": 1.0
+        },
+        {
+          "w": "jugement",
+          "start": 174.52,
+          "end": 174.9,
+          "p": 1.0
+        },
+        {
+          "w": "expert.",
+          "start": 174.9,
+          "end": 175.28,
+          "p": 0.932
+        },
+        {
+          "w": "En",
+          "start": 175.46,
+          "end": 175.76,
+          "p": 1.0
+        },
+        {
+          "w": "revanche,",
+          "start": 175.76,
+          "end": 176.28,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 176.34,
+          "end": 176.6,
+          "p": 1.0
+        },
+        {
+          "w": "traitements",
+          "start": 176.6,
+          "end": 177.02,
+          "p": 1.0
+        },
+        {
+          "w": "manuels",
+          "start": 177.02,
+          "end": 177.4,
+          "p": 1.0
+        },
+        {
+          "w": "critiques",
+          "start": 177.4,
+          "end": 177.86,
+          "p": 0.995
+        },
+        {
+          "w": "doivent",
+          "start": 177.86,
+          "end": 178.18,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 178.18,
+          "end": 178.42,
+          "p": 1.0
+        },
+        {
+          "w": "documentés,",
+          "start": 178.42,
+          "end": 179.16,
+          "p": 1.0
+        },
+        {
+          "w": "contrôlés",
+          "start": 179.2,
+          "end": 179.92,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 179.92,
+          "end": 180.4,
+          "p": 0.997
+        },
+        {
+          "w": "réduits",
+          "start": 180.4,
+          "end": 181.08,
+          "p": 1.0
+        },
+        {
+          "w": "lorsque",
+          "start": 181.08,
+          "end": 181.66,
+          "p": 1.0
+        },
+        {
+          "w": "cela",
+          "start": 181.66,
+          "end": 182.02,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 182.02,
+          "end": 182.16,
+          "p": 1.0
+        },
+        {
+          "w": "possible.",
+          "start": 182.16,
+          "end": 182.48,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 182.96,
+      "end": 193.04,
+      "text": "L'architecture doit être aussi suffisamment adaptable pour répondre à une demande d'urgence de la direction ou du superviseur, y compris",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "L",
+          "start": 182.96,
+          "end": 183.5,
+          "p": 1.0
+        },
+        {
+          "w": "'architecture",
+          "start": 183.5,
+          "end": 184.14,
+          "p": 1.0
+        },
+        {
+          "w": "doit",
+          "start": 184.14,
+          "end": 184.26,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 184.26,
+          "end": 184.5,
+          "p": 0.99
+        },
+        {
+          "w": "aussi",
+          "start": 184.5,
+          "end": 185.16,
+          "p": 0.989
+        },
+        {
+          "w": "suffisamment",
+          "start": 185.16,
+          "end": 187.36,
+          "p": 0.997
+        },
+        {
+          "w": "adaptable",
+          "start": 187.36,
+          "end": 187.98,
+          "p": 0.998
+        },
+        {
+          "w": "pour",
+          "start": 187.98,
+          "end": 188.16,
+          "p": 1.0
+        },
+        {
+          "w": "répondre",
+          "start": 188.16,
+          "end": 188.44,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 188.44,
+          "end": 188.68,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 188.68,
+          "end": 188.8,
+          "p": 1.0
+        },
+        {
+          "w": "demande",
+          "start": 188.8,
+          "end": 189.02,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 189.02,
+          "end": 189.18,
+          "p": 0.997
+        },
+        {
+          "w": "'urgence",
+          "start": 189.18,
+          "end": 189.44,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 189.44,
+          "end": 189.84,
+          "p": 0.999
+        },
+        {
+          "w": "la",
+          "start": 189.84,
+          "end": 189.94,
+          "p": 1.0
+        },
+        {
+          "w": "direction",
+          "start": 189.94,
+          "end": 190.4,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 190.4,
+          "end": 190.9,
+          "p": 1.0
+        },
+        {
+          "w": "du",
+          "start": 190.9,
+          "end": 191.04,
+          "p": 1.0
+        },
+        {
+          "w": "superviseur,",
+          "start": 191.04,
+          "end": 191.76,
+          "p": 0.978
+        },
+        {
+          "w": "y",
+          "start": 191.8,
+          "end": 192.7,
+          "p": 0.999
+        },
+        {
+          "w": "compris",
+          "start": 192.7,
+          "end": 193.04,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 193.59,
+      "end": 196.63,
+      "text": "Abordons maintenant le reporting des risques.",
+      "avg_logprob": -0.311,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "w": "Abordons",
+          "start": 193.59,
+          "end": 194.79,
+          "p": 0.739
+        },
+        {
+          "w": "maintenant",
+          "start": 194.79,
+          "end": 195.01,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 195.01,
+          "end": 195.53,
+          "p": 0.996
+        },
+        {
+          "w": "reporting",
+          "start": 195.53,
+          "end": 195.87,
+          "p": 0.988
+        },
+        {
+          "w": "des",
+          "start": 195.87,
+          "end": 196.31,
+          "p": 1.0
+        },
+        {
+          "w": "risques.",
+          "start": 196.31,
+          "end": 196.63,
+          "p": 0.999
+        }
+      ]
+    }
+  ],
+  "dropped_segments": [
+    {
+      "id": 2,
+      "start": 72.57,
+      "end": 72.79,
+      "text": "Sous-titrage ST' 501",
+      "avg_logprob": -0.203,
+      "no_speech_prob": 0.941,
+      "words": [
+        {
+          "w": "Sous",
+          "start": 72.57,
+          "end": 72.77,
+          "p": 0.592
+        },
+        {
+          "w": "-titrage",
+          "start": 72.77,
+          "end": 72.79,
+          "p": 0.988
+        },
+        {
+          "w": "ST'",
+          "start": 72.79,
+          "end": 72.79,
+          "p": 0.513
+        },
+        {
+          "w": "501",
+          "start": 72.79,
+          "end": 72.79,
+          "p": 1.0
+        }
+      ]
+    }
+  ],
+  "excerpt_id": "bcbs239_1",
+  "variant": "prompt_glossary",
+  "adaptation": {
+    "initial_prompt": "Échange en français, finance et banque. Vocabulaire : BCBS 239, Basel Committee on Banking Supervision, Comité de Bâle, Agrégation des données de risque, Risk Data Aggregation, Reporting des risques, Reporting prudentiel, Risque de crédit, Risque de marché, Risque de liquidité, Risque opérationnel, Exposition, Stress testing, Profil de risque, Superviseur, Data Governance, Data Owner, Data Steward, Data Catalog, Dictionnaire de données, Métadonnées, Référentiel, Règle de gestion, Donnée critique, Criticité des données, Data Lineage, Cartographie des flux, Système source, Ligne métier, DSI, Data Quality, Data Quality KPI, Exactitude, Complétude, Cohérence, Data freshness.",
+    "n_terms": 36
+  },
+  "hyp_terms": {
+    "Intégrité des données": 1,
+    "Indicateur": 3,
+    "Data Quality KPI": 1,
+    "Complétude": 1,
+    "Enregistrement rejeté": 1,
+    "Seuil d’alerte": 1,
+    "Escalade": 1,
+    "Plan de remédiation": 1,
+    "Architecture des données": 1,
+    "Application historique": 1,
+    "Base relationnelle": 1,
+    "Entrepôt de données": 1,
+    "Vue consolidée": 1,
+    "Flux de données": 1,
+    "Système source": 1,
+    "Transformation": 1,
+    "Plateforme de données": 1,
+    "Référentiel": 1,
+    "Exposition": 1,
+    "Réconciliation": 1,
+    "Automatisation": 1,
+    "Fichier Excel": 1,
+    "Traçabilité": 1,
+    "Superviseur": 1,
+    "Reporting des risques": 1
+  },
+  "terms_expected": 29,
+  "terms_found": 27,
+  "terms_invented": 0,
+  "term_recall": 0.931,
+  "missed_terms": [
+    "Doublon",
+    "Période de crise"
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "meeting_id": "bcbs239_2",
+  "glossary": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\glossaries\\glossary_bcbs239.json",
+  "part": null,
+  "audio": null,
+  "transcript": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\results\\transcription\\baseline\\bcbs239_2.json",
+  "enrichment": "none",
+  "llm": "qwen3:4b",
+  "chunk_seconds": 90.0,
+  "segments": [
+    {
+      "id": "S001",
+      "start": 0.66,
+      "end": 8.46,
+      "text": "Pour que ces analyses soient pertinentes, les données utilisées doivent être suffisamment fiables et les hypothèses clairement documentées."
+    },
+    {
+      "id": "S002",
+      "start": 9.62,
+      "end": 22.6,
+      "text": "Les reportings doivent aussi permettre d'identifier les limites des données disponibles, les approximations utilisées et les éventuelles lacunes dans la couverture de risque."
+    },
+    {
+      "id": "S003",
+      "start": 24.98,
+      "end": 30.54,
+      "text": "Donc, une donnée manquante ne doit pas être dissimulée derrière un indicateur consolidé."
+    },
+    {
+      "id": "S004",
+      "start": 30.56,
+      "end": 36.94,
+      "text": "Son impact doit être évalué, documenté et communiqué au destinataire."
+    },
+    {
+      "id": "S005",
+      "start": 36.94,
+      "end": 42.58,
+      "text": "Pour conclure, je propose de structurer notre plan d'action autour de quatre priorités."
+    },
+    {
+      "id": "S006",
+      "start": 44.14,
+      "end": 48.4,
+      "text": "La première consiste à renforcer la gouvernance des données critiques."
+    },
+    {
+      "id": "S007",
+      "start": 48.79,
+      "end": 55.07,
+      "text": "en identifiant les data owners, les data stewards et les responsabilités de chaque équipe."
+    },
+    {
+      "id": "S008",
+      "start": 56.17,
+      "end": 58.97,
+      "text": "La deuxième consiste à améliorer la documentation,"
+    },
+    {
+      "id": "S009",
+      "start": 59.41,
+      "end": 64.05,
+      "text": "c'est-à-dire nous devons disposer de définitions métiers communes,"
+    },
+    {
+      "id": "S010",
+      "start": 64.89,
+      "end": 69.59,
+      "text": "d'un dictionnaire de données, d'une cartographie des systèmes sources"
+    },
+    {
+      "id": "S011",
+      "start": 69.59,
+      "end": 72.47,
+      "text": "et d'une traçabilité des transformations."
+    },
+    {
+      "id": "S012",
+      "start": 74.49,
+      "end": 86.69,
+      "text": "La troisième priorité concerne les contrôles de qualité. Nous devons formaliser les règles de validation, suivre les indicateurs de qualité et organiser la remédiation des anomènes."
+    },
+    {
+      "id": "S013",
+      "start": 87.87,
+      "end": 98.93,
+      "text": "Enfin, la quatrième priorité consiste à améliorer la capacité d'agrégation et de reporting, notamment pour répondre aux demandes urgentes et disposer"
+    },
+    {
+      "id": "S014",
+      "start": 99.2,
+      "end": 101.34,
+      "text": "d'une vision consolidée des risques."
+    },
+    {
+      "id": "S015",
+      "start": 103.04,
+      "end": 108.02,
+      "text": "Ces actions doivent être hiérarchisées selon la criticité des données,"
+    },
+    {
+      "id": "S016",
+      "start": 108.18,
+      "end": 112.68,
+      "text": "le niveau de risque associé et les difficultés techniques rencontrées."
+    },
+    {
+      "id": "S017",
+      "start": 114.04,
+      "end": 116.54,
+      "text": "Pour également définir des indicateurs de suivi,"
+    },
+    {
+      "id": "S018",
+      "start": 116.54,
+      "end": 121.96,
+      "text": "un calendrier de mise en œuvre et des modalités de gouvernance permettant"
+    },
+    {
+      "id": "S019",
+      "start": 122.39,
+      "end": 124.95,
+      "text": "de suivre les progrès réalisés."
+    },
+    {
+      "id": "S020",
+      "start": 126.09,
+      "end": 130.41,
+      "text": "Enfin, rappelons que BCBS 239"
+    },
+    {
+      "id": "S021",
+      "start": 130.41,
+      "end": 133.27,
+      "text": "ne se résume pas à un projet informatique."
+    },
+    {
+      "id": "S022",
+      "start": 134.41,
+      "end": 137.53,
+      "text": "Il s'agit d'un dispositif qui mobilise les métiers,"
+    },
+    {
+      "id": "S023",
+      "start": 138.27,
+      "end": 140.11,
+      "text": "la fonction risque, la finance,"
+    },
+    {
+      "id": "S024",
+      "start": 140.39,
+      "end": 142.99,
+      "text": "la gouvernance des données et la DSEE."
+    },
+    {
+      "id": "S025",
+      "start": 144.33,
+      "end": 146.91,
+      "text": "La conformité repose sur la combinaison"
+    },
+    {
+      "id": "S026",
+      "start": 147.45,
+      "end": 157.01,
+      "text": "de responsabilités clairement définies, de processus robustes, d'une architecture adaptée et de données de qualité."
+    },
+    {
+      "id": "S027",
+      "start": 158.29,
+      "end": 166.31,
+      "text": "Notre objectif final est de permettre à la banque de prendre des décisions éclairées à partir d'informations fiables,"
+    },
+    {
+      "id": "S028",
+      "start": 167.23,
+      "end": 171.11,
+      "text": "disponibles au bon moment et suffisamment complètes pour identifier."
+    },
+    {
+      "id": "S029",
+      "start": 172.09,
+      "end": 177.43,
+      "text": "et mesurer, ainsi que piloter tous ces risques-là."
+    },
+    {
+      "id": "S030",
+      "start": 178.63,
+      "end": 180.93,
+      "text": "Merci à tous pour votre participation."
+    },
+    {
+      "id": "S031",
+      "start": 181.17,
+      "end": 186.29,
+      "text": "Nous pouvons maintenant passer aux questions et définir les prochaines étapes."
+    }
+  ],
+  "chunks": [
+    [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012"
+    ],
+    [
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026",
+      "S027",
+      "S028",
+      "S029"
+    ],
+    [
+      "S030",
+      "S031"
+    ]
+  ],
+  "current_chunk": 3,
+  "summary": [
+    {
+      "text": "Les données utilisées doivent être suffisamment fiables et les hypothèses clairement documentées pour que les analyses soient pertinentes.",
+      "segment_ids": [
+        "S001"
+      ]
+    },
+    {
+      "text": "Les reportings doivent identifier les limites des données, les approximations utilisées et les lacunes dans la couverture de risque.",
+      "segment_ids": [
+        "S002"
+      ]
+    },
+    {
+      "text": "Une donnée manquante ne doit pas être dissimulée derrière un indicateur consolidé ; son impact doit être évalué, documenté et communiqué.",
+      "segment_ids": [
+        "S003",
+        "S004"
+      ]
+    },
+    {
+      "text": "Structurer le plan d'action autour de quatre priorités :",
+      "segment_ids": [
+        "S005"
+      ]
+    },
+    {
+      "text": "1. Renforcer la gouvernance des données critiques en identifiant les data owners, les data stewards et les responsabilités de chaque équipe.",
+      "segment_ids": [
+        "S006",
+        "S007"
+      ]
+    },
+    {
+      "text": "2. Améliorer la documentation en disposant de définitions métiers communes, d'un dictionnaire de données, d'une cartographie des systèmes sources et d'une traçabilité des transformations.",
+      "segment_ids": [
+        "S008",
+        "S009",
+        "S010",
+        "S011"
+      ]
+    },
+    {
+      "text": "3. Formaliser les règles de validation, suivre les indicateurs de qualité et organiser la remédiation des anomènes pour les contrôles de qualité.",
+      "segment_ids": [
+        "S012"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "type": "action",
+      "what": "Hierarchiser les actions selon la criticité des données, le niveau de risque et les difficultés techniques",
+      "who": null,
+      "when": null,
+      "quote": "Ces actions doivent être hiérarchisées selon la criticité des données, le niveau de risque associé et les difficultés techniques rencontrées.",
+      "segment_ids": [
+        "S015",
+        "S016"
+      ],
+      "start": 103.04,
+      "end": 112.68,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "A2",
+      "type": "action",
+      "what": "Définir des indicateurs de suivi, un calendrier de mise en œuvre et des modalités de gouvernance",
+      "who": null,
+      "when": null,
+      "quote": "Pour également définir des indicateurs de suivi, un calendrier de mise en œuvre et des modalités de gouvernance permettant de suivre les progrès réalisés.",
+      "segment_ids": [
+        "S017",
+        "S018",
+        "S019"
+      ],
+      "start": 114.04,
+      "end": 124.95,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    },
+    {
+      "id": "D1",
+      "type": "decision",
+      "what": "Passer aux questions et définir les prochaines étapes",
+      "who": null,
+      "when": null,
+      "quote": "Nous pouvons maintenant passer aux questions et définir les prochaines étapes.",
+      "segment_ids": [
+        "S031"
+      ],
+      "start": 181.17,
+      "end": 186.29,
+      "chunk": 2,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    }
+  ],
+  "enrichments": [],
+  "rejected": [
+    {
+      "skill": "extract",
+      "chunk": 0,
+      "reason": "recopie du passage",
+      "items": 11
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Comment les données sont-elles extraites et agrégées ?",
+        "who": null,
+        "when": null,
+        "quote": "les données sont extraites puis agrégées",
+        "segments": [
+          "S015",
+          "S016"
+        ]
+      },
+      "reason": "citation introuvable dans le passage"
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Quelles sont les responsabilités clairement définies pour la conformité ?",
+        "who": null,
+        "when": null,
+        "quote": "La conformité repose sur la combinaison de responsabilités clairement définies, de processus robustes, d'une architecture adaptée et de données de qualité.",
+        "segments": [
+          "S025",
+          "S026"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Quelles sont les parties prenantes impliquées dans BCBS 239 ?",
+        "who": null,
+        "when": null,
+        "quote": "BCBS 239 ne se résume pas à un projet informatique. Il s'agit d'un dispositif qui mobilise les métiers, la fonction risque, la finance, la gouvernance des données et la DSEE.",
+        "segments": [
+          "S020",
+          "S021",
+          "S022",
+          "S023",
+          "S024"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    }
+  ],
+  "status": "à valider",
+  "error": "",
+  "visited_nodes": [
+    "check_input",
+    "transcribe",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "write_minutes",
+    "done"
+  ],
+  "transitions": [
+    {
+      "from": "check_input",
+      "to": "transcribe",
+      "condition": "input_ok"
+    },
+    {
+      "from": "transcribe",
+      "to": "enrich",
+      "condition": "speech_found"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "write_minutes",
+      "condition": "all_passages_done"
+    },
+    {
+      "from": "write_minutes",
+      "to": "done",
+      "condition": "minutes_written"
+    }
+  ],
+  "timings": {
+    "asr_s": 17.0,
+    "llm_s": 41.36,
+    "llm_calls": 7
+  }
+}

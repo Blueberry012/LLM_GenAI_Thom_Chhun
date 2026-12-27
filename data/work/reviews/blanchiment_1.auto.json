@@ -1,0 +1,69 @@
+{
+  "model": "large-v2",
+  "resolved": [
+    {
+      "at": "00:23",
+      "pdf": "le comportement",
+      "whisper": "les comportements",
+      "context": "banques devaient surveiller … de leurs clients",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:35",
+      "pdf": "c'est",
+      "whisper": "s'est",
+      "context": "ça … acquis au moins",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:54",
+      "pdf": "eh bien,",
+      "whisper": "∅",
+      "context": "la criminalité financière … ça rend publiquement",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:56",
+      "pdf": "accessibles",
+      "whisper": "accessible",
+      "context": "ça rend publiquement … des informations qui",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "02:27",
+      "pdf": "Il s'agissait en fait,",
+      "whisper": "∅",
+      "context": "légitime … cette transparence totale",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:32",
+      "pdf": "au droit",
+      "whisper": "aux droits",
+      "context": "une atteinte disproportionnée … à la protection",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "02:36",
+      "pdf": "en réalité,",
+      "whisper": "∅",
+      "context": "étendre cette logique … à d autres",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:53",
+      "pdf": "finalement,",
+      "whisper": "∅",
+      "context": "désormais assez accepté … que nous sommes",
+      "kept": "PDF",
+      "rule": "large-v2"
+    }
+  ]
+}

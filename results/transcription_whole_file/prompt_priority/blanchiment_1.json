@@ -1,0 +1,4189 @@
+{
+  "audio": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\audio\\blanchiment_1.wav",
+  "duration_s": 195.36,
+  "elapsed_s": 31.5,
+  "rtf": 0.161,
+  "settings": {
+    "language": "fr",
+    "beam_size": 5,
+    "vad_filter": true,
+    "initial_prompt": "Échange en français, finance et banque. Vocabulaire : LCB-FT, TRACFIN, ACPR, Panama Papers, CJIP, Blanchiment de capitaux, Criminalité financière, Présomption d’innocence, Charge de la preuve, Élément matériel, Élément moral, Non-justification de ressources, Partenariat public-privé, Justice négociée, Secret bancaire, Bénéficiaire effectif, Cour de cassation, Cour de justice de l’Union européenne, Article 324-1 du Code pénal, Article 324-1-1 du Code pénal, Article 321-6 du Code pénal, Convention judiciaire d’intérêt public (CJIP), Cour de justice de l’Union européenne (CJUE), Arrêt du 25 juin 2024.",
+    "hotwords": null,
+    "word_timestamps": true
+  },
+  "text": "Il fut un temps où tout ce qui se passait sur nos comptes bancaires était couvert par le secret bancaire. C'est d'ailleurs toujours couvert par le secret bancaire, mais celui-ci a été grandement remis en cause, notamment pour lutter contre le blanchiment de capitaux. Il n'y a pas si longtemps, le secret bancaire faisait par exemple obstacle à la coopération judiciaire. Ça faisait aussi obstacle à cette idée que les banques devaient surveiller le comportement de leurs clients. Le moins que l'on puisse dire est que tout cela a changé. L'heure est plutôt désormais à la surveillance. Ce qui soulève aussi des questions. Avant, il y avait sans doute un excès d'opacité. Maintenant, quelles doivent être les limites de la transparence ? Pour essayer de réfléchir un peu à ça, on peut citer la grande affaire dans ce domaine. C'est lié à une question un peu technique. C'est lié au registre des bénéficiaires effectifs. Vous savez peut-être, on peut utiliser des constructions juridiques pour dissimuler des affaires. C'est-à-dire des activités criminelles. Ça envoie derrière une autre grande affaire, les Panama Papers. Pour pouvoir enquêter sur ces activités criminelles faites à travers des constructions juridiques, il est nécessaire de déterminer qui contrôle ces entités ou ces personnes morales. Autrement dit, on se demande qui est le bénéficiaire effectif de ces entités ou personnes morales. Pendant des années, même au sein de l'Union Européenne, cela a posé problème. Il était difficile d'identifier correctement les bénéficiaires effectifs de certaines entités. Et donc de remonter, en effet, à la chaîne. Pour retrouver les auteurs d'infractions. Les autorités publiques, mais aussi la société civile, ont progressivement poussé en faveur de deux choses. D'abord, la création de registres centralisés de ces bénéficiaires effectifs. Ça, c'est acquis au moins au sein de l'Union. Ensuite, ils ont poussé en faveur de la transparence totale de ces registres. N'importe qui pouvait y accéder. Or, cela a posé problème. Si on crée comme ça des registres transparents, complètement transparents, librement accessibles au public, dans le but de lutter contre la criminalité financière, eh bien, ça rend publiquement accessibles des informations qui peuvent être considérées comme sensibles. Si le patrimoine d'une personne est exposé, cela soulève, par exemple, des risques d'enlèvement. Cela expose aussi les projets de certaines personnes en matière de succession, ce qui peut créer des tensions au sein de la famille. Cette transparence, eh bien, a été remise en cause. Cette transparence totale a été remise en cause. Le 22 novembre 2022, la Cour de justice de l'Union Européenne nous a dit que ce registre, ne devait pas être public. Il doit seulement être accessible aux personnes qui ont un intérêt légitime. Il s'agissait, en fait, cette transparence totale était une atteinte disproportionnée aux droits à la protection des données et à la vie privée. Et on peut essayer d'étendre cette logique, en réalité, à d'autres formes de traitement de données en matière anti-blanchiment. Il ne faut pas oublier que nous avons tous un compte bancaire. Certes, nous ne sommes pas tous les bénéficiaires effectifs de personnes morales, mais nous avons tous un compte bancaire, et celui-ci est surveillance. Ce n'était pas le cas il y a quelques décennies. C'est désormais assez accepté, finalement, que nous sommes tous, comme ça, soumis à des formes de surveillance. Le fait que le droit a changé est, dans le sens, toujours plus de transparence, mais on peut se poser la question des limites. Est-ce que la vie privée financière, en lien avec les activités économiques, doit être totalement, finalement, abandonnée, dans le but de lutter de manière plus effective contre la criminalité financière ? C'est une question qu'on pourrait se poser.",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.14,
+      "end": 14.6,
+      "text": "Il fut un temps où tout ce qui se passait sur nos comptes bancaires était couvert par le secret bancaire. C'est d'ailleurs toujours couvert par le secret bancaire, mais celui-ci a été grandement remis en cause, notamment pour lutter contre le blanchiment de capitaux.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "w": "Il",
+          "start": 0.14,
+          "end": 0.54,
+          "p": 0.962
+        },
+        {
+          "w": "fut",
+          "start": 0.54,
+          "end": 0.7,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 0.7,
+          "end": 0.88,
+          "p": 1.0
+        },
+        {
+          "w": "temps",
+          "start": 0.88,
+          "end": 1.12,
+          "p": 1.0
+        },
+        {
+          "w": "où",
+          "start": 1.12,
+          "end": 1.76,
+          "p": 1.0
+        },
+        {
+          "w": "tout",
+          "start": 1.76,
+          "end": 2.26,
+          "p": 1.0
+        },
+        {
+          "w": "ce",
+          "start": 2.26,
+          "end": 2.4,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 2.4,
+          "end": 2.48,
+          "p": 1.0
+        },
+        {
+          "w": "se",
+          "start": 2.48,
+          "end": 2.58,
+          "p": 1.0
+        },
+        {
+          "w": "passait",
+          "start": 2.58,
+          "end": 2.84,
+          "p": 1.0
+        },
+        {
+          "w": "sur",
+          "start": 2.84,
+          "end": 3.04,
+          "p": 1.0
+        },
+        {
+          "w": "nos",
+          "start": 3.04,
+          "end": 3.22,
+          "p": 1.0
+        },
+        {
+          "w": "comptes",
+          "start": 3.22,
+          "end": 3.66,
+          "p": 0.999
+        },
+        {
+          "w": "bancaires",
+          "start": 3.66,
+          "end": 4.0,
+          "p": 0.999
+        },
+        {
+          "w": "était",
+          "start": 4.0,
+          "end": 4.22,
+          "p": 0.999
+        },
+        {
+          "w": "couvert",
+          "start": 4.22,
+          "end": 4.82,
+          "p": 1.0
+        },
+        {
+          "w": "par",
+          "start": 4.82,
+          "end": 5.0,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 5.0,
+          "end": 5.14,
+          "p": 1.0
+        },
+        {
+          "w": "secret",
+          "start": 5.14,
+          "end": 5.34,
+          "p": 1.0
+        },
+        {
+          "w": "bancaire.",
+          "start": 5.34,
+          "end": 5.7,
+          "p": 1.0
+        },
+        {
+          "w": "C",
+          "start": 5.74,
+          "end": 6.0,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 6.0,
+          "end": 6.04,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 6.04,
+          "end": 6.1,
+          "p": 0.999
+        },
+        {
+          "w": "'ailleurs",
+          "start": 6.1,
+          "end": 6.16,
+          "p": 1.0
+        },
+        {
+          "w": "toujours",
+          "start": 6.16,
+          "end": 6.5,
+          "p": 1.0
+        },
+        {
+          "w": "couvert",
+          "start": 6.5,
+          "end": 7.08,
+          "p": 1.0
+        },
+        {
+          "w": "par",
+          "start": 7.08,
+          "end": 7.24,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 7.24,
+          "end": 7.36,
+          "p": 1.0
+        },
+        {
+          "w": "secret",
+          "start": 7.36,
+          "end": 7.56,
+          "p": 1.0
+        },
+        {
+          "w": "bancaire,",
+          "start": 7.56,
+          "end": 8.0,
+          "p": 1.0
+        },
+        {
+          "w": "mais",
+          "start": 8.1,
+          "end": 8.52,
+          "p": 1.0
+        },
+        {
+          "w": "celui",
+          "start": 8.52,
+          "end": 8.82,
+          "p": 1.0
+        },
+        {
+          "w": "-ci",
+          "start": 8.82,
+          "end": 9.06,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 9.06,
+          "end": 9.44,
+          "p": 1.0
+        },
+        {
+          "w": "été",
+          "start": 9.44,
+          "end": 9.78,
+          "p": 1.0
+        },
+        {
+          "w": "grandement",
+          "start": 9.78,
+          "end": 10.36,
+          "p": 1.0
+        },
+        {
+          "w": "remis",
+          "start": 10.36,
+          "end": 10.7,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 10.7,
+          "end": 10.8,
+          "p": 1.0
+        },
+        {
+          "w": "cause,",
+          "start": 10.8,
+          "end": 11.04,
+          "p": 1.0
+        },
+        {
+          "w": "notamment",
+          "start": 11.22,
+          "end": 11.86,
+          "p": 1.0
+        },
+        {
+          "w": "pour",
+          "start": 11.86,
+          "end": 12.4,
+          "p": 1.0
+        },
+        {
+          "w": "lutter",
+          "start": 12.4,
+          "end": 12.98,
+          "p": 1.0
+        },
+        {
+          "w": "contre",
+          "start": 12.98,
+          "end": 13.52,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 13.52,
+          "end": 13.74,
+          "p": 0.957
+        },
+        {
+          "w": "blanchiment",
+          "start": 13.74,
+          "end": 14.1,
+          "p": 0.981
+        },
+        {
+          "w": "de",
+          "start": 14.1,
+          "end": 14.22,
+          "p": 1.0
+        },
+        {
+          "w": "capitaux.",
+          "start": 14.22,
+          "end": 14.6,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 15.14,
+      "end": 24.12,
+      "text": "Il n'y a pas si longtemps, le secret bancaire faisait par exemple obstacle à la coopération judiciaire. Ça faisait aussi obstacle à cette idée que les banques devaient surveiller le comportement de leurs clients.",
+      "avg_logprob": -0.088,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "w": "Il",
+          "start": 15.14,
+          "end": 15.4,
+          "p": 1.0
+        },
+        {
+          "w": "n",
+          "start": 15.4,
+          "end": 15.48,
+          "p": 1.0
+        },
+        {
+          "w": "'y",
+          "start": 15.48,
+          "end": 15.5,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 15.5,
+          "end": 15.52,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 15.52,
+          "end": 15.6,
+          "p": 1.0
+        },
+        {
+          "w": "si",
+          "start": 15.6,
+          "end": 15.76,
+          "p": 0.999
+        },
+        {
+          "w": "longtemps,",
+          "start": 15.76,
+          "end": 15.92,
+          "p": 0.999
+        },
+        {
+          "w": "le",
+          "start": 16.18,
+          "end": 16.52,
+          "p": 1.0
+        },
+        {
+          "w": "secret",
+          "start": 16.52,
+          "end": 16.8,
+          "p": 1.0
+        },
+        {
+          "w": "bancaire",
+          "start": 16.8,
+          "end": 17.2,
+          "p": 1.0
+        },
+        {
+          "w": "faisait",
+          "start": 17.2,
+          "end": 17.38,
+          "p": 1.0
+        },
+        {
+          "w": "par",
+          "start": 17.38,
+          "end": 17.58,
+          "p": 0.89
+        },
+        {
+          "w": "exemple",
+          "start": 17.58,
+          "end": 17.82,
+          "p": 1.0
+        },
+        {
+          "w": "obstacle",
+          "start": 17.82,
+          "end": 18.24,
+          "p": 0.999
+        },
+        {
+          "w": "à",
+          "start": 18.24,
+          "end": 18.52,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 18.52,
+          "end": 18.56,
+          "p": 1.0
+        },
+        {
+          "w": "coopération",
+          "start": 18.56,
+          "end": 19.0,
+          "p": 1.0
+        },
+        {
+          "w": "judiciaire.",
+          "start": 19.0,
+          "end": 19.62,
+          "p": 1.0
+        },
+        {
+          "w": "Ça",
+          "start": 19.68,
+          "end": 20.02,
+          "p": 0.982
+        },
+        {
+          "w": "faisait",
+          "start": 20.02,
+          "end": 20.22,
+          "p": 1.0
+        },
+        {
+          "w": "aussi",
+          "start": 20.22,
+          "end": 20.46,
+          "p": 1.0
+        },
+        {
+          "w": "obstacle",
+          "start": 20.46,
+          "end": 20.84,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 20.84,
+          "end": 21.0,
+          "p": 1.0
+        },
+        {
+          "w": "cette",
+          "start": 21.0,
+          "end": 21.12,
+          "p": 1.0
+        },
+        {
+          "w": "idée",
+          "start": 21.12,
+          "end": 21.32,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 21.32,
+          "end": 21.48,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 21.48,
+          "end": 21.58,
+          "p": 1.0
+        },
+        {
+          "w": "banques",
+          "start": 21.58,
+          "end": 21.88,
+          "p": 1.0
+        },
+        {
+          "w": "devaient",
+          "start": 21.88,
+          "end": 22.18,
+          "p": 0.999
+        },
+        {
+          "w": "surveiller",
+          "start": 22.18,
+          "end": 22.76,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 22.76,
+          "end": 23.0,
+          "p": 1.0
+        },
+        {
+          "w": "comportement",
+          "start": 23.0,
+          "end": 23.6,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 23.6,
+          "end": 23.68,
+          "p": 1.0
+        },
+        {
+          "w": "leurs",
+          "start": 23.68,
+          "end": 23.82,
+          "p": 0.999
+        },
+        {
+          "w": "clients.",
+          "start": 23.82,
+          "end": 24.12,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 24.12,
+      "end": 29.62,
+      "text": "Le moins que l'on puisse dire est que tout cela a changé. L'heure est plutôt désormais à la surveillance.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.081,
+      "words": [
+        {
+          "w": "Le",
+          "start": 24.12,
+          "end": 24.62,
+          "p": 0.954
+        },
+        {
+          "w": "moins",
+          "start": 24.62,
+          "end": 24.82,
+          "p": 0.992
+        },
+        {
+          "w": "que",
+          "start": 24.82,
+          "end": 24.96,
+          "p": 0.977
+        },
+        {
+          "w": "l",
+          "start": 24.96,
+          "end": 25.04,
+          "p": 0.999
+        },
+        {
+          "w": "'on",
+          "start": 25.04,
+          "end": 25.12,
+          "p": 1.0
+        },
+        {
+          "w": "puisse",
+          "start": 25.12,
+          "end": 25.26,
+          "p": 0.998
+        },
+        {
+          "w": "dire",
+          "start": 25.26,
+          "end": 25.48,
+          "p": 0.999
+        },
+        {
+          "w": "est",
+          "start": 25.48,
+          "end": 25.64,
+          "p": 0.91
+        },
+        {
+          "w": "que",
+          "start": 25.64,
+          "end": 25.78,
+          "p": 0.999
+        },
+        {
+          "w": "tout",
+          "start": 25.78,
+          "end": 25.94,
+          "p": 0.993
+        },
+        {
+          "w": "cela",
+          "start": 25.94,
+          "end": 26.18,
+          "p": 0.995
+        },
+        {
+          "w": "a",
+          "start": 26.18,
+          "end": 26.48,
+          "p": 0.983
+        },
+        {
+          "w": "changé.",
+          "start": 26.48,
+          "end": 27.18,
+          "p": 0.989
+        },
+        {
+          "w": "L",
+          "start": 27.48,
+          "end": 27.88,
+          "p": 0.995
+        },
+        {
+          "w": "'heure",
+          "start": 27.88,
+          "end": 27.98,
+          "p": 0.991
+        },
+        {
+          "w": "est",
+          "start": 27.98,
+          "end": 28.16,
+          "p": 0.999
+        },
+        {
+          "w": "plutôt",
+          "start": 28.16,
+          "end": 28.36,
+          "p": 0.924
+        },
+        {
+          "w": "désormais",
+          "start": 28.36,
+          "end": 28.88,
+          "p": 0.989
+        },
+        {
+          "w": "à",
+          "start": 28.88,
+          "end": 28.98,
+          "p": 0.998
+        },
+        {
+          "w": "la",
+          "start": 28.98,
+          "end": 29.06,
+          "p": 1.0
+        },
+        {
+          "w": "surveillance.",
+          "start": 29.06,
+          "end": 29.62,
+          "p": 0.996
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 30.04,
+      "end": 40.12,
+      "text": "Ce qui soulève aussi des questions. Avant, il y avait sans doute un excès d'opacité. Maintenant, quelles doivent être les limites de la transparence ?",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.081,
+      "words": [
+        {
+          "w": "Ce",
+          "start": 30.04,
+          "end": 30.44,
+          "p": 0.977
+        },
+        {
+          "w": "qui",
+          "start": 30.44,
+          "end": 30.52,
+          "p": 1.0
+        },
+        {
+          "w": "soulève",
+          "start": 30.52,
+          "end": 30.8,
+          "p": 1.0
+        },
+        {
+          "w": "aussi",
+          "start": 30.8,
+          "end": 30.96,
+          "p": 0.998
+        },
+        {
+          "w": "des",
+          "start": 30.96,
+          "end": 31.14,
+          "p": 0.958
+        },
+        {
+          "w": "questions.",
+          "start": 31.14,
+          "end": 31.42,
+          "p": 1.0
+        },
+        {
+          "w": "Avant,",
+          "start": 31.88,
+          "end": 32.28,
+          "p": 0.997
+        },
+        {
+          "w": "il",
+          "start": 32.48,
+          "end": 32.7,
+          "p": 0.997
+        },
+        {
+          "w": "y",
+          "start": 32.7,
+          "end": 32.84,
+          "p": 0.999
+        },
+        {
+          "w": "avait",
+          "start": 32.84,
+          "end": 32.84,
+          "p": 0.995
+        },
+        {
+          "w": "sans",
+          "start": 32.84,
+          "end": 33.4,
+          "p": 0.26
+        },
+        {
+          "w": "doute",
+          "start": 33.4,
+          "end": 34.32,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 34.32,
+          "end": 34.7,
+          "p": 0.912
+        },
+        {
+          "w": "excès",
+          "start": 34.7,
+          "end": 35.16,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 35.16,
+          "end": 35.3,
+          "p": 0.996
+        },
+        {
+          "w": "'opacité.",
+          "start": 35.3,
+          "end": 36.92,
+          "p": 0.999
+        },
+        {
+          "w": "Maintenant,",
+          "start": 37.34,
+          "end": 37.74,
+          "p": 0.998
+        },
+        {
+          "w": "quelles",
+          "start": 37.92,
+          "end": 38.58,
+          "p": 0.996
+        },
+        {
+          "w": "doivent",
+          "start": 38.58,
+          "end": 38.74,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 38.74,
+          "end": 38.88,
+          "p": 0.999
+        },
+        {
+          "w": "les",
+          "start": 38.88,
+          "end": 39.02,
+          "p": 0.998
+        },
+        {
+          "w": "limites",
+          "start": 39.02,
+          "end": 39.26,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 39.26,
+          "end": 39.36,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 39.36,
+          "end": 39.4,
+          "p": 1.0
+        },
+        {
+          "w": "transparence",
+          "start": 39.4,
+          "end": 40.04,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 40.04,
+          "end": 40.12,
+          "p": 0.992
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 40.12,
+      "end": 49.24,
+      "text": "Pour essayer de réfléchir un peu à ça, on peut citer la grande affaire dans ce domaine. C'est lié à une question un peu technique. C'est lié au registre des bénéficiaires effectifs.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.081,
+      "words": [
+        {
+          "w": "Pour",
+          "start": 40.12,
+          "end": 40.54,
+          "p": 0.997
+        },
+        {
+          "w": "essayer",
+          "start": 40.54,
+          "end": 40.94,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 40.94,
+          "end": 41.08,
+          "p": 1.0
+        },
+        {
+          "w": "réfléchir",
+          "start": 41.08,
+          "end": 41.64,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 41.64,
+          "end": 41.72,
+          "p": 0.98
+        },
+        {
+          "w": "peu",
+          "start": 41.72,
+          "end": 41.88,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 41.88,
+          "end": 42.0,
+          "p": 1.0
+        },
+        {
+          "w": "ça,",
+          "start": 42.0,
+          "end": 42.2,
+          "p": 0.986
+        },
+        {
+          "w": "on",
+          "start": 42.36,
+          "end": 42.56,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 42.56,
+          "end": 42.72,
+          "p": 1.0
+        },
+        {
+          "w": "citer",
+          "start": 42.72,
+          "end": 43.04,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 43.04,
+          "end": 43.38,
+          "p": 0.982
+        },
+        {
+          "w": "grande",
+          "start": 43.38,
+          "end": 43.86,
+          "p": 0.991
+        },
+        {
+          "w": "affaire",
+          "start": 43.86,
+          "end": 44.32,
+          "p": 1.0
+        },
+        {
+          "w": "dans",
+          "start": 44.32,
+          "end": 44.48,
+          "p": 1.0
+        },
+        {
+          "w": "ce",
+          "start": 44.48,
+          "end": 44.64,
+          "p": 1.0
+        },
+        {
+          "w": "domaine.",
+          "start": 44.64,
+          "end": 44.96,
+          "p": 1.0
+        },
+        {
+          "w": "C",
+          "start": 45.14,
+          "end": 45.5,
+          "p": 0.999
+        },
+        {
+          "w": "'est",
+          "start": 45.5,
+          "end": 45.58,
+          "p": 1.0
+        },
+        {
+          "w": "lié",
+          "start": 45.58,
+          "end": 45.66,
+          "p": 0.999
+        },
+        {
+          "w": "à",
+          "start": 45.66,
+          "end": 45.72,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 45.72,
+          "end": 45.78,
+          "p": 1.0
+        },
+        {
+          "w": "question",
+          "start": 45.78,
+          "end": 45.98,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 45.98,
+          "end": 46.12,
+          "p": 0.999
+        },
+        {
+          "w": "peu",
+          "start": 46.12,
+          "end": 46.14,
+          "p": 1.0
+        },
+        {
+          "w": "technique.",
+          "start": 46.14,
+          "end": 46.48,
+          "p": 1.0
+        },
+        {
+          "w": "C",
+          "start": 46.68,
+          "end": 47.04,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 47.04,
+          "end": 47.12,
+          "p": 1.0
+        },
+        {
+          "w": "lié",
+          "start": 47.12,
+          "end": 47.24,
+          "p": 1.0
+        },
+        {
+          "w": "au",
+          "start": 47.24,
+          "end": 47.28,
+          "p": 0.997
+        },
+        {
+          "w": "registre",
+          "start": 47.28,
+          "end": 47.8,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 47.8,
+          "end": 48.0,
+          "p": 1.0
+        },
+        {
+          "w": "bénéficiaires",
+          "start": 48.0,
+          "end": 48.56,
+          "p": 1.0
+        },
+        {
+          "w": "effectifs.",
+          "start": 48.56,
+          "end": 49.24,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 49.56,
+      "end": 54.1,
+      "text": "Vous savez peut-être, on peut utiliser des constructions juridiques pour dissimuler des affaires.",
+      "avg_logprob": -0.142,
+      "no_speech_prob": 0.081,
+      "words": [
+        {
+          "w": "Vous",
+          "start": 49.56,
+          "end": 49.9,
+          "p": 0.998
+        },
+        {
+          "w": "savez",
+          "start": 49.9,
+          "end": 50.16,
+          "p": 0.985
+        },
+        {
+          "w": "peut",
+          "start": 50.16,
+          "end": 50.38,
+          "p": 0.962
+        },
+        {
+          "w": "-être,",
+          "start": 50.38,
+          "end": 50.68,
+          "p": 1.0
+        },
+        {
+          "w": "on",
+          "start": 50.78,
+          "end": 51.08,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 51.08,
+          "end": 51.26,
+          "p": 1.0
+        },
+        {
+          "w": "utiliser",
+          "start": 51.26,
+          "end": 51.58,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 51.58,
+          "end": 51.78,
+          "p": 1.0
+        },
+        {
+          "w": "constructions",
+          "start": 51.78,
+          "end": 52.34,
+          "p": 0.999
+        },
+        {
+          "w": "juridiques",
+          "start": 52.34,
+          "end": 53.02,
+          "p": 1.0
+        },
+        {
+          "w": "pour",
+          "start": 53.02,
+          "end": 53.4,
+          "p": 0.951
+        },
+        {
+          "w": "dissimuler",
+          "start": 53.4,
+          "end": 53.94,
+          "p": 0.999
+        },
+        {
+          "w": "des",
+          "start": 53.94,
+          "end": 54.06,
+          "p": 0.816
+        },
+        {
+          "w": "affaires.",
+          "start": 54.06,
+          "end": 54.1,
+          "p": 0.507
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 54.1,
+      "end": 58.48,
+      "text": "C'est-à-dire des activités criminelles. Ça envoie derrière une autre grande affaire, les Panama Papers.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.019,
+      "words": [
+        {
+          "w": "C",
+          "start": 54.1,
+          "end": 54.24,
+          "p": 0.002
+        },
+        {
+          "w": "'est",
+          "start": 54.24,
+          "end": 54.24,
+          "p": 0.983
+        },
+        {
+          "w": "-à",
+          "start": 54.24,
+          "end": 54.24,
+          "p": 0.629
+        },
+        {
+          "w": "-dire",
+          "start": 54.24,
+          "end": 54.24,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 54.24,
+          "end": 54.24,
+          "p": 0.063
+        },
+        {
+          "w": "activités",
+          "start": 54.24,
+          "end": 54.48,
+          "p": 0.972
+        },
+        {
+          "w": "criminelles.",
+          "start": 54.48,
+          "end": 55.2,
+          "p": 0.983
+        },
+        {
+          "w": "Ça",
+          "start": 55.5,
+          "end": 55.98,
+          "p": 0.913
+        },
+        {
+          "w": "envoie",
+          "start": 55.98,
+          "end": 56.16,
+          "p": 0.945
+        },
+        {
+          "w": "derrière",
+          "start": 56.16,
+          "end": 56.3,
+          "p": 0.562
+        },
+        {
+          "w": "une",
+          "start": 56.3,
+          "end": 56.48,
+          "p": 0.998
+        },
+        {
+          "w": "autre",
+          "start": 56.48,
+          "end": 56.64,
+          "p": 1.0
+        },
+        {
+          "w": "grande",
+          "start": 56.64,
+          "end": 56.86,
+          "p": 0.999
+        },
+        {
+          "w": "affaire,",
+          "start": 56.86,
+          "end": 57.3,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 57.36,
+          "end": 57.42,
+          "p": 0.998
+        },
+        {
+          "w": "Panama",
+          "start": 57.42,
+          "end": 57.84,
+          "p": 0.994
+        },
+        {
+          "w": "Papers.",
+          "start": 57.84,
+          "end": 58.48,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 58.72,
+      "end": 66.68,
+      "text": "Pour pouvoir enquêter sur ces activités criminelles faites à travers des constructions juridiques, il est nécessaire de déterminer qui contrôle ces entités ou ces personnes morales.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.019,
+      "words": [
+        {
+          "w": "Pour",
+          "start": 58.72,
+          "end": 59.04,
+          "p": 0.995
+        },
+        {
+          "w": "pouvoir",
+          "start": 59.04,
+          "end": 59.34,
+          "p": 1.0
+        },
+        {
+          "w": "enquêter",
+          "start": 59.34,
+          "end": 59.68,
+          "p": 0.999
+        },
+        {
+          "w": "sur",
+          "start": 59.68,
+          "end": 60.06,
+          "p": 1.0
+        },
+        {
+          "w": "ces",
+          "start": 60.06,
+          "end": 60.22,
+          "p": 1.0
+        },
+        {
+          "w": "activités",
+          "start": 60.22,
+          "end": 60.74,
+          "p": 1.0
+        },
+        {
+          "w": "criminelles",
+          "start": 60.74,
+          "end": 61.26,
+          "p": 1.0
+        },
+        {
+          "w": "faites",
+          "start": 61.26,
+          "end": 61.48,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 61.48,
+          "end": 61.6,
+          "p": 1.0
+        },
+        {
+          "w": "travers",
+          "start": 61.6,
+          "end": 61.96,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 61.96,
+          "end": 62.14,
+          "p": 0.999
+        },
+        {
+          "w": "constructions",
+          "start": 62.14,
+          "end": 62.62,
+          "p": 0.999
+        },
+        {
+          "w": "juridiques,",
+          "start": 62.62,
+          "end": 63.08,
+          "p": 1.0
+        },
+        {
+          "w": "il",
+          "start": 63.26,
+          "end": 63.54,
+          "p": 0.999
+        },
+        {
+          "w": "est",
+          "start": 63.54,
+          "end": 63.64,
+          "p": 1.0
+        },
+        {
+          "w": "nécessaire",
+          "start": 63.64,
+          "end": 63.96,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 63.96,
+          "end": 64.16,
+          "p": 0.993
+        },
+        {
+          "w": "déterminer",
+          "start": 64.16,
+          "end": 64.58,
+          "p": 0.993
+        },
+        {
+          "w": "qui",
+          "start": 64.58,
+          "end": 64.76,
+          "p": 1.0
+        },
+        {
+          "w": "contrôle",
+          "start": 64.76,
+          "end": 65.12,
+          "p": 1.0
+        },
+        {
+          "w": "ces",
+          "start": 65.12,
+          "end": 65.5,
+          "p": 1.0
+        },
+        {
+          "w": "entités",
+          "start": 65.5,
+          "end": 65.96,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 65.96,
+          "end": 66.02,
+          "p": 1.0
+        },
+        {
+          "w": "ces",
+          "start": 66.02,
+          "end": 66.12,
+          "p": 1.0
+        },
+        {
+          "w": "personnes",
+          "start": 66.12,
+          "end": 66.4,
+          "p": 1.0
+        },
+        {
+          "w": "morales.",
+          "start": 66.4,
+          "end": 66.68,
+          "p": 0.99
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 67.24,
+      "end": 71.18,
+      "text": "Autrement dit, on se demande qui est le bénéficiaire effectif de ces entités ou personnes morales.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.019,
+      "words": [
+        {
+          "w": "Autrement",
+          "start": 67.24,
+          "end": 67.72,
+          "p": 1.0
+        },
+        {
+          "w": "dit,",
+          "start": 67.72,
+          "end": 68.0,
+          "p": 1.0
+        },
+        {
+          "w": "on",
+          "start": 68.02,
+          "end": 68.14,
+          "p": 0.999
+        },
+        {
+          "w": "se",
+          "start": 68.14,
+          "end": 68.16,
+          "p": 1.0
+        },
+        {
+          "w": "demande",
+          "start": 68.16,
+          "end": 68.38,
+          "p": 0.998
+        },
+        {
+          "w": "qui",
+          "start": 68.38,
+          "end": 68.54,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 68.54,
+          "end": 68.66,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 68.66,
+          "end": 68.76,
+          "p": 1.0
+        },
+        {
+          "w": "bénéficiaire",
+          "start": 68.76,
+          "end": 69.5,
+          "p": 1.0
+        },
+        {
+          "w": "effectif",
+          "start": 69.5,
+          "end": 69.96,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 69.96,
+          "end": 70.1,
+          "p": 1.0
+        },
+        {
+          "w": "ces",
+          "start": 70.1,
+          "end": 70.16,
+          "p": 1.0
+        },
+        {
+          "w": "entités",
+          "start": 70.16,
+          "end": 70.6,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 70.6,
+          "end": 70.64,
+          "p": 0.997
+        },
+        {
+          "w": "personnes",
+          "start": 70.64,
+          "end": 70.84,
+          "p": 0.892
+        },
+        {
+          "w": "morales.",
+          "start": 70.84,
+          "end": 71.18,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 71.76,
+      "end": 80.92,
+      "text": "Pendant des années, même au sein de l'Union Européenne, cela a posé problème. Il était difficile d'identifier correctement les bénéficiaires effectifs de certaines entités.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.019,
+      "words": [
+        {
+          "w": "Pendant",
+          "start": 71.76,
+          "end": 72.24,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 72.24,
+          "end": 72.34,
+          "p": 1.0
+        },
+        {
+          "w": "années,",
+          "start": 72.34,
+          "end": 72.58,
+          "p": 1.0
+        },
+        {
+          "w": "même",
+          "start": 72.68,
+          "end": 73.16,
+          "p": 1.0
+        },
+        {
+          "w": "au",
+          "start": 73.16,
+          "end": 73.52,
+          "p": 1.0
+        },
+        {
+          "w": "sein",
+          "start": 73.52,
+          "end": 73.82,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 73.82,
+          "end": 74.12,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 74.12,
+          "end": 74.26,
+          "p": 1.0
+        },
+        {
+          "w": "'Union",
+          "start": 74.26,
+          "end": 74.4,
+          "p": 0.991
+        },
+        {
+          "w": "Européenne,",
+          "start": 74.4,
+          "end": 74.76,
+          "p": 0.753
+        },
+        {
+          "w": "cela",
+          "start": 74.9,
+          "end": 75.14,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 75.14,
+          "end": 75.26,
+          "p": 0.998
+        },
+        {
+          "w": "posé",
+          "start": 75.26,
+          "end": 75.48,
+          "p": 1.0
+        },
+        {
+          "w": "problème.",
+          "start": 75.48,
+          "end": 75.74,
+          "p": 1.0
+        },
+        {
+          "w": "Il",
+          "start": 76.12,
+          "end": 76.6,
+          "p": 1.0
+        },
+        {
+          "w": "était",
+          "start": 76.6,
+          "end": 76.74,
+          "p": 1.0
+        },
+        {
+          "w": "difficile",
+          "start": 76.74,
+          "end": 77.06,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 77.06,
+          "end": 77.28,
+          "p": 1.0
+        },
+        {
+          "w": "'identifier",
+          "start": 77.28,
+          "end": 77.74,
+          "p": 1.0
+        },
+        {
+          "w": "correctement",
+          "start": 77.74,
+          "end": 78.56,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 78.56,
+          "end": 78.86,
+          "p": 1.0
+        },
+        {
+          "w": "bénéficiaires",
+          "start": 78.86,
+          "end": 79.4,
+          "p": 1.0
+        },
+        {
+          "w": "effectifs",
+          "start": 79.4,
+          "end": 79.88,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 79.88,
+          "end": 80.1,
+          "p": 1.0
+        },
+        {
+          "w": "certaines",
+          "start": 80.1,
+          "end": 80.38,
+          "p": 0.999
+        },
+        {
+          "w": "entités.",
+          "start": 80.38,
+          "end": 80.92,
+          "p": 0.983
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 80.92,
+      "end": 83.04,
+      "text": "Et donc de remonter, en effet, à la chaîne.",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.019,
+      "words": [
+        {
+          "w": "Et",
+          "start": 80.92,
+          "end": 81.38,
+          "p": 0.993
+        },
+        {
+          "w": "donc",
+          "start": 81.38,
+          "end": 81.56,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 81.56,
+          "end": 81.78,
+          "p": 0.658
+        },
+        {
+          "w": "remonter,",
+          "start": 81.78,
+          "end": 82.24,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 82.28,
+          "end": 82.4,
+          "p": 0.48
+        },
+        {
+          "w": "effet,",
+          "start": 82.4,
+          "end": 82.64,
+          "p": 0.616
+        },
+        {
+          "w": "à",
+          "start": 82.66,
+          "end": 82.82,
+          "p": 0.671
+        },
+        {
+          "w": "la",
+          "start": 82.82,
+          "end": 82.82,
+          "p": 1.0
+        },
+        {
+          "w": "chaîne.",
+          "start": 82.82,
+          "end": 83.04,
+          "p": 0.997
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 83.04,
+      "end": 85.58,
+      "text": "Pour retrouver les auteurs d'infractions.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Pour",
+          "start": 83.04,
+          "end": 83.72,
+          "p": 0.012
+        },
+        {
+          "w": "retrouver",
+          "start": 83.72,
+          "end": 84.0,
+          "p": 0.969
+        },
+        {
+          "w": "les",
+          "start": 84.0,
+          "end": 84.32,
+          "p": 0.997
+        },
+        {
+          "w": "auteurs",
+          "start": 84.32,
+          "end": 85.12,
+          "p": 0.983
+        },
+        {
+          "w": "d",
+          "start": 85.12,
+          "end": 85.2,
+          "p": 0.986
+        },
+        {
+          "w": "'infractions.",
+          "start": 85.2,
+          "end": 85.58,
+          "p": 0.922
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 85.68,
+      "end": 91.12,
+      "text": "Les autorités publiques, mais aussi la société civile, ont progressivement poussé en faveur de deux choses.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Les",
+          "start": 85.68,
+          "end": 86.04,
+          "p": 0.986
+        },
+        {
+          "w": "autorités",
+          "start": 86.04,
+          "end": 86.5,
+          "p": 0.998
+        },
+        {
+          "w": "publiques,",
+          "start": 86.5,
+          "end": 86.98,
+          "p": 0.997
+        },
+        {
+          "w": "mais",
+          "start": 86.98,
+          "end": 87.2,
+          "p": 0.996
+        },
+        {
+          "w": "aussi",
+          "start": 87.2,
+          "end": 87.42,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 87.42,
+          "end": 87.6,
+          "p": 0.994
+        },
+        {
+          "w": "société",
+          "start": 87.6,
+          "end": 87.84,
+          "p": 0.998
+        },
+        {
+          "w": "civile,",
+          "start": 87.84,
+          "end": 88.38,
+          "p": 0.999
+        },
+        {
+          "w": "ont",
+          "start": 88.46,
+          "end": 88.64,
+          "p": 0.995
+        },
+        {
+          "w": "progressivement",
+          "start": 88.64,
+          "end": 89.46,
+          "p": 0.988
+        },
+        {
+          "w": "poussé",
+          "start": 89.46,
+          "end": 89.98,
+          "p": 0.99
+        },
+        {
+          "w": "en",
+          "start": 89.98,
+          "end": 90.3,
+          "p": 0.994
+        },
+        {
+          "w": "faveur",
+          "start": 90.3,
+          "end": 90.62,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 90.62,
+          "end": 90.72,
+          "p": 0.999
+        },
+        {
+          "w": "deux",
+          "start": 90.72,
+          "end": 90.88,
+          "p": 0.962
+        },
+        {
+          "w": "choses.",
+          "start": 90.88,
+          "end": 91.12,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 91.66,
+      "end": 97.34,
+      "text": "D'abord, la création de registres centralisés de ces bénéficiaires effectifs. Ça, c'est acquis au moins au sein de l'Union.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "D",
+          "start": 91.66,
+          "end": 92.14,
+          "p": 0.996
+        },
+        {
+          "w": "'abord,",
+          "start": 92.14,
+          "end": 92.42,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 92.42,
+          "end": 92.64,
+          "p": 0.999
+        },
+        {
+          "w": "création",
+          "start": 92.64,
+          "end": 93.04,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 93.04,
+          "end": 93.16,
+          "p": 0.994
+        },
+        {
+          "w": "registres",
+          "start": 93.16,
+          "end": 93.54,
+          "p": 0.998
+        },
+        {
+          "w": "centralisés",
+          "start": 93.54,
+          "end": 94.04,
+          "p": 0.994
+        },
+        {
+          "w": "de",
+          "start": 94.04,
+          "end": 94.16,
+          "p": 0.993
+        },
+        {
+          "w": "ces",
+          "start": 94.16,
+          "end": 94.24,
+          "p": 0.85
+        },
+        {
+          "w": "bénéficiaires",
+          "start": 94.24,
+          "end": 94.8,
+          "p": 1.0
+        },
+        {
+          "w": "effectifs.",
+          "start": 94.8,
+          "end": 95.24,
+          "p": 0.993
+        },
+        {
+          "w": "Ça,",
+          "start": 95.38,
+          "end": 95.7,
+          "p": 0.968
+        },
+        {
+          "w": "c",
+          "start": 95.74,
+          "end": 95.9,
+          "p": 0.991
+        },
+        {
+          "w": "'est",
+          "start": 95.9,
+          "end": 96.0,
+          "p": 1.0
+        },
+        {
+          "w": "acquis",
+          "start": 96.0,
+          "end": 96.2,
+          "p": 0.995
+        },
+        {
+          "w": "au",
+          "start": 96.2,
+          "end": 96.68,
+          "p": 0.771
+        },
+        {
+          "w": "moins",
+          "start": 96.68,
+          "end": 96.86,
+          "p": 0.908
+        },
+        {
+          "w": "au",
+          "start": 96.86,
+          "end": 96.98,
+          "p": 0.974
+        },
+        {
+          "w": "sein",
+          "start": 96.98,
+          "end": 97.1,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 97.1,
+          "end": 97.18,
+          "p": 0.999
+        },
+        {
+          "w": "l",
+          "start": 97.18,
+          "end": 97.18,
+          "p": 1.0
+        },
+        {
+          "w": "'Union.",
+          "start": 97.18,
+          "end": 97.34,
+          "p": 0.953
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 97.68,
+      "end": 104.22,
+      "text": "Ensuite, ils ont poussé en faveur de la transparence totale de ces registres. N'importe qui pouvait y accéder.",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Ensuite,",
+          "start": 97.68,
+          "end": 98.16,
+          "p": 1.0
+        },
+        {
+          "w": "ils",
+          "start": 98.22,
+          "end": 98.34,
+          "p": 1.0
+        },
+        {
+          "w": "ont",
+          "start": 98.34,
+          "end": 98.44,
+          "p": 0.998
+        },
+        {
+          "w": "poussé",
+          "start": 98.44,
+          "end": 99.04,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 99.04,
+          "end": 99.2,
+          "p": 1.0
+        },
+        {
+          "w": "faveur",
+          "start": 99.2,
+          "end": 99.52,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 99.52,
+          "end": 99.64,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 99.64,
+          "end": 99.74,
+          "p": 1.0
+        },
+        {
+          "w": "transparence",
+          "start": 99.74,
+          "end": 100.46,
+          "p": 1.0
+        },
+        {
+          "w": "totale",
+          "start": 100.46,
+          "end": 100.94,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 100.94,
+          "end": 101.04,
+          "p": 1.0
+        },
+        {
+          "w": "ces",
+          "start": 101.04,
+          "end": 101.08,
+          "p": 0.999
+        },
+        {
+          "w": "registres.",
+          "start": 101.08,
+          "end": 101.56,
+          "p": 1.0
+        },
+        {
+          "w": "N",
+          "start": 101.76,
+          "end": 102.24,
+          "p": 0.999
+        },
+        {
+          "w": "'importe",
+          "start": 102.24,
+          "end": 102.4,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 102.4,
+          "end": 102.74,
+          "p": 1.0
+        },
+        {
+          "w": "pouvait",
+          "start": 102.74,
+          "end": 103.2,
+          "p": 0.999
+        },
+        {
+          "w": "y",
+          "start": 103.2,
+          "end": 103.56,
+          "p": 1.0
+        },
+        {
+          "w": "accéder.",
+          "start": 103.56,
+          "end": 104.22,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 104.8,
+      "end": 112.08,
+      "text": "Or, cela a posé problème. Si on crée comme ça des registres transparents, complètement transparents, librement accessibles au public,",
+      "avg_logprob": -0.128,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Or,",
+          "start": 104.8,
+          "end": 105.28,
+          "p": 0.994
+        },
+        {
+          "w": "cela",
+          "start": 105.34,
+          "end": 105.5,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 105.5,
+          "end": 105.62,
+          "p": 0.995
+        },
+        {
+          "w": "posé",
+          "start": 105.62,
+          "end": 105.86,
+          "p": 1.0
+        },
+        {
+          "w": "problème.",
+          "start": 105.86,
+          "end": 106.12,
+          "p": 0.999
+        },
+        {
+          "w": "Si",
+          "start": 106.38,
+          "end": 106.86,
+          "p": 0.998
+        },
+        {
+          "w": "on",
+          "start": 106.86,
+          "end": 106.98,
+          "p": 0.999
+        },
+        {
+          "w": "crée",
+          "start": 106.98,
+          "end": 107.22,
+          "p": 0.997
+        },
+        {
+          "w": "comme",
+          "start": 107.22,
+          "end": 107.38,
+          "p": 0.956
+        },
+        {
+          "w": "ça",
+          "start": 107.38,
+          "end": 107.52,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 107.52,
+          "end": 107.68,
+          "p": 0.999
+        },
+        {
+          "w": "registres",
+          "start": 107.68,
+          "end": 108.32,
+          "p": 1.0
+        },
+        {
+          "w": "transparents,",
+          "start": 108.32,
+          "end": 109.52,
+          "p": 0.98
+        },
+        {
+          "w": "complètement",
+          "start": 109.52,
+          "end": 109.98,
+          "p": 0.997
+        },
+        {
+          "w": "transparents,",
+          "start": 109.98,
+          "end": 110.72,
+          "p": 0.999
+        },
+        {
+          "w": "librement",
+          "start": 110.72,
+          "end": 111.22,
+          "p": 0.99
+        },
+        {
+          "w": "accessibles",
+          "start": 111.22,
+          "end": 111.66,
+          "p": 0.996
+        },
+        {
+          "w": "au",
+          "start": 111.66,
+          "end": 111.8,
+          "p": 0.993
+        },
+        {
+          "w": "public,",
+          "start": 111.8,
+          "end": 112.08,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 112.08,
+      "end": 120.12,
+      "text": "dans le but de lutter contre la criminalité financière, eh bien, ça rend publiquement accessibles des informations qui peuvent être considérées comme sensibles.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.065,
+      "words": [
+        {
+          "w": "dans",
+          "start": 112.08,
+          "end": 112.66,
+          "p": 0.759
+        },
+        {
+          "w": "le",
+          "start": 112.66,
+          "end": 112.86,
+          "p": 1.0
+        },
+        {
+          "w": "but",
+          "start": 112.86,
+          "end": 113.08,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 113.08,
+          "end": 113.4,
+          "p": 1.0
+        },
+        {
+          "w": "lutter",
+          "start": 113.4,
+          "end": 113.78,
+          "p": 1.0
+        },
+        {
+          "w": "contre",
+          "start": 113.78,
+          "end": 114.18,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 114.18,
+          "end": 114.44,
+          "p": 0.999
+        },
+        {
+          "w": "criminalité",
+          "start": 114.44,
+          "end": 114.92,
+          "p": 0.999
+        },
+        {
+          "w": "financière,",
+          "start": 114.92,
+          "end": 115.56,
+          "p": 1.0
+        },
+        {
+          "w": "eh",
+          "start": 115.64,
+          "end": 116.06,
+          "p": 0.247
+        },
+        {
+          "w": "bien,",
+          "start": 116.06,
+          "end": 116.18,
+          "p": 0.998
+        },
+        {
+          "w": "ça",
+          "start": 116.22,
+          "end": 116.32,
+          "p": 0.98
+        },
+        {
+          "w": "rend",
+          "start": 116.32,
+          "end": 116.5,
+          "p": 0.997
+        },
+        {
+          "w": "publiquement",
+          "start": 116.5,
+          "end": 117.0,
+          "p": 0.985
+        },
+        {
+          "w": "accessibles",
+          "start": 117.0,
+          "end": 117.4,
+          "p": 0.659
+        },
+        {
+          "w": "des",
+          "start": 117.4,
+          "end": 117.52,
+          "p": 0.98
+        },
+        {
+          "w": "informations",
+          "start": 117.52,
+          "end": 117.84,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 117.84,
+          "end": 118.68,
+          "p": 0.992
+        },
+        {
+          "w": "peuvent",
+          "start": 118.68,
+          "end": 118.86,
+          "p": 0.999
+        },
+        {
+          "w": "être",
+          "start": 118.86,
+          "end": 119.0,
+          "p": 0.999
+        },
+        {
+          "w": "considérées",
+          "start": 119.0,
+          "end": 119.44,
+          "p": 0.995
+        },
+        {
+          "w": "comme",
+          "start": 119.44,
+          "end": 119.6,
+          "p": 0.999
+        },
+        {
+          "w": "sensibles.",
+          "start": 119.6,
+          "end": 120.12,
+          "p": 0.994
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 120.56,
+      "end": 128.0,
+      "text": "Si le patrimoine d'une personne est exposé, cela soulève, par exemple, des risques d'enlèvement. Cela expose aussi les projets de certaines personnes en matière de succession,",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.065,
+      "words": [
+        {
+          "w": "Si",
+          "start": 120.56,
+          "end": 121.04,
+          "p": 0.996
+        },
+        {
+          "w": "le",
+          "start": 121.04,
+          "end": 121.2,
+          "p": 1.0
+        },
+        {
+          "w": "patrimoine",
+          "start": 121.2,
+          "end": 121.7,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 121.7,
+          "end": 121.8,
+          "p": 0.997
+        },
+        {
+          "w": "'une",
+          "start": 121.8,
+          "end": 121.82,
+          "p": 1.0
+        },
+        {
+          "w": "personne",
+          "start": 121.82,
+          "end": 122.12,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 122.12,
+          "end": 122.28,
+          "p": 0.999
+        },
+        {
+          "w": "exposé,",
+          "start": 122.28,
+          "end": 122.78,
+          "p": 0.993
+        },
+        {
+          "w": "cela",
+          "start": 122.82,
+          "end": 123.18,
+          "p": 0.997
+        },
+        {
+          "w": "soulève,",
+          "start": 123.18,
+          "end": 123.56,
+          "p": 1.0
+        },
+        {
+          "w": "par",
+          "start": 123.56,
+          "end": 123.68,
+          "p": 1.0
+        },
+        {
+          "w": "exemple,",
+          "start": 123.68,
+          "end": 123.84,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 123.92,
+          "end": 123.98,
+          "p": 0.982
+        },
+        {
+          "w": "risques",
+          "start": 123.98,
+          "end": 124.26,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 124.26,
+          "end": 124.38,
+          "p": 1.0
+        },
+        {
+          "w": "'enlèvement.",
+          "start": 124.38,
+          "end": 124.88,
+          "p": 0.986
+        },
+        {
+          "w": "Cela",
+          "start": 124.94,
+          "end": 125.3,
+          "p": 0.999
+        },
+        {
+          "w": "expose",
+          "start": 125.3,
+          "end": 125.66,
+          "p": 0.994
+        },
+        {
+          "w": "aussi",
+          "start": 125.66,
+          "end": 125.9,
+          "p": 0.997
+        },
+        {
+          "w": "les",
+          "start": 125.9,
+          "end": 126.06,
+          "p": 0.997
+        },
+        {
+          "w": "projets",
+          "start": 126.06,
+          "end": 126.42,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 126.42,
+          "end": 126.62,
+          "p": 0.999
+        },
+        {
+          "w": "certaines",
+          "start": 126.62,
+          "end": 126.86,
+          "p": 1.0
+        },
+        {
+          "w": "personnes",
+          "start": 126.86,
+          "end": 127.2,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 127.2,
+          "end": 127.36,
+          "p": 0.997
+        },
+        {
+          "w": "matière",
+          "start": 127.36,
+          "end": 127.52,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 127.52,
+          "end": 127.68,
+          "p": 1.0
+        },
+        {
+          "w": "succession,",
+          "start": 127.68,
+          "end": 128.0,
+          "p": 0.995
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 128.26,
+      "end": 136.7,
+      "text": "ce qui peut créer des tensions au sein de la famille. Cette transparence, eh bien, a été remise en cause. Cette transparence totale a été remise en cause.",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.065,
+      "words": [
+        {
+          "w": "ce",
+          "start": 128.26,
+          "end": 128.62,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 128.62,
+          "end": 128.72,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 128.72,
+          "end": 128.96,
+          "p": 1.0
+        },
+        {
+          "w": "créer",
+          "start": 128.96,
+          "end": 129.3,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 129.3,
+          "end": 129.62,
+          "p": 0.999
+        },
+        {
+          "w": "tensions",
+          "start": 129.62,
+          "end": 129.88,
+          "p": 1.0
+        },
+        {
+          "w": "au",
+          "start": 129.88,
+          "end": 130.44,
+          "p": 0.999
+        },
+        {
+          "w": "sein",
+          "start": 130.44,
+          "end": 130.66,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 130.66,
+          "end": 130.7,
+          "p": 0.999
+        },
+        {
+          "w": "la",
+          "start": 130.7,
+          "end": 130.76,
+          "p": 1.0
+        },
+        {
+          "w": "famille.",
+          "start": 130.76,
+          "end": 131.06,
+          "p": 1.0
+        },
+        {
+          "w": "Cette",
+          "start": 131.34,
+          "end": 131.6,
+          "p": 0.999
+        },
+        {
+          "w": "transparence,",
+          "start": 131.6,
+          "end": 132.4,
+          "p": 1.0
+        },
+        {
+          "w": "eh",
+          "start": 132.4,
+          "end": 132.84,
+          "p": 0.997
+        },
+        {
+          "w": "bien,",
+          "start": 132.84,
+          "end": 133.1,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 133.14,
+          "end": 133.76,
+          "p": 0.998
+        },
+        {
+          "w": "été",
+          "start": 133.76,
+          "end": 134.04,
+          "p": 1.0
+        },
+        {
+          "w": "remise",
+          "start": 134.04,
+          "end": 134.32,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 134.32,
+          "end": 134.44,
+          "p": 1.0
+        },
+        {
+          "w": "cause.",
+          "start": 134.44,
+          "end": 134.62,
+          "p": 1.0
+        },
+        {
+          "w": "Cette",
+          "start": 134.78,
+          "end": 135.0,
+          "p": 0.995
+        },
+        {
+          "w": "transparence",
+          "start": 135.0,
+          "end": 135.5,
+          "p": 1.0
+        },
+        {
+          "w": "totale",
+          "start": 135.5,
+          "end": 135.86,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 135.86,
+          "end": 135.98,
+          "p": 1.0
+        },
+        {
+          "w": "été",
+          "start": 135.98,
+          "end": 136.14,
+          "p": 1.0
+        },
+        {
+          "w": "remise",
+          "start": 136.14,
+          "end": 136.38,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 136.38,
+          "end": 136.5,
+          "p": 1.0
+        },
+        {
+          "w": "cause.",
+          "start": 136.5,
+          "end": 136.7,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 136.88,
+      "end": 141.98,
+      "text": "Le 22 novembre 2022, la Cour de justice de l'Union Européenne nous a dit que ce registre,",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.065,
+      "words": [
+        {
+          "w": "Le",
+          "start": 136.88,
+          "end": 137.22,
+          "p": 0.999
+        },
+        {
+          "w": "22",
+          "start": 137.22,
+          "end": 137.54,
+          "p": 1.0
+        },
+        {
+          "w": "novembre",
+          "start": 137.54,
+          "end": 138.02,
+          "p": 1.0
+        },
+        {
+          "w": "2022,",
+          "start": 138.02,
+          "end": 138.34,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 138.72,
+          "end": 139.1,
+          "p": 1.0
+        },
+        {
+          "w": "Cour",
+          "start": 139.1,
+          "end": 139.26,
+          "p": 0.994
+        },
+        {
+          "w": "de",
+          "start": 139.26,
+          "end": 139.38,
+          "p": 0.948
+        },
+        {
+          "w": "justice",
+          "start": 139.38,
+          "end": 139.66,
+          "p": 0.929
+        },
+        {
+          "w": "de",
+          "start": 139.66,
+          "end": 139.86,
+          "p": 0.979
+        },
+        {
+          "w": "l",
+          "start": 139.86,
+          "end": 139.88,
+          "p": 0.999
+        },
+        {
+          "w": "'Union",
+          "start": 139.88,
+          "end": 139.94,
+          "p": 0.994
+        },
+        {
+          "w": "Européenne",
+          "start": 139.94,
+          "end": 140.38,
+          "p": 0.683
+        },
+        {
+          "w": "nous",
+          "start": 140.38,
+          "end": 140.8,
+          "p": 0.992
+        },
+        {
+          "w": "a",
+          "start": 140.8,
+          "end": 140.96,
+          "p": 1.0
+        },
+        {
+          "w": "dit",
+          "start": 140.96,
+          "end": 141.14,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 141.14,
+          "end": 141.38,
+          "p": 0.999
+        },
+        {
+          "w": "ce",
+          "start": 141.38,
+          "end": 141.46,
+          "p": 0.986
+        },
+        {
+          "w": "registre,",
+          "start": 141.46,
+          "end": 141.98,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 141.98,
+      "end": 148.48,
+      "text": "ne devait pas être public. Il doit seulement être accessible aux personnes qui ont un intérêt légitime.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "ne",
+          "start": 141.98,
+          "end": 142.16,
+          "p": 0.993
+        },
+        {
+          "w": "devait",
+          "start": 142.16,
+          "end": 142.5,
+          "p": 0.836
+        },
+        {
+          "w": "pas",
+          "start": 142.5,
+          "end": 142.7,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 142.7,
+          "end": 143.26,
+          "p": 1.0
+        },
+        {
+          "w": "public.",
+          "start": 143.26,
+          "end": 143.82,
+          "p": 0.931
+        },
+        {
+          "w": "Il",
+          "start": 144.28,
+          "end": 144.68,
+          "p": 0.994
+        },
+        {
+          "w": "doit",
+          "start": 144.68,
+          "end": 144.86,
+          "p": 1.0
+        },
+        {
+          "w": "seulement",
+          "start": 144.86,
+          "end": 145.2,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 145.2,
+          "end": 145.46,
+          "p": 1.0
+        },
+        {
+          "w": "accessible",
+          "start": 145.46,
+          "end": 145.8,
+          "p": 1.0
+        },
+        {
+          "w": "aux",
+          "start": 145.8,
+          "end": 146.04,
+          "p": 1.0
+        },
+        {
+          "w": "personnes",
+          "start": 146.04,
+          "end": 146.36,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 146.36,
+          "end": 146.72,
+          "p": 1.0
+        },
+        {
+          "w": "ont",
+          "start": 146.72,
+          "end": 146.86,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 146.86,
+          "end": 147.02,
+          "p": 1.0
+        },
+        {
+          "w": "intérêt",
+          "start": 147.02,
+          "end": 147.72,
+          "p": 1.0
+        },
+        {
+          "w": "légitime.",
+          "start": 147.72,
+          "end": 148.48,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 148.86,
+      "end": 154.94,
+      "text": "Il s'agissait, en fait, cette transparence totale était une atteinte disproportionnée aux droits à la protection des données et à la vie privée.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Il",
+          "start": 148.86,
+          "end": 149.16,
+          "p": 0.801
+        },
+        {
+          "w": "s",
+          "start": 149.16,
+          "end": 149.3,
+          "p": 1.0
+        },
+        {
+          "w": "'agissait,",
+          "start": 149.3,
+          "end": 149.64,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 149.68,
+          "end": 149.8,
+          "p": 0.998
+        },
+        {
+          "w": "fait,",
+          "start": 149.8,
+          "end": 149.9,
+          "p": 1.0
+        },
+        {
+          "w": "cette",
+          "start": 149.92,
+          "end": 150.08,
+          "p": 0.907
+        },
+        {
+          "w": "transparence",
+          "start": 150.08,
+          "end": 150.74,
+          "p": 1.0
+        },
+        {
+          "w": "totale",
+          "start": 150.74,
+          "end": 151.24,
+          "p": 1.0
+        },
+        {
+          "w": "était",
+          "start": 151.24,
+          "end": 151.76,
+          "p": 0.954
+        },
+        {
+          "w": "une",
+          "start": 151.76,
+          "end": 151.96,
+          "p": 1.0
+        },
+        {
+          "w": "atteinte",
+          "start": 151.96,
+          "end": 152.2,
+          "p": 0.993
+        },
+        {
+          "w": "disproportionnée",
+          "start": 152.2,
+          "end": 152.98,
+          "p": 0.998
+        },
+        {
+          "w": "aux",
+          "start": 152.98,
+          "end": 153.1,
+          "p": 0.441
+        },
+        {
+          "w": "droits",
+          "start": 153.1,
+          "end": 153.32,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 153.32,
+          "end": 153.38,
+          "p": 0.998
+        },
+        {
+          "w": "la",
+          "start": 153.38,
+          "end": 153.42,
+          "p": 1.0
+        },
+        {
+          "w": "protection",
+          "start": 153.42,
+          "end": 153.76,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 153.76,
+          "end": 153.96,
+          "p": 1.0
+        },
+        {
+          "w": "données",
+          "start": 153.96,
+          "end": 154.18,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 154.18,
+          "end": 154.36,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 154.36,
+          "end": 154.46,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 154.46,
+          "end": 154.48,
+          "p": 0.999
+        },
+        {
+          "w": "vie",
+          "start": 154.48,
+          "end": 154.64,
+          "p": 1.0
+        },
+        {
+          "w": "privée.",
+          "start": 154.64,
+          "end": 154.94,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 155.32,
+      "end": 160.0,
+      "text": "Et on peut essayer d'étendre cette logique, en réalité, à d'autres formes de traitement de données en matière anti-blanchiment.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Et",
+          "start": 155.32,
+          "end": 155.66,
+          "p": 0.978
+        },
+        {
+          "w": "on",
+          "start": 155.66,
+          "end": 155.8,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 155.8,
+          "end": 155.86,
+          "p": 1.0
+        },
+        {
+          "w": "essayer",
+          "start": 155.86,
+          "end": 156.1,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 156.1,
+          "end": 156.24,
+          "p": 0.999
+        },
+        {
+          "w": "'étendre",
+          "start": 156.24,
+          "end": 156.4,
+          "p": 0.999
+        },
+        {
+          "w": "cette",
+          "start": 156.4,
+          "end": 156.54,
+          "p": 1.0
+        },
+        {
+          "w": "logique,",
+          "start": 156.54,
+          "end": 157.04,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 157.06,
+          "end": 157.34,
+          "p": 0.989
+        },
+        {
+          "w": "réalité,",
+          "start": 157.34,
+          "end": 157.54,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 157.66,
+          "end": 157.78,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 157.78,
+          "end": 157.92,
+          "p": 1.0
+        },
+        {
+          "w": "'autres",
+          "start": 157.92,
+          "end": 158.02,
+          "p": 1.0
+        },
+        {
+          "w": "formes",
+          "start": 158.02,
+          "end": 158.34,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 158.34,
+          "end": 158.4,
+          "p": 1.0
+        },
+        {
+          "w": "traitement",
+          "start": 158.4,
+          "end": 158.76,
+          "p": 0.917
+        },
+        {
+          "w": "de",
+          "start": 158.76,
+          "end": 158.84,
+          "p": 0.917
+        },
+        {
+          "w": "données",
+          "start": 158.84,
+          "end": 159.06,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 159.06,
+          "end": 159.16,
+          "p": 0.999
+        },
+        {
+          "w": "matière",
+          "start": 159.16,
+          "end": 159.34,
+          "p": 1.0
+        },
+        {
+          "w": "anti",
+          "start": 159.34,
+          "end": 159.6,
+          "p": 0.502
+        },
+        {
+          "w": "-blanchiment.",
+          "start": 159.6,
+          "end": 160.0,
+          "p": 0.976
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 160.14,
+      "end": 167.02,
+      "text": "Il ne faut pas oublier que nous avons tous un compte bancaire. Certes, nous ne sommes pas tous les bénéficiaires effectifs de personnes morales,",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Il",
+          "start": 160.14,
+          "end": 160.42,
+          "p": 1.0
+        },
+        {
+          "w": "ne",
+          "start": 160.42,
+          "end": 160.52,
+          "p": 0.994
+        },
+        {
+          "w": "faut",
+          "start": 160.52,
+          "end": 160.54,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 160.54,
+          "end": 160.68,
+          "p": 1.0
+        },
+        {
+          "w": "oublier",
+          "start": 160.68,
+          "end": 160.86,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 160.86,
+          "end": 161.0,
+          "p": 1.0
+        },
+        {
+          "w": "nous",
+          "start": 161.0,
+          "end": 161.1,
+          "p": 1.0
+        },
+        {
+          "w": "avons",
+          "start": 161.1,
+          "end": 161.3,
+          "p": 1.0
+        },
+        {
+          "w": "tous",
+          "start": 161.3,
+          "end": 161.56,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 161.56,
+          "end": 161.76,
+          "p": 1.0
+        },
+        {
+          "w": "compte",
+          "start": 161.76,
+          "end": 161.9,
+          "p": 0.876
+        },
+        {
+          "w": "bancaire.",
+          "start": 161.9,
+          "end": 162.3,
+          "p": 1.0
+        },
+        {
+          "w": "Certes,",
+          "start": 162.64,
+          "end": 163.04,
+          "p": 0.994
+        },
+        {
+          "w": "nous",
+          "start": 163.04,
+          "end": 163.14,
+          "p": 1.0
+        },
+        {
+          "w": "ne",
+          "start": 163.14,
+          "end": 163.4,
+          "p": 0.949
+        },
+        {
+          "w": "sommes",
+          "start": 163.4,
+          "end": 163.8,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 163.8,
+          "end": 164.22,
+          "p": 1.0
+        },
+        {
+          "w": "tous",
+          "start": 164.22,
+          "end": 164.48,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 164.48,
+          "end": 164.72,
+          "p": 1.0
+        },
+        {
+          "w": "bénéficiaires",
+          "start": 164.72,
+          "end": 165.18,
+          "p": 1.0
+        },
+        {
+          "w": "effectifs",
+          "start": 165.18,
+          "end": 165.74,
+          "p": 0.773
+        },
+        {
+          "w": "de",
+          "start": 165.74,
+          "end": 165.98,
+          "p": 0.992
+        },
+        {
+          "w": "personnes",
+          "start": 165.98,
+          "end": 166.6,
+          "p": 0.997
+        },
+        {
+          "w": "morales,",
+          "start": 166.6,
+          "end": 167.02,
+          "p": 0.991
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 167.16,
+      "end": 170.0,
+      "text": "mais nous avons tous un compte bancaire, et celui-ci est surveillance.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "mais",
+          "start": 167.16,
+          "end": 167.62,
+          "p": 1.0
+        },
+        {
+          "w": "nous",
+          "start": 167.62,
+          "end": 167.72,
+          "p": 1.0
+        },
+        {
+          "w": "avons",
+          "start": 167.72,
+          "end": 167.9,
+          "p": 1.0
+        },
+        {
+          "w": "tous",
+          "start": 167.9,
+          "end": 168.1,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 168.1,
+          "end": 168.26,
+          "p": 1.0
+        },
+        {
+          "w": "compte",
+          "start": 168.26,
+          "end": 168.38,
+          "p": 0.999
+        },
+        {
+          "w": "bancaire,",
+          "start": 168.38,
+          "end": 168.8,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 168.92,
+          "end": 169.26,
+          "p": 1.0
+        },
+        {
+          "w": "celui",
+          "start": 169.26,
+          "end": 169.52,
+          "p": 1.0
+        },
+        {
+          "w": "-ci",
+          "start": 169.52,
+          "end": 169.66,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 169.66,
+          "end": 169.74,
+          "p": 0.998
+        },
+        {
+          "w": "surveillance.",
+          "start": 169.74,
+          "end": 170.0,
+          "p": 0.948
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 170.0,
+      "end": 177.94,
+      "text": "Ce n'était pas le cas il y a quelques décennies. C'est désormais assez accepté, finalement, que nous sommes tous, comme ça, soumis à des formes de surveillance.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "Ce",
+          "start": 170.0,
+          "end": 170.56,
+          "p": 0.802
+        },
+        {
+          "w": "n",
+          "start": 170.56,
+          "end": 170.72,
+          "p": 1.0
+        },
+        {
+          "w": "'était",
+          "start": 170.72,
+          "end": 170.82,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 170.82,
+          "end": 171.04,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 171.04,
+          "end": 171.16,
+          "p": 1.0
+        },
+        {
+          "w": "cas",
+          "start": 171.16,
+          "end": 171.34,
+          "p": 1.0
+        },
+        {
+          "w": "il",
+          "start": 171.34,
+          "end": 171.48,
+          "p": 0.996
+        },
+        {
+          "w": "y",
+          "start": 171.48,
+          "end": 171.54,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 171.54,
+          "end": 171.6,
+          "p": 1.0
+        },
+        {
+          "w": "quelques",
+          "start": 171.6,
+          "end": 171.76,
+          "p": 0.999
+        },
+        {
+          "w": "décennies.",
+          "start": 171.76,
+          "end": 172.28,
+          "p": 1.0
+        },
+        {
+          "w": "C",
+          "start": 172.36,
+          "end": 172.68,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 172.68,
+          "end": 172.76,
+          "p": 1.0
+        },
+        {
+          "w": "désormais",
+          "start": 172.76,
+          "end": 173.16,
+          "p": 1.0
+        },
+        {
+          "w": "assez",
+          "start": 173.16,
+          "end": 173.42,
+          "p": 1.0
+        },
+        {
+          "w": "accepté,",
+          "start": 173.42,
+          "end": 174.18,
+          "p": 1.0
+        },
+        {
+          "w": "finalement,",
+          "start": 174.18,
+          "end": 174.48,
+          "p": 0.982
+        },
+        {
+          "w": "que",
+          "start": 174.48,
+          "end": 174.68,
+          "p": 1.0
+        },
+        {
+          "w": "nous",
+          "start": 174.68,
+          "end": 174.78,
+          "p": 1.0
+        },
+        {
+          "w": "sommes",
+          "start": 174.78,
+          "end": 174.98,
+          "p": 1.0
+        },
+        {
+          "w": "tous,",
+          "start": 174.98,
+          "end": 175.2,
+          "p": 1.0
+        },
+        {
+          "w": "comme",
+          "start": 175.2,
+          "end": 175.38,
+          "p": 1.0
+        },
+        {
+          "w": "ça,",
+          "start": 175.38,
+          "end": 175.52,
+          "p": 0.999
+        },
+        {
+          "w": "soumis",
+          "start": 175.62,
+          "end": 177.06,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 177.06,
+          "end": 177.2,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 177.2,
+          "end": 177.22,
+          "p": 0.985
+        },
+        {
+          "w": "formes",
+          "start": 177.22,
+          "end": 177.56,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 177.56,
+          "end": 177.56,
+          "p": 1.0
+        },
+        {
+          "w": "surveillance.",
+          "start": 177.56,
+          "end": 177.94,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 178.28,
+      "end": 183.78,
+      "text": "Le fait que le droit a changé est, dans le sens, toujours plus de transparence, mais on peut se poser la question des limites.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "Le",
+          "start": 178.28,
+          "end": 178.68,
+          "p": 1.0
+        },
+        {
+          "w": "fait",
+          "start": 178.68,
+          "end": 179.0,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 179.0,
+          "end": 179.14,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 179.14,
+          "end": 179.2,
+          "p": 1.0
+        },
+        {
+          "w": "droit",
+          "start": 179.2,
+          "end": 179.4,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 179.4,
+          "end": 179.48,
+          "p": 0.985
+        },
+        {
+          "w": "changé",
+          "start": 179.48,
+          "end": 179.96,
+          "p": 1.0
+        },
+        {
+          "w": "est,",
+          "start": 179.96,
+          "end": 180.42,
+          "p": 0.836
+        },
+        {
+          "w": "dans",
+          "start": 180.44,
+          "end": 180.6,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 180.6,
+          "end": 180.64,
+          "p": 0.999
+        },
+        {
+          "w": "sens,",
+          "start": 180.64,
+          "end": 181.02,
+          "p": 1.0
+        },
+        {
+          "w": "toujours",
+          "start": 181.02,
+          "end": 181.32,
+          "p": 0.998
+        },
+        {
+          "w": "plus",
+          "start": 181.32,
+          "end": 181.54,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 181.54,
+          "end": 181.66,
+          "p": 1.0
+        },
+        {
+          "w": "transparence,",
+          "start": 181.66,
+          "end": 182.44,
+          "p": 1.0
+        },
+        {
+          "w": "mais",
+          "start": 182.44,
+          "end": 182.54,
+          "p": 0.999
+        },
+        {
+          "w": "on",
+          "start": 182.54,
+          "end": 182.66,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 182.66,
+          "end": 182.74,
+          "p": 1.0
+        },
+        {
+          "w": "se",
+          "start": 182.74,
+          "end": 182.84,
+          "p": 1.0
+        },
+        {
+          "w": "poser",
+          "start": 182.84,
+          "end": 182.96,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 182.96,
+          "end": 183.06,
+          "p": 1.0
+        },
+        {
+          "w": "question",
+          "start": 183.06,
+          "end": 183.26,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 183.26,
+          "end": 183.4,
+          "p": 1.0
+        },
+        {
+          "w": "limites.",
+          "start": 183.4,
+          "end": 183.78,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 183.86,
+      "end": 189.76,
+      "text": "Est-ce que la vie privée financière, en lien avec les activités économiques, doit être totalement, finalement, abandonnée,",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "Est",
+          "start": 183.86,
+          "end": 184.16,
+          "p": 0.999
+        },
+        {
+          "w": "-ce",
+          "start": 184.16,
+          "end": 184.3,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 184.3,
+          "end": 184.32,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 184.32,
+          "end": 184.44,
+          "p": 0.992
+        },
+        {
+          "w": "vie",
+          "start": 184.44,
+          "end": 184.58,
+          "p": 1.0
+        },
+        {
+          "w": "privée",
+          "start": 184.58,
+          "end": 184.9,
+          "p": 1.0
+        },
+        {
+          "w": "financière,",
+          "start": 184.9,
+          "end": 185.48,
+          "p": 0.996
+        },
+        {
+          "w": "en",
+          "start": 185.48,
+          "end": 185.62,
+          "p": 0.943
+        },
+        {
+          "w": "lien",
+          "start": 185.62,
+          "end": 185.76,
+          "p": 1.0
+        },
+        {
+          "w": "avec",
+          "start": 185.76,
+          "end": 185.96,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 185.96,
+          "end": 186.08,
+          "p": 1.0
+        },
+        {
+          "w": "activités",
+          "start": 186.08,
+          "end": 186.6,
+          "p": 1.0
+        },
+        {
+          "w": "économiques,",
+          "start": 186.6,
+          "end": 187.04,
+          "p": 1.0
+        },
+        {
+          "w": "doit",
+          "start": 187.04,
+          "end": 187.12,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 187.12,
+          "end": 187.34,
+          "p": 0.999
+        },
+        {
+          "w": "totalement,",
+          "start": 187.34,
+          "end": 187.72,
+          "p": 0.999
+        },
+        {
+          "w": "finalement,",
+          "start": 187.96,
+          "end": 188.64,
+          "p": 1.0
+        },
+        {
+          "w": "abandonnée,",
+          "start": 188.84,
+          "end": 189.76,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 189.76,
+      "end": 195.14,
+      "text": "dans le but de lutter de manière plus effective contre la criminalité financière ? C'est une question qu'on pourrait se poser.",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "dans",
+          "start": 189.76,
+          "end": 190.1,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 190.1,
+          "end": 190.24,
+          "p": 1.0
+        },
+        {
+          "w": "but",
+          "start": 190.24,
+          "end": 190.46,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 190.46,
+          "end": 190.7,
+          "p": 1.0
+        },
+        {
+          "w": "lutter",
+          "start": 190.7,
+          "end": 190.98,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 190.98,
+          "end": 191.1,
+          "p": 0.915
+        },
+        {
+          "w": "manière",
+          "start": 191.1,
+          "end": 191.36,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 191.36,
+          "end": 191.54,
+          "p": 1.0
+        },
+        {
+          "w": "effective",
+          "start": 191.54,
+          "end": 191.84,
+          "p": 0.996
+        },
+        {
+          "w": "contre",
+          "start": 191.84,
+          "end": 192.56,
+          "p": 0.999
+        },
+        {
+          "w": "la",
+          "start": 192.56,
+          "end": 192.9,
+          "p": 1.0
+        },
+        {
+          "w": "criminalité",
+          "start": 192.9,
+          "end": 193.34,
+          "p": 1.0
+        },
+        {
+          "w": "financière",
+          "start": 193.34,
+          "end": 193.74,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 193.74,
+          "end": 193.74,
+          "p": 0.999
+        },
+        {
+          "w": "C",
+          "start": 193.74,
+          "end": 193.8,
+          "p": 0.998
+        },
+        {
+          "w": "'est",
+          "start": 193.8,
+          "end": 193.86,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 193.86,
+          "end": 193.88,
+          "p": 1.0
+        },
+        {
+          "w": "question",
+          "start": 193.88,
+          "end": 194.14,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 194.14,
+          "end": 194.26,
+          "p": 0.999
+        },
+        {
+          "w": "'on",
+          "start": 194.26,
+          "end": 194.32,
+          "p": 1.0
+        },
+        {
+          "w": "pourrait",
+          "start": 194.32,
+          "end": 194.54,
+          "p": 1.0
+        },
+        {
+          "w": "se",
+          "start": 194.54,
+          "end": 194.7,
+          "p": 1.0
+        },
+        {
+          "w": "poser.",
+          "start": 194.7,
+          "end": 195.14,
+          "p": 1.0
+        }
+      ]
+    }
+  ],
+  "excerpt_id": "blanchiment_1",
+  "variant": "prompt_priority",
+  "adaptation": {
+    "initial_prompt": "Échange en français, finance et banque. Vocabulaire : LCB-FT, TRACFIN, ACPR, Panama Papers, CJIP, Blanchiment de capitaux, Criminalité financière, Présomption d’innocence, Charge de la preuve, Élément matériel, Élément moral, Non-justification de ressources, Partenariat public-privé, Justice négociée, Secret bancaire, Bénéficiaire effectif, Cour de cassation, Cour de justice de l’Union européenne, Article 324-1 du Code pénal, Article 324-1-1 du Code pénal, Article 321-6 du Code pénal, Convention judiciaire d’intérêt public (CJIP), Cour de justice de l’Union européenne (CJUE), Arrêt du 25 juin 2024.",
+    "n_terms": 24
+  },
+  "hyp_terms": {
+    "Secret bancaire": 3,
+    "Blanchiment de capitaux": 1,
+    "Registre des bénéficiaires effectifs": 1,
+    "Panama Papers": 1,
+    "Bénéficiaire effectif": 1,
+    "Criminalité financière": 2,
+    "Cour de justice de l’Union européenne (CJUE)": 1,
+    "Intérêt légitime": 1,
+    "Atteinte disproportionnée": 1,
+    "Protection des données": 1,
+    "Vie privée financière": 1
+  },
+  "terms_expected": 14,
+  "terms_found": 14,
+  "terms_invented": 0,
+  "term_recall": 1.0,
+  "missed_terms": []
+}

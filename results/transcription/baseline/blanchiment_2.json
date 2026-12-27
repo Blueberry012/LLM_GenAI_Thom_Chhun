@@ -1,0 +1,4043 @@
+{
+  "audio": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\audio\\blanchiment_2.wav",
+  "duration_s": 169.43,
+  "elapsed_s": 24.9,
+  "rtf": 0.147,
+  "settings": {
+    "language": "fr",
+    "beam_size": 5,
+    "initial_prompt": null,
+    "hotwords": null,
+    "word_timestamps": true,
+    "vad_filter": false,
+    "condition_on_previous_text": false,
+    "mode": "chunked",
+    "max_chunk_s": 25.0
+  },
+  "n_chunks": 9,
+  "chunks": [
+    [
+      0.34,
+      7.59
+    ],
+    [
+      7.77,
+      32.77
+    ],
+    [
+      32.77,
+      54.44
+    ],
+    [
+      54.68,
+      78.63
+    ],
+    [
+      78.71,
+      103.71
+    ],
+    [
+      103.71,
+      112.68
+    ],
+    [
+      112.73,
+      136.62
+    ],
+    [
+      136.63,
+      145.8
+    ],
+    [
+      145.82,
+      169.43
+    ]
+  ],
+  "text": "Une question que je vous pose Maxime d'ailleurs, est-ce que tout ce mécanisme est en train de redessiner la frontière entre vie privée et intérêt général ? Avant, la vie privée l'emportait clairement sur l'intérêt général, en tout cas la vie privée, disons, financière. Aujourd'hui, c'est plutôt l'inverse. Effectivement, en matière financière en particulier, on considère qu'il doit y avoir un maximum de transparence. En même temps, on est à l'ère, disons, numérique, avec les réseaux sociaux, Instagram, etc. On a aussi un besoin, d'ailleurs exprimé par la Cour de justice de l'Union européenne aussi de manière assez importante. de protéger, d'encadrer, de mettre des limites. Certes, il y a beaucoup d'informations qui circulent, mais donc il faut quand même mettre des limites quelque part. Et on peut se demander si cette nécessité de mettre des limites dans le monde numérique de manière générale ne devrait pas aussi trouver à s'appliquer en matière de données bancaires. Les banques ont de plus en plus de données, elles peuvent en faire de plus en plus de choses avec l'IA, notamment, là aussi, il faut fixer des limites sur ce qui peut en être fait. Lors du dernier forum TRACFIN, son directeur, M. Magnan, avait indiqué qu'effectivement, les services étaient, disons, débordés par le nombre de déclarations, pour le dire de manière assez simple. La question est la suivante. Est-ce que ce dispositif, finalement, à force de vouloir toujours détecter plus, de multiplier les professions assujetties, donc les obligations déclaratives et de signalement, est-ce qu'on a un risque de perte en efficacité, selon vous ? Oui, c'est la question essentielle. En réalité, dans ce secteur-là, vous avez mentionné TRACFIN. Dans le dernier rapport annuel de TRACFIN, on mentionne 211 165 déclarations. C'est beaucoup. Est-ce que c'est trop ? On pourrait se demander, notamment à la lumière d'un rapport de Transparency International qui a été publié le 24 juin 2026, donc qui est assez récent, un rapport qui mentionne l'absence de moyens. On a parlé de privatisation, on a parlé de partenariat public-privé, vous avez exprimé quelques doutes. On peut aussi se demander si en réalité, dans tout ça, Il n'y a pas une question de moyens accordés au secteur public. Est-ce que le secteur public, et notamment Tracfin, est suffisamment équipé pour faire face à cette quantité importante d'informations ? On demande beaucoup au secteur privé, mais est-ce qu'en face, on a les capacités pour le secteur public d'exploiter toutes ces données ? Est-ce que c'est assez ciblé ? Est-ce qu'on a les compétences ? Est-ce que finalement, il y a des résultats ? dans ce régime préventif anti-blanchiment. Je mentionnerai simplement le fait qu'en 2023, la Cour des comptes française publie un rapport. sur l'évolution du dispositif français de lutte contre le blanchiment. Elle nous dit en 2023, et c'est toujours vrai aujourd'hui, l'efficacité du dispositif reste difficile à mesurer et les mesures mises en œuvre ne font pas l'objet d'une analyse de leurs coûts et bénéfices. Autrement dit, on dépense toujours plus, en tout cas, on impose toujours plus au secteur privé. Est-ce que ça fonctionne ? Est-ce qu'il faut aller encore plus loin ? Il faudrait vraiment approfondir ces recherches.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.34,
+      "end": 7.32,
+      "text": "Une question que je vous pose Maxime d'ailleurs, est-ce que tout ce mécanisme est en train de redessiner la frontière entre vie privée et intérêt général ?",
+      "avg_logprob": -0.059,
+      "no_speech_prob": 0.024,
+      "words": [
+        {
+          "w": "Une",
+          "start": 0.34,
+          "end": 0.58,
+          "p": 0.896
+        },
+        {
+          "w": "question",
+          "start": 0.58,
+          "end": 0.8,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 0.8,
+          "end": 0.92,
+          "p": 0.999
+        },
+        {
+          "w": "je",
+          "start": 0.92,
+          "end": 0.96,
+          "p": 0.997
+        },
+        {
+          "w": "vous",
+          "start": 0.96,
+          "end": 0.98,
+          "p": 0.999
+        },
+        {
+          "w": "pose",
+          "start": 0.98,
+          "end": 1.22,
+          "p": 1.0
+        },
+        {
+          "w": "Maxime",
+          "start": 1.22,
+          "end": 1.6,
+          "p": 0.86
+        },
+        {
+          "w": "d",
+          "start": 1.6,
+          "end": 1.64,
+          "p": 0.947
+        },
+        {
+          "w": "'ailleurs,",
+          "start": 1.64,
+          "end": 1.8,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 1.92,
+          "end": 2.04,
+          "p": 0.998
+        },
+        {
+          "w": "-ce",
+          "start": 2.04,
+          "end": 2.16,
+          "p": 0.999
+        },
+        {
+          "w": "que",
+          "start": 2.16,
+          "end": 2.18,
+          "p": 1.0
+        },
+        {
+          "w": "tout",
+          "start": 2.18,
+          "end": 2.78,
+          "p": 1.0
+        },
+        {
+          "w": "ce",
+          "start": 2.78,
+          "end": 2.98,
+          "p": 1.0
+        },
+        {
+          "w": "mécanisme",
+          "start": 2.98,
+          "end": 3.64,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 3.64,
+          "end": 4.12,
+          "p": 0.999
+        },
+        {
+          "w": "en",
+          "start": 4.12,
+          "end": 4.24,
+          "p": 1.0
+        },
+        {
+          "w": "train",
+          "start": 4.24,
+          "end": 4.36,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 4.36,
+          "end": 4.46,
+          "p": 1.0
+        },
+        {
+          "w": "redessiner",
+          "start": 4.46,
+          "end": 5.12,
+          "p": 0.999
+        },
+        {
+          "w": "la",
+          "start": 5.12,
+          "end": 5.6,
+          "p": 1.0
+        },
+        {
+          "w": "frontière",
+          "start": 5.6,
+          "end": 6.0,
+          "p": 1.0
+        },
+        {
+          "w": "entre",
+          "start": 6.0,
+          "end": 6.12,
+          "p": 1.0
+        },
+        {
+          "w": "vie",
+          "start": 6.12,
+          "end": 6.28,
+          "p": 0.999
+        },
+        {
+          "w": "privée",
+          "start": 6.28,
+          "end": 6.62,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 6.62,
+          "end": 6.66,
+          "p": 1.0
+        },
+        {
+          "w": "intérêt",
+          "start": 6.66,
+          "end": 6.94,
+          "p": 0.976
+        },
+        {
+          "w": "général",
+          "start": 6.94,
+          "end": 7.16,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 7.16,
+          "end": 7.32,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7.77,
+      "end": 11.53,
+      "text": "Avant, la vie privée l'emportait clairement sur l'intérêt général,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Avant,",
+          "start": 7.77,
+          "end": 8.29,
+          "p": 0.872
+        },
+        {
+          "w": "la",
+          "start": 8.35,
+          "end": 8.79,
+          "p": 0.479
+        },
+        {
+          "w": "vie",
+          "start": 8.79,
+          "end": 8.95,
+          "p": 1.0
+        },
+        {
+          "w": "privée",
+          "start": 8.95,
+          "end": 9.43,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 9.43,
+          "end": 9.57,
+          "p": 0.974
+        },
+        {
+          "w": "'emportait",
+          "start": 9.57,
+          "end": 10.03,
+          "p": 0.996
+        },
+        {
+          "w": "clairement",
+          "start": 10.03,
+          "end": 10.41,
+          "p": 0.967
+        },
+        {
+          "w": "sur",
+          "start": 10.41,
+          "end": 10.87,
+          "p": 0.993
+        },
+        {
+          "w": "l",
+          "start": 10.87,
+          "end": 10.97,
+          "p": 0.998
+        },
+        {
+          "w": "'intérêt",
+          "start": 10.97,
+          "end": 11.19,
+          "p": 0.997
+        },
+        {
+          "w": "général,",
+          "start": 11.19,
+          "end": 11.53,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 11.57,
+      "end": 13.69,
+      "text": "en tout cas la vie privée, disons, financière.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "en",
+          "start": 11.57,
+          "end": 11.69,
+          "p": 0.97
+        },
+        {
+          "w": "tout",
+          "start": 11.69,
+          "end": 11.71,
+          "p": 0.994
+        },
+        {
+          "w": "cas",
+          "start": 11.71,
+          "end": 11.81,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 11.81,
+          "end": 11.93,
+          "p": 0.964
+        },
+        {
+          "w": "vie",
+          "start": 11.93,
+          "end": 12.25,
+          "p": 1.0
+        },
+        {
+          "w": "privée,",
+          "start": 12.25,
+          "end": 12.69,
+          "p": 0.998
+        },
+        {
+          "w": "disons,",
+          "start": 12.69,
+          "end": 12.95,
+          "p": 0.999
+        },
+        {
+          "w": "financière.",
+          "start": 12.95,
+          "end": 13.69,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 13.73,
+      "end": 14.99,
+      "text": "Aujourd'hui, c'est plutôt l'inverse.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Aujourd",
+          "start": 13.73,
+          "end": 14.05,
+          "p": 1.0
+        },
+        {
+          "w": "'hui,",
+          "start": 14.05,
+          "end": 14.31,
+          "p": 1.0
+        },
+        {
+          "w": "c",
+          "start": 14.31,
+          "end": 14.39,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 14.39,
+          "end": 14.45,
+          "p": 1.0
+        },
+        {
+          "w": "plutôt",
+          "start": 14.45,
+          "end": 14.59,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 14.59,
+          "end": 14.69,
+          "p": 0.999
+        },
+        {
+          "w": "'inverse.",
+          "start": 14.69,
+          "end": 14.99,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.21,
+      "end": 17.27,
+      "text": "Effectivement, en matière financière en particulier,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "Effectivement,",
+          "start": 15.21,
+          "end": 15.65,
+          "p": 0.997
+        },
+        {
+          "w": "en",
+          "start": 15.65,
+          "end": 15.81,
+          "p": 1.0
+        },
+        {
+          "w": "matière",
+          "start": 15.81,
+          "end": 16.03,
+          "p": 1.0
+        },
+        {
+          "w": "financière",
+          "start": 16.03,
+          "end": 16.75,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 16.75,
+          "end": 16.83,
+          "p": 0.99
+        },
+        {
+          "w": "particulier,",
+          "start": 16.83,
+          "end": 17.27,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 17.39,
+      "end": 20.67,
+      "text": "on considère qu'il doit y avoir un maximum de transparence.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "on",
+          "start": 17.39,
+          "end": 17.51,
+          "p": 1.0
+        },
+        {
+          "w": "considère",
+          "start": 17.51,
+          "end": 18.17,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 18.17,
+          "end": 18.29,
+          "p": 0.998
+        },
+        {
+          "w": "'il",
+          "start": 18.29,
+          "end": 18.73,
+          "p": 1.0
+        },
+        {
+          "w": "doit",
+          "start": 18.73,
+          "end": 18.97,
+          "p": 1.0
+        },
+        {
+          "w": "y",
+          "start": 18.97,
+          "end": 19.07,
+          "p": 1.0
+        },
+        {
+          "w": "avoir",
+          "start": 19.07,
+          "end": 19.27,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 19.27,
+          "end": 19.45,
+          "p": 1.0
+        },
+        {
+          "w": "maximum",
+          "start": 19.45,
+          "end": 19.75,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 19.75,
+          "end": 19.99,
+          "p": 1.0
+        },
+        {
+          "w": "transparence.",
+          "start": 19.99,
+          "end": 20.67,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 20.71,
+      "end": 23.29,
+      "text": "En même temps, on est à l'ère, disons, numérique,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "En",
+          "start": 20.71,
+          "end": 21.03,
+          "p": 1.0
+        },
+        {
+          "w": "même",
+          "start": 21.03,
+          "end": 21.21,
+          "p": 1.0
+        },
+        {
+          "w": "temps,",
+          "start": 21.21,
+          "end": 21.47,
+          "p": 1.0
+        },
+        {
+          "w": "on",
+          "start": 21.49,
+          "end": 21.77,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 21.77,
+          "end": 21.95,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 21.95,
+          "end": 22.07,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 22.07,
+          "end": 22.15,
+          "p": 1.0
+        },
+        {
+          "w": "'ère,",
+          "start": 22.15,
+          "end": 22.27,
+          "p": 0.992
+        },
+        {
+          "w": "disons,",
+          "start": 22.35,
+          "end": 22.63,
+          "p": 1.0
+        },
+        {
+          "w": "numérique,",
+          "start": 22.63,
+          "end": 23.29,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 24.05,
+      "end": 26.09,
+      "text": "avec les réseaux sociaux, Instagram, etc.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "avec",
+          "start": 24.05,
+          "end": 24.49,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 24.49,
+          "end": 24.73,
+          "p": 1.0
+        },
+        {
+          "w": "réseaux",
+          "start": 24.73,
+          "end": 24.97,
+          "p": 1.0
+        },
+        {
+          "w": "sociaux,",
+          "start": 24.97,
+          "end": 25.23,
+          "p": 1.0
+        },
+        {
+          "w": "Instagram,",
+          "start": 25.39,
+          "end": 25.67,
+          "p": 1.0
+        },
+        {
+          "w": "etc.",
+          "start": 25.89,
+          "end": 26.09,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 26.49,
+      "end": 30.45,
+      "text": "On a aussi un besoin, d'ailleurs exprimé par la Cour de justice",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "On",
+          "start": 26.49,
+          "end": 26.93,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 26.93,
+          "end": 27.15,
+          "p": 1.0
+        },
+        {
+          "w": "aussi",
+          "start": 27.15,
+          "end": 27.43,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 27.43,
+          "end": 27.59,
+          "p": 1.0
+        },
+        {
+          "w": "besoin,",
+          "start": 27.59,
+          "end": 27.97,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 28.21,
+          "end": 28.51,
+          "p": 1.0
+        },
+        {
+          "w": "'ailleurs",
+          "start": 28.51,
+          "end": 28.69,
+          "p": 1.0
+        },
+        {
+          "w": "exprimé",
+          "start": 28.69,
+          "end": 29.73,
+          "p": 0.953
+        },
+        {
+          "w": "par",
+          "start": 29.73,
+          "end": 29.87,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 29.87,
+          "end": 30.01,
+          "p": 1.0
+        },
+        {
+          "w": "Cour",
+          "start": 30.01,
+          "end": 30.15,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 30.15,
+          "end": 30.25,
+          "p": 0.995
+        },
+        {
+          "w": "justice",
+          "start": 30.25,
+          "end": 30.45,
+          "p": 0.886
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 30.45,
+      "end": 32.13,
+      "text": "de l'Union européenne aussi de manière assez importante.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "w": "de",
+          "start": 30.45,
+          "end": 30.61,
+          "p": 0.813
+        },
+        {
+          "w": "l",
+          "start": 30.61,
+          "end": 30.69,
+          "p": 0.999
+        },
+        {
+          "w": "'Union",
+          "start": 30.69,
+          "end": 30.77,
+          "p": 0.999
+        },
+        {
+          "w": "européenne",
+          "start": 30.77,
+          "end": 31.09,
+          "p": 0.981
+        },
+        {
+          "w": "aussi",
+          "start": 31.09,
+          "end": 31.23,
+          "p": 0.972
+        },
+        {
+          "w": "de",
+          "start": 31.23,
+          "end": 31.33,
+          "p": 0.953
+        },
+        {
+          "w": "manière",
+          "start": 31.33,
+          "end": 31.49,
+          "p": 1.0
+        },
+        {
+          "w": "assez",
+          "start": 31.49,
+          "end": 31.75,
+          "p": 1.0
+        },
+        {
+          "w": "importante.",
+          "start": 31.75,
+          "end": 32.13,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 32.77,
+      "end": 34.93,
+      "text": "de protéger, d'encadrer, de mettre des limites.",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "w": "de",
+          "start": 32.77,
+          "end": 32.93,
+          "p": 0.822
+        },
+        {
+          "w": "protéger,",
+          "start": 32.93,
+          "end": 33.43,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 33.49,
+          "end": 33.65,
+          "p": 1.0
+        },
+        {
+          "w": "'encadrer,",
+          "start": 33.65,
+          "end": 34.07,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 34.13,
+          "end": 34.25,
+          "p": 1.0
+        },
+        {
+          "w": "mettre",
+          "start": 34.25,
+          "end": 34.43,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 34.43,
+          "end": 34.55,
+          "p": 1.0
+        },
+        {
+          "w": "limites.",
+          "start": 34.55,
+          "end": 34.93,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 35.35,
+      "end": 37.47,
+      "text": "Certes, il y a beaucoup d'informations qui circulent,",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "w": "Certes,",
+          "start": 35.35,
+          "end": 35.67,
+          "p": 0.999
+        },
+        {
+          "w": "il",
+          "start": 35.67,
+          "end": 35.97,
+          "p": 1.0
+        },
+        {
+          "w": "y",
+          "start": 35.97,
+          "end": 36.05,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 36.05,
+          "end": 36.11,
+          "p": 1.0
+        },
+        {
+          "w": "beaucoup",
+          "start": 36.11,
+          "end": 36.25,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 36.25,
+          "end": 36.37,
+          "p": 1.0
+        },
+        {
+          "w": "'informations",
+          "start": 36.37,
+          "end": 36.79,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 36.79,
+          "end": 36.95,
+          "p": 1.0
+        },
+        {
+          "w": "circulent,",
+          "start": 36.95,
+          "end": 37.47,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 37.47,
+      "end": 39.81,
+      "text": "mais donc il faut quand même mettre des limites quelque part.",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "w": "mais",
+          "start": 37.47,
+          "end": 37.55,
+          "p": 1.0
+        },
+        {
+          "w": "donc",
+          "start": 37.55,
+          "end": 37.69,
+          "p": 0.967
+        },
+        {
+          "w": "il",
+          "start": 37.69,
+          "end": 37.83,
+          "p": 0.827
+        },
+        {
+          "w": "faut",
+          "start": 37.83,
+          "end": 38.01,
+          "p": 1.0
+        },
+        {
+          "w": "quand",
+          "start": 38.01,
+          "end": 38.09,
+          "p": 1.0
+        },
+        {
+          "w": "même",
+          "start": 38.09,
+          "end": 38.29,
+          "p": 1.0
+        },
+        {
+          "w": "mettre",
+          "start": 38.29,
+          "end": 38.73,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 38.73,
+          "end": 38.87,
+          "p": 1.0
+        },
+        {
+          "w": "limites",
+          "start": 38.87,
+          "end": 39.13,
+          "p": 1.0
+        },
+        {
+          "w": "quelque",
+          "start": 39.13,
+          "end": 39.51,
+          "p": 0.999
+        },
+        {
+          "w": "part.",
+          "start": 39.51,
+          "end": 39.81,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 39.95,
+      "end": 42.73,
+      "text": "Et on peut se demander si cette nécessité de mettre des limites",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "w": "Et",
+          "start": 39.95,
+          "end": 40.23,
+          "p": 0.981
+        },
+        {
+          "w": "on",
+          "start": 40.23,
+          "end": 40.33,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 40.33,
+          "end": 40.43,
+          "p": 1.0
+        },
+        {
+          "w": "se",
+          "start": 40.43,
+          "end": 40.53,
+          "p": 1.0
+        },
+        {
+          "w": "demander",
+          "start": 40.53,
+          "end": 40.75,
+          "p": 1.0
+        },
+        {
+          "w": "si",
+          "start": 40.75,
+          "end": 41.09,
+          "p": 1.0
+        },
+        {
+          "w": "cette",
+          "start": 41.09,
+          "end": 41.57,
+          "p": 1.0
+        },
+        {
+          "w": "nécessité",
+          "start": 41.57,
+          "end": 42.17,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 42.17,
+          "end": 42.23,
+          "p": 1.0
+        },
+        {
+          "w": "mettre",
+          "start": 42.23,
+          "end": 42.35,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 42.35,
+          "end": 42.45,
+          "p": 1.0
+        },
+        {
+          "w": "limites",
+          "start": 42.45,
+          "end": 42.73,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 42.73,
+      "end": 44.93,
+      "text": "dans le monde numérique de manière générale",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "w": "dans",
+          "start": 42.73,
+          "end": 43.23,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 43.23,
+          "end": 43.31,
+          "p": 1.0
+        },
+        {
+          "w": "monde",
+          "start": 43.31,
+          "end": 43.53,
+          "p": 1.0
+        },
+        {
+          "w": "numérique",
+          "start": 43.53,
+          "end": 43.95,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 43.95,
+          "end": 44.21,
+          "p": 0.817
+        },
+        {
+          "w": "manière",
+          "start": 44.21,
+          "end": 44.39,
+          "p": 1.0
+        },
+        {
+          "w": "générale",
+          "start": 44.39,
+          "end": 44.93,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 44.93,
+      "end": 47.45,
+      "text": "ne devrait pas aussi trouver à s'appliquer en matière de données bancaires.",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "w": "ne",
+          "start": 44.93,
+          "end": 44.99,
+          "p": 0.872
+        },
+        {
+          "w": "devrait",
+          "start": 44.99,
+          "end": 45.15,
+          "p": 0.999
+        },
+        {
+          "w": "pas",
+          "start": 45.15,
+          "end": 45.33,
+          "p": 1.0
+        },
+        {
+          "w": "aussi",
+          "start": 45.33,
+          "end": 45.55,
+          "p": 1.0
+        },
+        {
+          "w": "trouver",
+          "start": 45.55,
+          "end": 45.79,
+          "p": 0.999
+        },
+        {
+          "w": "à",
+          "start": 45.79,
+          "end": 45.95,
+          "p": 1.0
+        },
+        {
+          "w": "s",
+          "start": 45.95,
+          "end": 46.03,
+          "p": 1.0
+        },
+        {
+          "w": "'appliquer",
+          "start": 46.03,
+          "end": 46.33,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 46.33,
+          "end": 46.45,
+          "p": 1.0
+        },
+        {
+          "w": "matière",
+          "start": 46.45,
+          "end": 46.65,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 46.65,
+          "end": 46.81,
+          "p": 1.0
+        },
+        {
+          "w": "données",
+          "start": 46.81,
+          "end": 46.99,
+          "p": 1.0
+        },
+        {
+          "w": "bancaires.",
+          "start": 46.99,
+          "end": 47.45,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 47.51,
+      "end": 48.99,
+      "text": "Les banques ont de plus en plus de données,",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "w": "Les",
+          "start": 47.51,
+          "end": 47.81,
+          "p": 1.0
+        },
+        {
+          "w": "banques",
+          "start": 47.81,
+          "end": 48.07,
+          "p": 1.0
+        },
+        {
+          "w": "ont",
+          "start": 48.07,
+          "end": 48.15,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 48.15,
+          "end": 48.21,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 48.21,
+          "end": 48.37,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 48.37,
+          "end": 48.47,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 48.47,
+          "end": 48.63,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 48.63,
+          "end": 48.75,
+          "p": 1.0
+        },
+        {
+          "w": "données,",
+          "start": 48.75,
+          "end": 48.99,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 49.07,
+      "end": 50.89,
+      "text": "elles peuvent en faire de plus en plus de choses avec l'IA,",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "w": "elles",
+          "start": 49.07,
+          "end": 49.17,
+          "p": 1.0
+        },
+        {
+          "w": "peuvent",
+          "start": 49.17,
+          "end": 49.31,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 49.31,
+          "end": 49.43,
+          "p": 1.0
+        },
+        {
+          "w": "faire",
+          "start": 49.43,
+          "end": 49.55,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 49.55,
+          "end": 49.65,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 49.65,
+          "end": 49.79,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 49.79,
+          "end": 49.91,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 49.91,
+          "end": 50.05,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 50.05,
+          "end": 50.15,
+          "p": 1.0
+        },
+        {
+          "w": "choses",
+          "start": 50.15,
+          "end": 50.39,
+          "p": 1.0
+        },
+        {
+          "w": "avec",
+          "start": 50.39,
+          "end": 50.65,
+          "p": 0.842
+        },
+        {
+          "w": "l",
+          "start": 50.65,
+          "end": 50.81,
+          "p": 0.994
+        },
+        {
+          "w": "'IA,",
+          "start": 50.81,
+          "end": 50.89,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 51.01,
+      "end": 54.07,
+      "text": "notamment, là aussi, il faut fixer des limites sur ce qui peut en être fait.",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "w": "notamment,",
+          "start": 51.01,
+          "end": 51.41,
+          "p": 0.998
+        },
+        {
+          "w": "là",
+          "start": 51.63,
+          "end": 51.89,
+          "p": 0.999
+        },
+        {
+          "w": "aussi,",
+          "start": 51.89,
+          "end": 52.15,
+          "p": 1.0
+        },
+        {
+          "w": "il",
+          "start": 52.19,
+          "end": 52.29,
+          "p": 1.0
+        },
+        {
+          "w": "faut",
+          "start": 52.29,
+          "end": 52.39,
+          "p": 1.0
+        },
+        {
+          "w": "fixer",
+          "start": 52.39,
+          "end": 52.71,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 52.71,
+          "end": 52.77,
+          "p": 1.0
+        },
+        {
+          "w": "limites",
+          "start": 52.77,
+          "end": 53.11,
+          "p": 1.0
+        },
+        {
+          "w": "sur",
+          "start": 53.11,
+          "end": 53.27,
+          "p": 1.0
+        },
+        {
+          "w": "ce",
+          "start": 53.27,
+          "end": 53.37,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 53.37,
+          "end": 53.47,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 53.47,
+          "end": 53.61,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 53.61,
+          "end": 53.71,
+          "p": 1.0
+        },
+        {
+          "w": "être",
+          "start": 53.71,
+          "end": 53.85,
+          "p": 1.0
+        },
+        {
+          "w": "fait.",
+          "start": 53.85,
+          "end": 54.07,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 54.68,
+      "end": 63.58,
+      "text": "Lors du dernier forum TRACFIN, son directeur, M. Magnan, avait indiqué qu'effectivement, les services étaient, disons, débordés par le nombre de déclarations, pour le dire de manière assez simple.",
+      "avg_logprob": -0.062,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "w": "Lors",
+          "start": 54.68,
+          "end": 54.96,
+          "p": 0.95
+        },
+        {
+          "w": "du",
+          "start": 54.96,
+          "end": 55.02,
+          "p": 0.917
+        },
+        {
+          "w": "dernier",
+          "start": 55.02,
+          "end": 55.24,
+          "p": 1.0
+        },
+        {
+          "w": "forum",
+          "start": 55.24,
+          "end": 55.46,
+          "p": 0.916
+        },
+        {
+          "w": "TRACFIN,",
+          "start": 55.46,
+          "end": 56.06,
+          "p": 0.77
+        },
+        {
+          "w": "son",
+          "start": 56.2,
+          "end": 56.58,
+          "p": 1.0
+        },
+        {
+          "w": "directeur,",
+          "start": 56.58,
+          "end": 57.28,
+          "p": 1.0
+        },
+        {
+          "w": "M.",
+          "start": 57.28,
+          "end": 57.34,
+          "p": 0.839
+        },
+        {
+          "w": "Magnan,",
+          "start": 57.46,
+          "end": 57.78,
+          "p": 0.886
+        },
+        {
+          "w": "avait",
+          "start": 57.8,
+          "end": 57.96,
+          "p": 1.0
+        },
+        {
+          "w": "indiqué",
+          "start": 57.96,
+          "end": 58.34,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 58.34,
+          "end": 58.5,
+          "p": 0.958
+        },
+        {
+          "w": "'effectivement,",
+          "start": 58.5,
+          "end": 58.88,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 58.88,
+          "end": 58.92,
+          "p": 1.0
+        },
+        {
+          "w": "services",
+          "start": 58.92,
+          "end": 59.14,
+          "p": 1.0
+        },
+        {
+          "w": "étaient,",
+          "start": 59.14,
+          "end": 59.68,
+          "p": 1.0
+        },
+        {
+          "w": "disons,",
+          "start": 59.82,
+          "end": 60.5,
+          "p": 1.0
+        },
+        {
+          "w": "débordés",
+          "start": 60.5,
+          "end": 60.88,
+          "p": 1.0
+        },
+        {
+          "w": "par",
+          "start": 60.88,
+          "end": 60.98,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 60.98,
+          "end": 61.1,
+          "p": 1.0
+        },
+        {
+          "w": "nombre",
+          "start": 61.1,
+          "end": 61.26,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 61.26,
+          "end": 61.44,
+          "p": 1.0
+        },
+        {
+          "w": "déclarations,",
+          "start": 61.44,
+          "end": 62.32,
+          "p": 1.0
+        },
+        {
+          "w": "pour",
+          "start": 62.32,
+          "end": 62.48,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 62.48,
+          "end": 62.56,
+          "p": 1.0
+        },
+        {
+          "w": "dire",
+          "start": 62.56,
+          "end": 62.74,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 62.74,
+          "end": 62.8,
+          "p": 0.971
+        },
+        {
+          "w": "manière",
+          "start": 62.8,
+          "end": 62.94,
+          "p": 1.0
+        },
+        {
+          "w": "assez",
+          "start": 62.94,
+          "end": 63.34,
+          "p": 1.0
+        },
+        {
+          "w": "simple.",
+          "start": 63.34,
+          "end": 63.58,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 63.68,
+      "end": 78.44,
+      "text": "La question est la suivante. Est-ce que ce dispositif, finalement, à force de vouloir toujours détecter plus, de multiplier les professions assujetties, donc les obligations déclaratives et de signalement, est-ce qu'on a un risque de perte en efficacité, selon vous ?",
+      "avg_logprob": -0.062,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "w": "La",
+          "start": 63.68,
+          "end": 64.06,
+          "p": 0.999
+        },
+        {
+          "w": "question",
+          "start": 64.06,
+          "end": 64.34,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 64.34,
+          "end": 64.62,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 64.62,
+          "end": 64.98,
+          "p": 1.0
+        },
+        {
+          "w": "suivante.",
+          "start": 64.98,
+          "end": 65.38,
+          "p": 1.0
+        },
+        {
+          "w": "Est",
+          "start": 65.42,
+          "end": 65.52,
+          "p": 1.0
+        },
+        {
+          "w": "-ce",
+          "start": 65.52,
+          "end": 65.74,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 65.74,
+          "end": 65.84,
+          "p": 1.0
+        },
+        {
+          "w": "ce",
+          "start": 65.84,
+          "end": 66.3,
+          "p": 0.996
+        },
+        {
+          "w": "dispositif,",
+          "start": 66.3,
+          "end": 67.02,
+          "p": 1.0
+        },
+        {
+          "w": "finalement,",
+          "start": 67.02,
+          "end": 67.28,
+          "p": 0.999
+        },
+        {
+          "w": "à",
+          "start": 67.48,
+          "end": 67.76,
+          "p": 0.999
+        },
+        {
+          "w": "force",
+          "start": 67.76,
+          "end": 67.98,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 67.98,
+          "end": 68.1,
+          "p": 1.0
+        },
+        {
+          "w": "vouloir",
+          "start": 68.1,
+          "end": 68.34,
+          "p": 1.0
+        },
+        {
+          "w": "toujours",
+          "start": 68.34,
+          "end": 68.44,
+          "p": 1.0
+        },
+        {
+          "w": "détecter",
+          "start": 68.44,
+          "end": 68.98,
+          "p": 1.0
+        },
+        {
+          "w": "plus,",
+          "start": 68.98,
+          "end": 69.18,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 69.36,
+          "end": 69.8,
+          "p": 1.0
+        },
+        {
+          "w": "multiplier",
+          "start": 69.8,
+          "end": 70.88,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 70.88,
+          "end": 71.64,
+          "p": 1.0
+        },
+        {
+          "w": "professions",
+          "start": 71.64,
+          "end": 71.92,
+          "p": 0.99
+        },
+        {
+          "w": "assujetties,",
+          "start": 71.92,
+          "end": 72.46,
+          "p": 0.956
+        },
+        {
+          "w": "donc",
+          "start": 72.48,
+          "end": 72.58,
+          "p": 0.996
+        },
+        {
+          "w": "les",
+          "start": 72.58,
+          "end": 72.7,
+          "p": 1.0
+        },
+        {
+          "w": "obligations",
+          "start": 72.7,
+          "end": 73.1,
+          "p": 1.0
+        },
+        {
+          "w": "déclaratives",
+          "start": 73.1,
+          "end": 74.0,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 74.0,
+          "end": 74.18,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 74.18,
+          "end": 74.66,
+          "p": 1.0
+        },
+        {
+          "w": "signalement,",
+          "start": 74.66,
+          "end": 75.14,
+          "p": 0.986
+        },
+        {
+          "w": "est",
+          "start": 75.22,
+          "end": 76.28,
+          "p": 1.0
+        },
+        {
+          "w": "-ce",
+          "start": 76.28,
+          "end": 76.42,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 76.42,
+          "end": 76.42,
+          "p": 0.994
+        },
+        {
+          "w": "'on",
+          "start": 76.42,
+          "end": 76.6,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 76.6,
+          "end": 76.78,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 76.78,
+          "end": 76.82,
+          "p": 0.933
+        },
+        {
+          "w": "risque",
+          "start": 76.82,
+          "end": 77.02,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 77.02,
+          "end": 77.18,
+          "p": 1.0
+        },
+        {
+          "w": "perte",
+          "start": 77.18,
+          "end": 77.4,
+          "p": 0.999
+        },
+        {
+          "w": "en",
+          "start": 77.4,
+          "end": 77.44,
+          "p": 0.969
+        },
+        {
+          "w": "efficacité,",
+          "start": 77.44,
+          "end": 77.96,
+          "p": 1.0
+        },
+        {
+          "w": "selon",
+          "start": 77.98,
+          "end": 78.14,
+          "p": 1.0
+        },
+        {
+          "w": "vous",
+          "start": 78.14,
+          "end": 78.3,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 78.3,
+          "end": 78.44,
+          "p": 0.994
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 78.71,
+      "end": 80.63,
+      "text": "Oui, c'est la question essentielle.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.005,
+      "words": [
+        {
+          "w": "Oui,",
+          "start": 78.71,
+          "end": 79.01,
+          "p": 0.907
+        },
+        {
+          "w": "c",
+          "start": 79.05,
+          "end": 79.23,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 79.23,
+          "end": 79.39,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 79.39,
+          "end": 79.47,
+          "p": 0.995
+        },
+        {
+          "w": "question",
+          "start": 79.47,
+          "end": 79.81,
+          "p": 1.0
+        },
+        {
+          "w": "essentielle.",
+          "start": 79.81,
+          "end": 80.63,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 80.65,
+      "end": 84.45,
+      "text": "En réalité, dans ce secteur-là, vous avez mentionné TRACFIN.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.005,
+      "words": [
+        {
+          "w": "En",
+          "start": 80.65,
+          "end": 81.01,
+          "p": 0.98
+        },
+        {
+          "w": "réalité,",
+          "start": 81.01,
+          "end": 81.27,
+          "p": 0.999
+        },
+        {
+          "w": "dans",
+          "start": 81.29,
+          "end": 81.49,
+          "p": 1.0
+        },
+        {
+          "w": "ce",
+          "start": 81.49,
+          "end": 81.63,
+          "p": 0.999
+        },
+        {
+          "w": "secteur",
+          "start": 81.63,
+          "end": 82.07,
+          "p": 1.0
+        },
+        {
+          "w": "-là,",
+          "start": 82.07,
+          "end": 82.19,
+          "p": 0.994
+        },
+        {
+          "w": "vous",
+          "start": 82.33,
+          "end": 82.73,
+          "p": 0.998
+        },
+        {
+          "w": "avez",
+          "start": 82.73,
+          "end": 83.01,
+          "p": 1.0
+        },
+        {
+          "w": "mentionné",
+          "start": 83.01,
+          "end": 83.97,
+          "p": 1.0
+        },
+        {
+          "w": "TRACFIN.",
+          "start": 83.97,
+          "end": 84.45,
+          "p": 0.775
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 84.55,
+      "end": 91.47,
+      "text": "Dans le dernier rapport annuel de TRACFIN, on mentionne 211 165 déclarations.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.005,
+      "words": [
+        {
+          "w": "Dans",
+          "start": 84.55,
+          "end": 84.79,
+          "p": 0.999
+        },
+        {
+          "w": "le",
+          "start": 84.79,
+          "end": 84.89,
+          "p": 1.0
+        },
+        {
+          "w": "dernier",
+          "start": 84.89,
+          "end": 85.21,
+          "p": 1.0
+        },
+        {
+          "w": "rapport",
+          "start": 85.21,
+          "end": 85.45,
+          "p": 0.999
+        },
+        {
+          "w": "annuel",
+          "start": 85.45,
+          "end": 85.99,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 85.99,
+          "end": 86.19,
+          "p": 1.0
+        },
+        {
+          "w": "TRACFIN,",
+          "start": 86.19,
+          "end": 86.69,
+          "p": 1.0
+        },
+        {
+          "w": "on",
+          "start": 86.81,
+          "end": 86.93,
+          "p": 1.0
+        },
+        {
+          "w": "mentionne",
+          "start": 86.93,
+          "end": 87.47,
+          "p": 1.0
+        },
+        {
+          "w": "211",
+          "start": 87.47,
+          "end": 88.67,
+          "p": 0.994
+        },
+        {
+          "w": "165",
+          "start": 88.67,
+          "end": 89.97,
+          "p": 0.996
+        },
+        {
+          "w": "déclarations.",
+          "start": 89.97,
+          "end": 91.47,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 91.47,
+      "end": 92.09,
+      "text": "C'est beaucoup.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.005,
+      "words": [
+        {
+          "w": "C",
+          "start": 91.47,
+          "end": 91.79,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 91.79,
+          "end": 91.93,
+          "p": 1.0
+        },
+        {
+          "w": "beaucoup.",
+          "start": 91.93,
+          "end": 92.09,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 92.29,
+      "end": 93.45,
+      "text": "Est-ce que c'est trop ?",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.005,
+      "words": [
+        {
+          "w": "Est",
+          "start": 92.29,
+          "end": 92.67,
+          "p": 1.0
+        },
+        {
+          "w": "-ce",
+          "start": 92.67,
+          "end": 92.79,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 92.79,
+          "end": 92.83,
+          "p": 1.0
+        },
+        {
+          "w": "c",
+          "start": 92.83,
+          "end": 92.93,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 92.93,
+          "end": 93.05,
+          "p": 1.0
+        },
+        {
+          "w": "trop",
+          "start": 93.05,
+          "end": 93.27,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 93.27,
+          "end": 93.45,
+          "p": 0.995
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 93.45,
+      "end": 97.55,
+      "text": "On pourrait se demander, notamment à la lumière d'un rapport de Transparency International",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.005,
+      "words": [
+        {
+          "w": "On",
+          "start": 93.45,
+          "end": 93.67,
+          "p": 0.996
+        },
+        {
+          "w": "pourrait",
+          "start": 93.67,
+          "end": 93.93,
+          "p": 1.0
+        },
+        {
+          "w": "se",
+          "start": 93.93,
+          "end": 94.07,
+          "p": 1.0
+        },
+        {
+          "w": "demander,",
+          "start": 94.07,
+          "end": 94.39,
+          "p": 1.0
+        },
+        {
+          "w": "notamment",
+          "start": 94.51,
+          "end": 95.11,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 95.11,
+          "end": 95.55,
+          "p": 0.983
+        },
+        {
+          "w": "la",
+          "start": 95.55,
+          "end": 95.65,
+          "p": 1.0
+        },
+        {
+          "w": "lumière",
+          "start": 95.65,
+          "end": 95.89,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 95.89,
+          "end": 96.01,
+          "p": 1.0
+        },
+        {
+          "w": "'un",
+          "start": 96.01,
+          "end": 96.09,
+          "p": 1.0
+        },
+        {
+          "w": "rapport",
+          "start": 96.09,
+          "end": 96.33,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 96.33,
+          "end": 96.57,
+          "p": 1.0
+        },
+        {
+          "w": "Transparency",
+          "start": 96.57,
+          "end": 97.27,
+          "p": 1.0
+        },
+        {
+          "w": "International",
+          "start": 97.27,
+          "end": 97.55,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 97.55,
+      "end": 100.81,
+      "text": "qui a été publié le 24 juin 2026, donc qui est assez récent,",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.005,
+      "words": [
+        {
+          "w": "qui",
+          "start": 97.55,
+          "end": 97.95,
+          "p": 0.963
+        },
+        {
+          "w": "a",
+          "start": 97.95,
+          "end": 98.01,
+          "p": 1.0
+        },
+        {
+          "w": "été",
+          "start": 98.01,
+          "end": 98.17,
+          "p": 1.0
+        },
+        {
+          "w": "publié",
+          "start": 98.17,
+          "end": 98.49,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 98.49,
+          "end": 98.55,
+          "p": 1.0
+        },
+        {
+          "w": "24",
+          "start": 98.55,
+          "end": 98.83,
+          "p": 0.999
+        },
+        {
+          "w": "juin",
+          "start": 98.83,
+          "end": 99.19,
+          "p": 0.999
+        },
+        {
+          "w": "2026,",
+          "start": 99.19,
+          "end": 99.73,
+          "p": 0.994
+        },
+        {
+          "w": "donc",
+          "start": 99.81,
+          "end": 99.93,
+          "p": 0.885
+        },
+        {
+          "w": "qui",
+          "start": 99.93,
+          "end": 100.05,
+          "p": 0.976
+        },
+        {
+          "w": "est",
+          "start": 100.05,
+          "end": 100.07,
+          "p": 1.0
+        },
+        {
+          "w": "assez",
+          "start": 100.07,
+          "end": 100.29,
+          "p": 1.0
+        },
+        {
+          "w": "récent,",
+          "start": 100.29,
+          "end": 100.81,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 100.91,
+      "end": 103.19,
+      "text": "un rapport qui mentionne l'absence de moyens.",
+      "avg_logprob": -0.084,
+      "no_speech_prob": 0.005,
+      "words": [
+        {
+          "w": "un",
+          "start": 100.91,
+          "end": 101.45,
+          "p": 0.999
+        },
+        {
+          "w": "rapport",
+          "start": 101.45,
+          "end": 101.75,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 101.75,
+          "end": 102.11,
+          "p": 1.0
+        },
+        {
+          "w": "mentionne",
+          "start": 102.11,
+          "end": 102.55,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 102.55,
+          "end": 102.61,
+          "p": 1.0
+        },
+        {
+          "w": "'absence",
+          "start": 102.61,
+          "end": 102.93,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 102.93,
+          "end": 103.01,
+          "p": 1.0
+        },
+        {
+          "w": "moyens.",
+          "start": 103.01,
+          "end": 103.19,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 103.71,
+      "end": 106.87,
+      "text": "On a parlé de privatisation, on a parlé de partenariat public-privé,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "w": "On",
+          "start": 103.71,
+          "end": 103.77,
+          "p": 0.821
+        },
+        {
+          "w": "a",
+          "start": 103.77,
+          "end": 103.83,
+          "p": 0.999
+        },
+        {
+          "w": "parlé",
+          "start": 103.83,
+          "end": 104.03,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 104.03,
+          "end": 104.17,
+          "p": 1.0
+        },
+        {
+          "w": "privatisation,",
+          "start": 104.17,
+          "end": 104.81,
+          "p": 0.997
+        },
+        {
+          "w": "on",
+          "start": 105.05,
+          "end": 105.17,
+          "p": 0.953
+        },
+        {
+          "w": "a",
+          "start": 105.17,
+          "end": 105.25,
+          "p": 1.0
+        },
+        {
+          "w": "parlé",
+          "start": 105.25,
+          "end": 105.53,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 105.53,
+          "end": 105.67,
+          "p": 1.0
+        },
+        {
+          "w": "partenariat",
+          "start": 105.67,
+          "end": 106.21,
+          "p": 0.938
+        },
+        {
+          "w": "public",
+          "start": 106.21,
+          "end": 106.43,
+          "p": 0.996
+        },
+        {
+          "w": "-privé,",
+          "start": 106.43,
+          "end": 106.87,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 106.89,
+      "end": 108.31,
+      "text": "vous avez exprimé quelques doutes.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "w": "vous",
+          "start": 106.89,
+          "end": 107.01,
+          "p": 0.999
+        },
+        {
+          "w": "avez",
+          "start": 107.01,
+          "end": 107.17,
+          "p": 1.0
+        },
+        {
+          "w": "exprimé",
+          "start": 107.17,
+          "end": 107.67,
+          "p": 1.0
+        },
+        {
+          "w": "quelques",
+          "start": 107.67,
+          "end": 107.79,
+          "p": 1.0
+        },
+        {
+          "w": "doutes.",
+          "start": 107.79,
+          "end": 108.31,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 108.31,
+      "end": 112.25,
+      "text": "On peut aussi se demander si en réalité, dans tout ça,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "w": "On",
+          "start": 108.31,
+          "end": 108.71,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 108.71,
+          "end": 108.87,
+          "p": 1.0
+        },
+        {
+          "w": "aussi",
+          "start": 108.87,
+          "end": 109.09,
+          "p": 1.0
+        },
+        {
+          "w": "se",
+          "start": 109.09,
+          "end": 109.23,
+          "p": 1.0
+        },
+        {
+          "w": "demander",
+          "start": 109.23,
+          "end": 109.51,
+          "p": 1.0
+        },
+        {
+          "w": "si",
+          "start": 109.51,
+          "end": 109.71,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 109.71,
+          "end": 109.83,
+          "p": 0.711
+        },
+        {
+          "w": "réalité,",
+          "start": 109.83,
+          "end": 110.23,
+          "p": 1.0
+        },
+        {
+          "w": "dans",
+          "start": 110.29,
+          "end": 110.85,
+          "p": 1.0
+        },
+        {
+          "w": "tout",
+          "start": 110.85,
+          "end": 112.03,
+          "p": 1.0
+        },
+        {
+          "w": "ça,",
+          "start": 112.03,
+          "end": 112.25,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 112.73,
+      "end": 115.71,
+      "text": "Il n'y a pas une question de moyens accordés au secteur public.",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "w": "Il",
+          "start": 112.73,
+          "end": 112.95,
+          "p": 0.442
+        },
+        {
+          "w": "n",
+          "start": 112.95,
+          "end": 112.97,
+          "p": 1.0
+        },
+        {
+          "w": "'y",
+          "start": 112.97,
+          "end": 113.03,
+          "p": 0.995
+        },
+        {
+          "w": "a",
+          "start": 113.03,
+          "end": 113.03,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 113.03,
+          "end": 113.09,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 113.09,
+          "end": 113.19,
+          "p": 0.995
+        },
+        {
+          "w": "question",
+          "start": 113.19,
+          "end": 113.47,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 113.47,
+          "end": 113.71,
+          "p": 1.0
+        },
+        {
+          "w": "moyens",
+          "start": 113.71,
+          "end": 114.43,
+          "p": 0.996
+        },
+        {
+          "w": "accordés",
+          "start": 114.43,
+          "end": 115.11,
+          "p": 0.998
+        },
+        {
+          "w": "au",
+          "start": 115.11,
+          "end": 115.17,
+          "p": 0.996
+        },
+        {
+          "w": "secteur",
+          "start": 115.17,
+          "end": 115.49,
+          "p": 1.0
+        },
+        {
+          "w": "public.",
+          "start": 115.49,
+          "end": 115.71,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 115.89,
+      "end": 121.21,
+      "text": "Est-ce que le secteur public, et notamment Tracfin, est suffisamment équipé",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "w": "Est",
+          "start": 115.89,
+          "end": 116.05,
+          "p": 1.0
+        },
+        {
+          "w": "-ce",
+          "start": 116.05,
+          "end": 116.27,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 116.27,
+          "end": 116.41,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 116.41,
+          "end": 116.81,
+          "p": 1.0
+        },
+        {
+          "w": "secteur",
+          "start": 116.81,
+          "end": 117.21,
+          "p": 1.0
+        },
+        {
+          "w": "public,",
+          "start": 117.21,
+          "end": 117.51,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 117.73,
+          "end": 118.23,
+          "p": 0.997
+        },
+        {
+          "w": "notamment",
+          "start": 118.23,
+          "end": 118.43,
+          "p": 1.0
+        },
+        {
+          "w": "Tracfin,",
+          "start": 118.43,
+          "end": 118.95,
+          "p": 0.61
+        },
+        {
+          "w": "est",
+          "start": 119.09,
+          "end": 119.61,
+          "p": 1.0
+        },
+        {
+          "w": "suffisamment",
+          "start": 119.61,
+          "end": 120.81,
+          "p": 0.839
+        },
+        {
+          "w": "équipé",
+          "start": 120.81,
+          "end": 121.21,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 121.21,
+      "end": 123.89,
+      "text": "pour faire face à cette quantité importante d'informations ?",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "w": "pour",
+          "start": 121.21,
+          "end": 121.37,
+          "p": 1.0
+        },
+        {
+          "w": "faire",
+          "start": 121.37,
+          "end": 121.55,
+          "p": 1.0
+        },
+        {
+          "w": "face",
+          "start": 121.55,
+          "end": 121.75,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 121.75,
+          "end": 121.89,
+          "p": 0.983
+        },
+        {
+          "w": "cette",
+          "start": 121.89,
+          "end": 122.25,
+          "p": 1.0
+        },
+        {
+          "w": "quantité",
+          "start": 122.25,
+          "end": 122.73,
+          "p": 1.0
+        },
+        {
+          "w": "importante",
+          "start": 122.73,
+          "end": 122.99,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 122.99,
+          "end": 123.29,
+          "p": 1.0
+        },
+        {
+          "w": "'informations",
+          "start": 123.29,
+          "end": 123.73,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 123.73,
+          "end": 123.89,
+          "p": 0.992
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 123.89,
+      "end": 127.15,
+      "text": "On demande beaucoup au secteur privé, mais est-ce qu'en face,",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "w": "On",
+          "start": 123.89,
+          "end": 124.25,
+          "p": 0.998
+        },
+        {
+          "w": "demande",
+          "start": 124.25,
+          "end": 124.57,
+          "p": 1.0
+        },
+        {
+          "w": "beaucoup",
+          "start": 124.57,
+          "end": 124.97,
+          "p": 1.0
+        },
+        {
+          "w": "au",
+          "start": 124.97,
+          "end": 125.19,
+          "p": 0.998
+        },
+        {
+          "w": "secteur",
+          "start": 125.19,
+          "end": 125.55,
+          "p": 1.0
+        },
+        {
+          "w": "privé,",
+          "start": 125.55,
+          "end": 126.01,
+          "p": 1.0
+        },
+        {
+          "w": "mais",
+          "start": 126.05,
+          "end": 126.53,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 126.53,
+          "end": 126.65,
+          "p": 1.0
+        },
+        {
+          "w": "-ce",
+          "start": 126.65,
+          "end": 126.75,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 126.75,
+          "end": 126.75,
+          "p": 0.997
+        },
+        {
+          "w": "'en",
+          "start": 126.75,
+          "end": 126.89,
+          "p": 0.974
+        },
+        {
+          "w": "face,",
+          "start": 126.89,
+          "end": 127.15,
+          "p": 0.879
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 127.33,
+      "end": 132.23,
+      "text": "on a les capacités pour le secteur public d'exploiter toutes ces données ?",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "w": "on",
+          "start": 127.33,
+          "end": 127.55,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 127.55,
+          "end": 127.85,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 127.85,
+          "end": 128.39,
+          "p": 1.0
+        },
+        {
+          "w": "capacités",
+          "start": 128.39,
+          "end": 129.11,
+          "p": 1.0
+        },
+        {
+          "w": "pour",
+          "start": 129.11,
+          "end": 129.35,
+          "p": 0.992
+        },
+        {
+          "w": "le",
+          "start": 129.35,
+          "end": 129.49,
+          "p": 0.999
+        },
+        {
+          "w": "secteur",
+          "start": 129.49,
+          "end": 129.89,
+          "p": 1.0
+        },
+        {
+          "w": "public",
+          "start": 129.89,
+          "end": 130.19,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 130.19,
+          "end": 130.41,
+          "p": 0.906
+        },
+        {
+          "w": "'exploiter",
+          "start": 130.41,
+          "end": 131.15,
+          "p": 0.999
+        },
+        {
+          "w": "toutes",
+          "start": 131.15,
+          "end": 131.69,
+          "p": 1.0
+        },
+        {
+          "w": "ces",
+          "start": 131.69,
+          "end": 131.83,
+          "p": 1.0
+        },
+        {
+          "w": "données",
+          "start": 131.83,
+          "end": 132.09,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 132.09,
+          "end": 132.23,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 132.23,
+      "end": 134.87,
+      "text": "Est-ce que c'est assez ciblé ? Est-ce qu'on a les compétences ?",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "w": "Est",
+          "start": 132.23,
+          "end": 132.49,
+          "p": 1.0
+        },
+        {
+          "w": "-ce",
+          "start": 132.49,
+          "end": 132.55,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 132.55,
+          "end": 132.63,
+          "p": 0.999
+        },
+        {
+          "w": "c",
+          "start": 132.63,
+          "end": 132.69,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 132.69,
+          "end": 132.81,
+          "p": 1.0
+        },
+        {
+          "w": "assez",
+          "start": 132.81,
+          "end": 132.91,
+          "p": 1.0
+        },
+        {
+          "w": "ciblé",
+          "start": 132.91,
+          "end": 133.43,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 133.43,
+          "end": 133.53,
+          "p": 0.995
+        },
+        {
+          "w": "Est",
+          "start": 133.53,
+          "end": 133.73,
+          "p": 1.0
+        },
+        {
+          "w": "-ce",
+          "start": 133.73,
+          "end": 133.79,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 133.79,
+          "end": 133.81,
+          "p": 1.0
+        },
+        {
+          "w": "'on",
+          "start": 133.81,
+          "end": 133.91,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 133.91,
+          "end": 133.95,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 133.95,
+          "end": 134.03,
+          "p": 1.0
+        },
+        {
+          "w": "compétences",
+          "start": 134.03,
+          "end": 134.75,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 134.75,
+          "end": 134.87,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 134.87,
+      "end": 136.41,
+      "text": "Est-ce que finalement, il y a des résultats ?",
+      "avg_logprob": -0.099,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "w": "Est",
+          "start": 134.87,
+          "end": 135.11,
+          "p": 1.0
+        },
+        {
+          "w": "-ce",
+          "start": 135.11,
+          "end": 135.21,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 135.21,
+          "end": 135.27,
+          "p": 0.976
+        },
+        {
+          "w": "finalement,",
+          "start": 135.27,
+          "end": 135.55,
+          "p": 0.951
+        },
+        {
+          "w": "il",
+          "start": 135.59,
+          "end": 135.73,
+          "p": 1.0
+        },
+        {
+          "w": "y",
+          "start": 135.73,
+          "end": 135.75,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 135.75,
+          "end": 135.77,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 135.77,
+          "end": 135.81,
+          "p": 1.0
+        },
+        {
+          "w": "résultats",
+          "start": 135.81,
+          "end": 136.33,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 136.33,
+          "end": 136.41,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 136.63,
+      "end": 139.91,
+      "text": "dans ce régime préventif anti-blanchiment.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.02,
+      "words": [
+        {
+          "w": "dans",
+          "start": 136.63,
+          "end": 136.93,
+          "p": 0.919
+        },
+        {
+          "w": "ce",
+          "start": 136.93,
+          "end": 137.45,
+          "p": 0.996
+        },
+        {
+          "w": "régime",
+          "start": 137.45,
+          "end": 138.31,
+          "p": 0.963
+        },
+        {
+          "w": "préventif",
+          "start": 138.31,
+          "end": 139.09,
+          "p": 0.993
+        },
+        {
+          "w": "anti",
+          "start": 139.09,
+          "end": 139.41,
+          "p": 0.88
+        },
+        {
+          "w": "-blanchiment.",
+          "start": 139.41,
+          "end": 139.91,
+          "p": 0.951
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 140.01,
+      "end": 142.91,
+      "text": "Je mentionnerai simplement le fait qu'en 2023,",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.02,
+      "words": [
+        {
+          "w": "Je",
+          "start": 140.01,
+          "end": 140.25,
+          "p": 0.992
+        },
+        {
+          "w": "mentionnerai",
+          "start": 140.25,
+          "end": 140.89,
+          "p": 0.935
+        },
+        {
+          "w": "simplement",
+          "start": 140.89,
+          "end": 141.25,
+          "p": 0.986
+        },
+        {
+          "w": "le",
+          "start": 141.25,
+          "end": 141.87,
+          "p": 0.979
+        },
+        {
+          "w": "fait",
+          "start": 141.87,
+          "end": 142.09,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 142.09,
+          "end": 142.35,
+          "p": 0.817
+        },
+        {
+          "w": "'en",
+          "start": 142.35,
+          "end": 142.47,
+          "p": 0.998
+        },
+        {
+          "w": "2023,",
+          "start": 142.47,
+          "end": 142.91,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 143.23,
+      "end": 145.33,
+      "text": "la Cour des comptes française publie un rapport.",
+      "avg_logprob": -0.124,
+      "no_speech_prob": 0.02,
+      "words": [
+        {
+          "w": "la",
+          "start": 143.23,
+          "end": 143.51,
+          "p": 0.996
+        },
+        {
+          "w": "Cour",
+          "start": 143.51,
+          "end": 143.69,
+          "p": 0.951
+        },
+        {
+          "w": "des",
+          "start": 143.69,
+          "end": 143.81,
+          "p": 0.997
+        },
+        {
+          "w": "comptes",
+          "start": 143.81,
+          "end": 144.07,
+          "p": 0.892
+        },
+        {
+          "w": "française",
+          "start": 144.07,
+          "end": 144.35,
+          "p": 0.944
+        },
+        {
+          "w": "publie",
+          "start": 144.35,
+          "end": 145.05,
+          "p": 0.984
+        },
+        {
+          "w": "un",
+          "start": 145.05,
+          "end": 145.09,
+          "p": 0.999
+        },
+        {
+          "w": "rapport.",
+          "start": 145.09,
+          "end": 145.33,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "start": 145.82,
+      "end": 148.8,
+      "text": "sur l'évolution du dispositif français de lutte contre le blanchiment.",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "sur",
+          "start": 145.82,
+          "end": 146.08,
+          "p": 0.964
+        },
+        {
+          "w": "l",
+          "start": 146.08,
+          "end": 146.16,
+          "p": 0.998
+        },
+        {
+          "w": "'évolution",
+          "start": 146.16,
+          "end": 146.62,
+          "p": 1.0
+        },
+        {
+          "w": "du",
+          "start": 146.62,
+          "end": 146.86,
+          "p": 0.989
+        },
+        {
+          "w": "dispositif",
+          "start": 146.86,
+          "end": 147.4,
+          "p": 0.999
+        },
+        {
+          "w": "français",
+          "start": 147.4,
+          "end": 147.6,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 147.6,
+          "end": 147.78,
+          "p": 1.0
+        },
+        {
+          "w": "lutte",
+          "start": 147.78,
+          "end": 148.06,
+          "p": 1.0
+        },
+        {
+          "w": "contre",
+          "start": 148.06,
+          "end": 148.18,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 148.18,
+          "end": 148.36,
+          "p": 1.0
+        },
+        {
+          "w": "blanchiment.",
+          "start": 148.36,
+          "end": 148.8,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "start": 148.96,
+      "end": 151.72,
+      "text": "Elle nous dit en 2023, et c'est toujours vrai aujourd'hui,",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "Elle",
+          "start": 148.96,
+          "end": 149.32,
+          "p": 0.955
+        },
+        {
+          "w": "nous",
+          "start": 149.32,
+          "end": 149.48,
+          "p": 1.0
+        },
+        {
+          "w": "dit",
+          "start": 149.48,
+          "end": 149.72,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 149.72,
+          "end": 149.9,
+          "p": 0.683
+        },
+        {
+          "w": "2023,",
+          "start": 149.9,
+          "end": 150.3,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 150.66,
+          "end": 150.82,
+          "p": 1.0
+        },
+        {
+          "w": "c",
+          "start": 150.82,
+          "end": 150.86,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 150.86,
+          "end": 150.94,
+          "p": 1.0
+        },
+        {
+          "w": "toujours",
+          "start": 150.94,
+          "end": 151.04,
+          "p": 1.0
+        },
+        {
+          "w": "vrai",
+          "start": 151.04,
+          "end": 151.28,
+          "p": 1.0
+        },
+        {
+          "w": "aujourd",
+          "start": 151.28,
+          "end": 151.42,
+          "p": 1.0
+        },
+        {
+          "w": "'hui,",
+          "start": 151.42,
+          "end": 151.72,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "start": 151.88,
+      "end": 154.9,
+      "text": "l'efficacité du dispositif reste difficile à mesurer",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "l",
+          "start": 151.88,
+          "end": 152.2,
+          "p": 0.746
+        },
+        {
+          "w": "'efficacité",
+          "start": 152.2,
+          "end": 152.84,
+          "p": 1.0
+        },
+        {
+          "w": "du",
+          "start": 152.84,
+          "end": 152.98,
+          "p": 1.0
+        },
+        {
+          "w": "dispositif",
+          "start": 152.98,
+          "end": 153.6,
+          "p": 1.0
+        },
+        {
+          "w": "reste",
+          "start": 153.6,
+          "end": 153.78,
+          "p": 1.0
+        },
+        {
+          "w": "difficile",
+          "start": 153.78,
+          "end": 154.2,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 154.2,
+          "end": 154.5,
+          "p": 1.0
+        },
+        {
+          "w": "mesurer",
+          "start": 154.5,
+          "end": 154.9,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "start": 154.9,
+      "end": 159.08,
+      "text": "et les mesures mises en œuvre ne font pas l'objet d'une analyse de leurs coûts et bénéfices.",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "et",
+          "start": 154.9,
+          "end": 155.34,
+          "p": 0.737
+        },
+        {
+          "w": "les",
+          "start": 155.34,
+          "end": 155.68,
+          "p": 1.0
+        },
+        {
+          "w": "mesures",
+          "start": 155.68,
+          "end": 156.0,
+          "p": 1.0
+        },
+        {
+          "w": "mises",
+          "start": 156.0,
+          "end": 156.3,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 156.3,
+          "end": 156.3,
+          "p": 1.0
+        },
+        {
+          "w": "œuvre",
+          "start": 156.3,
+          "end": 156.56,
+          "p": 0.938
+        },
+        {
+          "w": "ne",
+          "start": 156.56,
+          "end": 156.64,
+          "p": 1.0
+        },
+        {
+          "w": "font",
+          "start": 156.64,
+          "end": 156.8,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 156.8,
+          "end": 156.98,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 156.98,
+          "end": 157.08,
+          "p": 1.0
+        },
+        {
+          "w": "'objet",
+          "start": 157.08,
+          "end": 157.28,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 157.28,
+          "end": 157.4,
+          "p": 1.0
+        },
+        {
+          "w": "'une",
+          "start": 157.4,
+          "end": 157.48,
+          "p": 1.0
+        },
+        {
+          "w": "analyse",
+          "start": 157.48,
+          "end": 157.8,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 157.8,
+          "end": 158.04,
+          "p": 1.0
+        },
+        {
+          "w": "leurs",
+          "start": 158.04,
+          "end": 158.12,
+          "p": 0.998
+        },
+        {
+          "w": "coûts",
+          "start": 158.12,
+          "end": 158.44,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 158.44,
+          "end": 158.48,
+          "p": 1.0
+        },
+        {
+          "w": "bénéfices.",
+          "start": 158.48,
+          "end": 159.08,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "start": 159.14,
+      "end": 163.02,
+      "text": "Autrement dit, on dépense toujours plus, en tout cas, on impose toujours plus au secteur privé.",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "Autrement",
+          "start": 159.14,
+          "end": 159.52,
+          "p": 1.0
+        },
+        {
+          "w": "dit,",
+          "start": 159.52,
+          "end": 159.74,
+          "p": 1.0
+        },
+        {
+          "w": "on",
+          "start": 159.82,
+          "end": 159.96,
+          "p": 0.977
+        },
+        {
+          "w": "dépense",
+          "start": 159.96,
+          "end": 160.34,
+          "p": 0.954
+        },
+        {
+          "w": "toujours",
+          "start": 160.34,
+          "end": 160.54,
+          "p": 0.996
+        },
+        {
+          "w": "plus,",
+          "start": 160.54,
+          "end": 160.74,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 160.8,
+          "end": 160.92,
+          "p": 0.998
+        },
+        {
+          "w": "tout",
+          "start": 160.92,
+          "end": 160.96,
+          "p": 1.0
+        },
+        {
+          "w": "cas,",
+          "start": 160.96,
+          "end": 161.2,
+          "p": 1.0
+        },
+        {
+          "w": "on",
+          "start": 161.22,
+          "end": 161.46,
+          "p": 1.0
+        },
+        {
+          "w": "impose",
+          "start": 161.46,
+          "end": 161.68,
+          "p": 0.998
+        },
+        {
+          "w": "toujours",
+          "start": 161.68,
+          "end": 161.96,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 161.96,
+          "end": 162.2,
+          "p": 1.0
+        },
+        {
+          "w": "au",
+          "start": 162.2,
+          "end": 162.36,
+          "p": 0.991
+        },
+        {
+          "w": "secteur",
+          "start": 162.36,
+          "end": 162.66,
+          "p": 1.0
+        },
+        {
+          "w": "privé.",
+          "start": 162.66,
+          "end": 163.02,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "start": 163.1,
+      "end": 166.0,
+      "text": "Est-ce que ça fonctionne ? Est-ce qu'il faut aller encore plus loin ?",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "Est",
+          "start": 163.1,
+          "end": 163.4,
+          "p": 1.0
+        },
+        {
+          "w": "-ce",
+          "start": 163.4,
+          "end": 163.58,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 163.58,
+          "end": 163.62,
+          "p": 1.0
+        },
+        {
+          "w": "ça",
+          "start": 163.62,
+          "end": 163.78,
+          "p": 1.0
+        },
+        {
+          "w": "fonctionne",
+          "start": 163.78,
+          "end": 164.18,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 164.18,
+          "end": 164.5,
+          "p": 0.995
+        },
+        {
+          "w": "Est",
+          "start": 164.5,
+          "end": 164.68,
+          "p": 1.0
+        },
+        {
+          "w": "-ce",
+          "start": 164.68,
+          "end": 164.76,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 164.76,
+          "end": 164.76,
+          "p": 1.0
+        },
+        {
+          "w": "'il",
+          "start": 164.76,
+          "end": 164.84,
+          "p": 1.0
+        },
+        {
+          "w": "faut",
+          "start": 164.84,
+          "end": 165.0,
+          "p": 1.0
+        },
+        {
+          "w": "aller",
+          "start": 165.0,
+          "end": 165.14,
+          "p": 1.0
+        },
+        {
+          "w": "encore",
+          "start": 165.14,
+          "end": 165.36,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 165.36,
+          "end": 165.62,
+          "p": 1.0
+        },
+        {
+          "w": "loin",
+          "start": 165.62,
+          "end": 165.82,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 165.82,
+          "end": 166.0,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "start": 166.0,
+      "end": 169.32,
+      "text": "Il faudrait vraiment approfondir ces recherches.",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.008,
+      "words": [
+        {
+          "w": "Il",
+          "start": 166.0,
+          "end": 166.44,
+          "p": 0.999
+        },
+        {
+          "w": "faudrait",
+          "start": 166.44,
+          "end": 166.82,
+          "p": 1.0
+        },
+        {
+          "w": "vraiment",
+          "start": 166.82,
+          "end": 167.26,
+          "p": 1.0
+        },
+        {
+          "w": "approfondir",
+          "start": 167.26,
+          "end": 168.32,
+          "p": 1.0
+        },
+        {
+          "w": "ces",
+          "start": 168.32,
+          "end": 168.76,
+          "p": 0.969
+        },
+        {
+          "w": "recherches.",
+          "start": 168.76,
+          "end": 169.32,
+          "p": 1.0
+        }
+      ]
+    }
+  ],
+  "dropped_segments": [],
+  "excerpt_id": "blanchiment_2",
+  "variant": "baseline",
+  "adaptation": {},
+  "hyp_terms": {
+    "Cour de justice de l’Union européenne (CJUE)": 1,
+    "TRACFIN": 3,
+    "Obligation déclarative": 1,
+    "Rapport annuel de TRACFIN": 1,
+    "Transparency International": 1,
+    "Partenariat public-privé": 1,
+    "Cour des comptes": 1
+  },
+  "terms_expected": 9,
+  "terms_found": 8,
+  "terms_invented": 1,
+  "term_recall": 0.8889,
+  "missed_terms": [
+    "Vie privée financière"
+  ]
+}

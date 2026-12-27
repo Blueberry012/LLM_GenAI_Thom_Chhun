@@ -1,0 +1,29 @@
+{
+  "model": "large-v2",
+  "resolved": [
+    {
+      "at": "00:32",
+      "pdf": "∅",
+      "whisper": "sont",
+      "context": "dans la loi … les virements les",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:14",
+      "pdf": "À",
+      "whisper": "A",
+      "context": " … chaque fois qu",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "02:08",
+      "pdf": "enfin je veux dire",
+      "whisper": "∅",
+      "context": "moyen de paiement … automatiquement ce qui",
+      "kept": "PDF",
+      "rule": "large-v2"
+    }
+  ]
+}

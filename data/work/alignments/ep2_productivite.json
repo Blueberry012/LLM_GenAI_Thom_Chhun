@@ -1,0 +1,375 @@
+{
+  "wer": {
+    "wer": 0.2101,
+    "hits": 1364,
+    "substitutions": 15,
+    "deletions": 25,
+    "insertions": 255,
+    "ref_words": 1404
+  },
+  "turns": [
+    {
+      "text": "Bienvenue dans L’Éco en court, le podcast qui parle clairement de l'économie telle qu'on la vit. Je m'appelle Lucile et je travaille à la Banque de France depuis 10 ans. Et dans cet épisode, on s'interroge. Est-ce que c'est grave si la productivité du travail baisse ?",
+      "speaker": "LUCILE",
+      "start": 12.06,
+      "end": 29.6,
+      "match_ratio": 0.774
+    },
+    {
+      "text": "Vous êtes sur RTL.",
+      "speaker": "voix off (RTL)",
+      "start": 29.84,
+      "end": 32.99,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "François, la Banque de France a trouvé l'explication d'un mystère de l'économie française.",
+      "speaker": "Yves Calvi (RTL)",
+      "start": 33.85,
+      "end": 37.67,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Oui, ce mystère, c'est la chute de la productivité.",
+      "speaker": "François Lenglet (RTL)",
+      "start": 38.27,
+      "end": 41.43,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "En économie, la productivité est un indicateur qui mesure le rapport entre des richesses produites sur une période donnée et des moyens mis en œuvre pour obtenir ces richesses, notamment le travail.",
+      "speaker": "LUCILE",
+      "start": 41.55,
+      "end": 56.93,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "6h30, 9h, les matins de France Culture.",
+      "speaker": "voix off (France Culture)",
+      "start": 57.65,
+      "end": 60.59,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Bonjour François Geerolf, est-ce qu’on arrive à savoir si les Français travaillent plus ou moins que leurs voisins ?",
+      "speaker": "Marguerite Catton (France Culture)",
+      "start": 61.15,
+      "end": 70.85,
+      "match_ratio": 0.95
+    },
+    {
+      "text": "Alors c'est quelque chose de très difficile à calculer.",
+      "speaker": "François Geerolf (France Culture)",
+      "start": 71.09,
+      "end": 73.77,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Il y a plein de façons de calculer la productivité du travail. Déjà, on doit choisir le périmètre du calcul : au niveau d'une entreprise, d'une partie de l'économie ou de l'économie tout entière. Ensuite, on doit décider de la façon de mesurer les richesses : le chiffre d'affaires ou la valeur ajoutée pour une entreprise, la production, la valeur ajoutée ou le produit intérieur brut pour un pays.",
+      "speaker": "LUCILE",
+      "start": 74.99,
+      "end": 100.97,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "On doit aussi choisir entre deux grandes approches. Est-ce qu'on calcule la productivité par tête, en rapportant les richesses produites au nombre de travailleurs ? Ou est-ce qu'on mesure la productivité horaire en divisant les richesses par le nombre d'heures travaillées ? Enfin, parce qu'on n'utilise pas que du travail pour la production, on doit choisir de corriger ou non l'utilisation de facteurs autres que le travail, comme le capital ou les machines.",
+      "speaker": "LUCILE",
+      "start": 103.7,
+      "end": 134.42,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "En l'absence de correction, on parlera de productivité apparente du travail. Apparente, car la productivité peut être affectée par l'évolution de facteurs de production autres que le seul travail.",
+      "speaker": "LUCILE",
+      "start": 135.38,
+      "end": 148.82,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Bref, derrière chaque calcul, il y a des choix méthodologiques. Ainsi, dans un bulletin publié en mars 2024, la Banque de France a fait le choix de mesurer la productivité apparente, moyenne et par tête du secteur marchand, c'est-à-dire sans prendre en compte les associations et les administrations. Concrètement, elle a divisé la valeur ajoutée créée par le secteur marchand par le nombre de personnes ayant un emploi, quel que soit leur temps de travail. Ce qu'on observait dans ce bulletin, c'est que depuis 2019, la productivité du travail baissait.",
+      "speaker": "LUCILE",
+      "start": 149.92,
+      "end": 187.66,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Depuis le Covid, on observe un plongeon de la productivité, moins 8,5% par rapport à la tendance pré-Covid selon les chiffres de la Banque de France.",
+      "speaker": "Marguerite Catton (France Culture)",
+      "start": 188.26,
+      "end": 196.22,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Ces données ont toutefois été révisées fin mai 2024 pour prendre en compte les chiffres actualisés de la valeur ajoutée et de l'emploi.",
+      "speaker": "LUCILE",
+      "start": 196.4,
+      "end": 204.46,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Par rapport à la tendance pré-crise du Covid, la perte de productivité serait finalement d'environ 6%. Pourtant, je n'ai pas l'impression qu'autour de moi, les gens travaillent moins qu'avant.",
+      "speaker": "LUCILE",
+      "start": 205.16,
+      "end": 217.84,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "On comprend que c'est une donnée macroéconomique qui n'a pas grand-chose à voir avec mon efficacité au bureau.",
+      "speaker": "Marguerite Catton (France Culture)",
+      "start": 217.98,
+      "end": 222.88,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Alors qu'est-ce que ça veut dire ?",
+      "speaker": "LUCILE",
+      "start": 223.24,
+      "end": 224.44,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Contrairement à ce qu'on pourrait croire, cette baisse n'est pas due à une diminution de l'effort des travailleurs. D'un point de vue statistique, le bulletin ne montre pas de lien entre la baisse de la productivité et l'essor du télétravail. Le bulletin montre aussi que l'impact de l'activité partielle et des arrêts maladie sur la productivité, qui ont pu jouer pendant la crise du Covid, s'est résorbé et n'est plus significatif depuis mi-2023.",
+      "speaker": "LUCILE",
+      "start": 226.28,
+      "end": 253.68,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Quelles sont les explications de la Banque de France ?",
+      "speaker": "Yves Calvi (RTL)",
+      "start": 254.34,
+      "end": 255.98,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Les causes sont en réalité plus complexes et parfois même positives. En effet, si on garde en tête que la productivité est un rapport entre des richesses produites et des emplois, la baisse de la productivité veut aussi dire que la création d'emplois a été plus dynamique que celle des richesses.",
+      "speaker": "LUCILE",
+      "start": 256.28,
+      "end": 275.26,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Il y a deux variables, la richesse produite de PIB, vous l'avez dit, et le nombre de travailleurs. Aujourd'hui, en fait, on est plus nombreux pour produire la même richesse, c'est ça ?",
+      "speaker": "Marguerite Catton (France Culture)",
+      "start": 275.82,
+      "end": 284.2,
+      "match_ratio": 0.971
+    },
+    {
+      "text": "Exactement. On est plus nombreux, la croissance, comme disent les économistes, s'est enrichie en emplois.",
+      "speaker": "François Geerolf (France Culture)",
+      "start": 284.38,
+      "end": 289.42,
+      "match_ratio": 0.938
+    },
+    {
+      "text": "En France, des politiques publiques comme la loi travail de 2017, la loi avenir professionnel de 2018 en faveur notamment de l'apprentissage, ou les réformes de l'assurance chômage de 2019 et 2023 ont visé à ramener vers l'emploi des personnes qui en étaient éloignées et qui sont généralement moins qualifiées. Ainsi, entre fin 2019 et 2023, le taux d'emploi français a beaucoup augmenté.",
+      "speaker": "LUCILE",
+      "start": 289.6,
+      "end": 318.74,
+      "match_ratio": 0.97
+    },
+    {
+      "text": "Europe 1 matin.",
+      "speaker": "voix off (Europe 1)",
+      "start": 318.74,
+      "end": 324.98,
+      "match_ratio": 0.0
+    },
+    {
+      "text": "Bonjour Nicolas Bouzou.",
+      "speaker": "Dimitri Pavlenko (Europe 1)",
+      "start": 318.74,
+      "end": 324.98,
+      "match_ratio": 0.0
+    },
+    {
+      "text": "Bonjour Dimitri. Bonjour Anissa. […] Vous allez me dire, plus d'un million d'emplois créés en France, c'est évidemment une bonne nouvelle. Vous aurez raison, mais dans ces emplois, il y a beaucoup de contrats d'apprentissage et d'emplois qui sont allés à des personnes avec des niveaux de qualification qui sont bas. C'est une très bonne nouvelle du point de vue social, mais évidemment, ça diminue la productivité moyenne de l'économie.",
+      "speaker": "Nicolas Bouzou (Europe 1)",
+      "start": 318.74,
+      "end": 344.1,
+      "match_ratio": 0.908
+    },
+    {
+      "text": "On parle d'effet de composition de la main-d'œuvre. Les nouveaux travailleurs étant généralement moins productifs que ceux en poste depuis longtemps, ils font baisser la productivité moyenne du travail. Mais à long terme, leur insertion est bénéfique.",
+      "speaker": "LUCILE",
+      "start": 344.26,
+      "end": 384.3,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "D'autres facteurs, temporaires ou durables, contribuent à expliquer la baisse. Dans une moindre mesure, les confinements et autres restrictions liées au Covid ont freiné l'accumulation de connaissances susceptibles de créer du progrès technique et donc à même de booster la productivité du travail de l'ensemble de l'économie de façon durable.",
+      "speaker": "LUCILE",
+      "start": 384.76,
+      "end": 408.06,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Et puis à tout ça s'ajoute un phénomène curieux, c'est la rétention des salariés de la part des employeurs.",
+      "speaker": "François Lenglet (RTL)",
+      "start": 408.58,
+      "end": 415.96,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Qu'est-ce que ça veut dire, rétention des salariés de la part des employeurs ? De quoi s'agit-il ?",
+      "speaker": "Yves Calvi (RTL)",
+      "start": 416.06,
+      "end": 419.6,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Durant la pandémie, certaines entreprises ont choisi de conserver leurs employés, malgré une activité réduite, en anticipant une reprise. Cela a temporairement diminué leur productivité. C'est par exemple le cas dans l'aéronautique.",
+      "speaker": "LUCILE",
+      "start": 420.44,
+      "end": 435.98,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Dites-moi, les autres pays subissent aussi une chute pareille ?",
+      "speaker": "Yves Calvi (RTL)",
+      "start": 436.22,
+      "end": 439.12,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Si d'autres pays européens ont également connu une baisse de leur productivité, le décrochage de la France est plus marqué. Cette distinction tient au choix de politiques publiques favorisant l'emploi, même au détriment d'une productivité immédiate.",
+      "speaker": "LUCILE",
+      "start": 439.34,
+      "end": 454.74,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "En partie, c'est un choix de politique publique qu'on a fait, c'est-à-dire qu'on a choisi de développer en priorité, de mettre chacun devant un emploi.",
+      "speaker": "François Geerolf (France Culture)",
+      "start": 454.76,
+      "end": 462.56,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "C'est notamment le cas avec les aides à l'embauche des apprentis qui sont passées d'environ 400 000 à 900 000 entre 2019 et 2023.",
+      "speaker": "LUCILE",
+      "start": 462.66,
+      "end": 471.44,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Donc la question de l'apprentissage, c'est le facteur numéro un pour expliquer cette baisse de productivité.",
+      "speaker": "Marguerite Catton (France Culture)",
+      "start": 485.38,
+      "end": 490.28,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "En tout cas, c'est le facteur numéro un dans ce qu'on arrive à expliquer.",
+      "speaker": "François Geerolf (France Culture)",
+      "start": 490.36,
+      "end": 493.06,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "L'économie américaine nous enseigne toutefois que, dans certaines conditions, il est possible d'atteindre un taux d'emploi élevé sans rogner sur la productivité moyenne. Cela tient en grande partie à la très forte productivité enregistrée dans le secteur très innovant des nouvelles technologies qui drainent beaucoup d'investissements. En conclusion, la baisse de la productivité tient donc davantage au dynamisme de l'emploi qu'à une baisse du potentiel de création de richesses.",
+      "speaker": "LUCILE",
+      "start": 493.26,
+      "end": 522.28,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Et le bon côté de l'affaire, c'est qu'il n'y a jamais eu autant de Français au travail, même si la production totale reste insuffisante.",
+      "speaker": "François Lenglet (RTL)",
+      "start": 523.06,
+      "end": 531.02,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "À long terme, il reste toutefois des défis nombreux à relever pour conjuguer un taux d'emploi et une productivité à des niveaux élevés.",
+      "speaker": "LUCILE",
+      "start": 531.26,
+      "end": 540.16,
+      "match_ratio": 0.958
+    },
+    {
+      "text": "Cet épisode a été réalisé avec l'aide de la direction des enquêtes conjoncturelles et des analyses structurelles de la Banque de France, que je remercie.",
+      "speaker": "LUCILE",
+      "start": 541.89,
+      "end": 550.67,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Si vous avez aimé cet épisode, n'hésitez pas à vous abonner et à nous laisser des commentaires et des étoiles. Pour les prochains épisodes de L’Éco en court, on attend vos questions économiques par message sur le compte Instagram de la Banque de France ou à podcasts@banque-france.fr.",
+      "speaker": "LUCILE",
+      "start": 551.49,
+      "end": 595.85,
+      "match_ratio": 0.827
+    }
+  ],
+  "mismatches": [
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 17,
+      "start": 0.14,
+      "end": 10.2,
+      "text": "l économie doit être à la fois exigeante et accessible savoir formuler notre expertise en termes accessibles"
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 15,
+      "start": 61.95,
+      "end": 66.59,
+      "text": "gérold bonjour vous êtes économiste à l ofce chercheur et professeur associé à sciences po"
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 12,
+      "start": 91.13,
+      "end": 91.23,
+      "text": "dont on va faire le travail c est à dire la façon"
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 12,
+      "start": 122.8,
+      "end": 123.3,
+      "text": "on doit décider de la façon dont on va faire le travail"
+    },
+    {
+      "kind": "dans_pdf_pas_dans_audio",
+      "n_words": 10,
+      "text": "europe 1 matin bonjour nicolas bouzou bonjour dimitri bonjour anissa",
+      "ref_idx": 807,
+      "start": 318.74,
+      "end": 324.98
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 83,
+      "start": 344.64,
+      "end": 369.0,
+      "text": "ne peut pas avoir à la fois le retour sur le marché du travail de salariés peu qualifiés et des gains de productivité rapides et donc il faut choisir et on a comme le taux de chômage des qualifiés est en dessous de 4 en france et qu il est très peu cyclique et donc quand vous avez une baisse du chômage vous avez une baisse essentiellement du chômage des peu qualifiés qui fait reculer la productivité globale de la population active on"
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 54,
+      "start": 472.5,
+      "end": 485.14,
+      "text": "il y a des estimations qui disent qu à peu près entre le quart et le tiers de la perte de gain de productivité est due à l apprentissage mais ça c est une bonne nouvelle parce que les apprentis sont peu productifs au début et ils viendront pas au plus productif plus tard"
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 9,
+      "start": 566.69,
+      "end": 572.11,
+      "text": "podcast avec un s at banque france fr les"
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 43,
+      "start": 581.39,
+      "end": 595.57,
+      "text": "c est aussi dialogue éco un sujet deux voix et 30 minutes pour approfondir les grands enjeux de la recherche et de la politique économique avec les experts de la banque de france retrouvez dialogue éco sur toutes vos plateformes d écoute à"
+    }
+  ],
+  "recording_id": "ep2_productivite",
+  "audio": "Audio 1_Carte bancaire & Economie/Episode 2.mp3",
+  "duration_s": 596.4
+}

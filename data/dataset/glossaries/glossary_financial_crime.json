@@ -1,0 +1,679 @@
+[
+  {
+    "term": "LCB-FT",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Lutte contre le blanchiment de capitaux et le financement du terrorisme."
+  },
+  {
+    "term": "Blanchiment de capitaux",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Infraction consistant notamment à faciliter la justification mensongère de l’origine de biens ou revenus issus d’un crime ou d’un délit, ou à apporter son concours à des opérations de placement, dissimulation ou conversion de tels produits."
+  },
+  {
+    "term": "Criminalité financière",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble d’infractions ayant une dimension financière, telles que le blanchiment, la fraude ou certaines infractions économiques."
+  },
+  {
+    "term": "Infraction pénale",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Comportement interdit par la loi et passible d’une sanction pénale."
+  },
+  {
+    "term": "Infraction primaire ou préalable",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Infraction qui génère les biens ou revenus susceptibles ensuite de faire l’objet d’opérations de blanchiment."
+  },
+  {
+    "term": "Produit d’un crime ou d’un délit",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Bien ou revenu provenant d’une infraction pénale."
+  },
+  {
+    "term": "Origine illicite",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Provenance liée à une activité interdite par la loi."
+  },
+  {
+    "term": "Recyclage de l’argent sale",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Expression courante désignant le processus visant à dissimuler l’origine criminelle de fonds."
+  },
+  {
+    "term": "Criminalité organisée",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Activités criminelles menées de manière structurée par plusieurs personnes ou un groupe."
+  },
+  {
+    "term": "Contournement des sanctions internationales",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Action visant à éluder des mesures restrictives imposées par des autorités ou organisations compétentes."
+  },
+  {
+    "term": "Intégrité du système économique",
+    "category": "1. LCB-FT et criminalité financière",
+    "part": null,
+    "kind": "definition",
+    "definition": "Fiabilité et bon fonctionnement du système économique, sans infiltration de fonds criminels ou d’activités illicites."
+  },
+  {
+    "term": "Code pénal",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des dispositions législatives et réglementaires françaises définissant des infractions et les sanctions associées."
+  },
+  {
+    "term": "Article 324-1 du Code pénal",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Disposition française citée dans le texte comme définissant l’infraction de blanchiment."
+  },
+  {
+    "term": "Article 324-1-1 du Code pénal",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Disposition évoquée dans le podcast au sujet de la présomption de l’origine illicite de certains biens ou revenus dans des circonstances définies par la loi."
+  },
+  {
+    "term": "Article 321-6 du Code pénal",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Disposition citée dans le podcast concernant le délit de non-justification de ressources."
+  },
+  {
+    "term": "Bien juridique protégé",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Intérêt ou valeur que la règle pénale vise à protéger."
+  },
+  {
+    "term": "Atteinte aux biens",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Catégorie d’infractions portant notamment sur les biens ou la propriété."
+  },
+  {
+    "term": "Atteinte à l’action de la justice",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Atteinte qui entrave ou perturbe le fonctionnement de la justice."
+  },
+  {
+    "term": "Présomption d’innocence",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Principe selon lequel une personne est considérée innocente tant que sa culpabilité n’a pas été légalement établie."
+  },
+  {
+    "term": "Charge de la preuve",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Responsabilité d’apporter les éléments permettant d’établir un fait devant une juridiction."
+  },
+  {
+    "term": "Parquet",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Magistrats du ministère public chargés notamment de mettre en œuvre l’action publique."
+  },
+  {
+    "term": "Ministère public",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Autorité judiciaire chargée de défendre les intérêts de la société et d’exercer l’action publique."
+  },
+  {
+    "term": "Présomption d’illicéité",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Mécanisme juridique permettant, dans certaines conditions prévues par la loi, de présumer l’origine illicite de biens ou revenus."
+  },
+  {
+    "term": "Élément matériel",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Comportement ou fait concret constitutif d’une infraction."
+  },
+  {
+    "term": "Élément moral",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Élément relatif à l’intention ou à l’état d’esprit requis pour caractériser une infraction."
+  },
+  {
+    "term": "Intention coupable",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Volonté ou connaissance nécessaire pour établir l’élément intentionnel d’une infraction donnée."
+  },
+  {
+    "term": "Non-justification de ressources",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Infraction citée dans le podcast portant sur l’impossibilité de justifier certaines ressources ou l’origine d’un bien dans les circonstances prévues par la loi."
+  },
+  {
+    "term": "Blanchiment par négligence",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Formulation utilisée dans le débat pour évoquer une éventuelle incrimination fondée sur le fait de savoir ou d’avoir dû savoir que des biens provenaient d’une activité criminelle ; le statut juridique dépend du texte applicable."
+  },
+  {
+    "term": "Professionnel assujetti / entité assujettie",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Professionnel ou organisation soumis à des obligations légales de vigilance et de lutte contre le blanchiment."
+  },
+  {
+    "term": "Obligation de vigilance",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Mesures que les professionnels concernés doivent appliquer pour connaître leurs clients et prévenir les risques de blanchiment et de financement du terrorisme."
+  },
+  {
+    "term": "Obligation déclarative",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Obligation de transmettre certaines informations aux autorités compétentes lorsque les conditions légales sont réunies."
+  },
+  {
+    "term": "Déclaration de soupçon",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Transmission à TRACFIN d’informations relatives à des opérations ou sommes répondant aux critères légaux de déclaration."
+  },
+  {
+    "term": "TRACFIN",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Service français de renseignement financier chargé notamment de recevoir et d’analyser les déclarations de soupçon."
+  },
+  {
+    "term": "ACPR",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Autorité de contrôle prudentiel et de résolution, chargée notamment de superviser certains acteurs bancaires et assurantiels."
+  },
+  {
+    "term": "Sanction administrative",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Sanction prononcée par une autorité administrative ou de supervision dans le cadre de ses compétences."
+  },
+  {
+    "term": "Défaillance de conformité",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Manquement à une obligation ou insuffisance dans un dispositif de conformité."
+  },
+  {
+    "term": "Régulateur",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Autorité qui contrôle l’application des règles dans un secteur donné."
+  },
+  {
+    "term": "Sanction dissuasive",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Sanction conçue pour décourager la répétition d’un comportement interdit."
+  },
+  {
+    "term": "Secteur financier",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des activités et acteurs liés notamment aux banques, aux services financiers et aux marchés."
+  },
+  {
+    "term": "Secteur non financier",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Secteurs autres que les institutions financières, dont certains professionnels peuvent également être assujettis à des obligations LCB-FT."
+  },
+  {
+    "term": "Coopération public-privé",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Échange ou coordination entre autorités publiques et acteurs privés dans la prévention ou la détection de risques et d’infractions."
+  },
+  {
+    "term": "Partenariat public-privé",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Forme de coopération entre acteurs publics et privés ; dans le contexte du podcast, le terme concerne notamment l’échange d’informations en matière de lutte contre le blanchiment."
+  },
+  {
+    "term": "Privatisation de la justice",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Expression critique employée dans le débat pour interroger le transfert de tâches de détection ou de contrôle vers des acteurs privés."
+  },
+  {
+    "term": "Politique criminelle",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des orientations et moyens adoptés par les pouvoirs publics pour prévenir et réprimer les infractions."
+  },
+  {
+    "term": "Justice négociée",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Mécanismes judiciaires reposant sur une forme d’accord ou de négociation entre les autorités judiciaires et les personnes ou entités concernées."
+  },
+  {
+    "term": "Convention judiciaire d’intérêt public (CJIP)",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Mécanisme français permettant, sous conditions légales, à une personne morale de conclure un accord avec le parquet, notamment dans certains dossiers économiques et financiers."
+  },
+  {
+    "term": "Partenariat d’échange d’informations",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Expression utilisée dans le texte pour décrire des mécanismes de coopération et d’échange d’informations entre acteurs publics et privés."
+  },
+  {
+    "term": "Transparence financière",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Possibilité d’accéder à certaines informations financières ou relatives à la propriété et au contrôle d’entités."
+  },
+  {
+    "term": "Secret bancaire",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Obligation de confidentialité applicable à certaines informations détenues par les établissements bancaires, sous réserve des exceptions prévues par la loi."
+  },
+  {
+    "term": "Bénéficiaire effectif",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Personne physique qui possède ou contrôle effectivement une société ou une autre entité, selon les critères juridiques applicables."
+  },
+  {
+    "term": "Registre des bénéficiaires effectifs",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Registre recensant les informations relatives aux personnes physiques qui possèdent ou contrôlent effectivement des entités."
+  },
+  {
+    "term": "Personne morale",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Entité dotée d’une personnalité juridique distincte de celle des personnes physiques qui la composent."
+  },
+  {
+    "term": "Chaîne de détention",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des participations directes et indirectes permettant de remonter jusqu’aux propriétaires ou personnes qui contrôlent une entité."
+  },
+  {
+    "term": "Construction juridique",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Structure ou montage juridique susceptible d’organiser la détention ou le contrôle d’actifs ou d’activités."
+  },
+  {
+    "term": "Panama Papers",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Nom donné à une fuite de documents révélant des informations sur des sociétés offshore et des structures de détention ; l’expression est citée dans le podcast comme exemple de débat sur la transparence."
+  },
+  {
+    "term": "Intérêt légitime",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Motif reconnu par le droit pouvant justifier l’accès à certaines informations, selon les conditions applicables."
+  },
+  {
+    "term": "Protection des données",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des règles et mesures visant à protéger les données à caractère personnel."
+  },
+  {
+    "term": "Vie privée financière",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Sphère de confidentialité liée aux informations financières d’une personne."
+  },
+  {
+    "term": "Atteinte disproportionnée",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Atteinte à un droit ou une liberté dont les effets dépassent ce qui est nécessaire ou justifié au regard de l’objectif poursuivi."
+  },
+  {
+    "term": "Cour de justice de l’Union européenne (CJUE)",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Juridiction de l’Union européenne chargée notamment d’interpréter le droit de l’Union."
+  },
+  {
+    "term": "Libertés fondamentales",
+    "category": "2. Droit pénal et principes juridiques",
+    "part": null,
+    "kind": "definition",
+    "definition": "Droits et libertés protégés par les textes juridiques fondamentaux."
+  },
+  {
+    "term": "Conseil de l’Europe",
+    "category": "6. Institutions, textes et décisions cités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Organisation internationale distincte de l’Union européenne, notamment à l’origine de conventions relatives à la coopération et à la lutte contre la criminalité."
+  },
+  {
+    "term": "Droit de l’Union européenne",
+    "category": "6. Institutions, textes et décisions cités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble des traités, règlements, directives et autres règles juridiques de l’Union européenne."
+  },
+  {
+    "term": "Directive européenne",
+    "category": "6. Institutions, textes et décisions cités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Acte juridique de l’Union européenne qui fixe des objectifs à atteindre par les États membres, lesquels doivent en principe la transposer dans leur droit national."
+  },
+  {
+    "term": "Cour de cassation",
+    "category": "6. Institutions, textes et décisions cités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Juridiction française la plus élevée de l’ordre judiciaire, chargée notamment de contrôler l’application du droit par les juridictions."
+  },
+  {
+    "term": "Arrêt du 25 juin 2024",
+    "category": "6. Institutions, textes et décisions cités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Décision de la Cour de cassation mentionnée dans le podcast à propos de la portée de la présomption liée à l’origine de certains fonds."
+  },
+  {
+    "term": "Arrêt du 19 juin 2024",
+    "category": "6. Institutions, textes et décisions cités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Décision de la Cour de cassation évoquée dans le podcast au sujet de la responsabilité pénale d’une banque et de ses obligations anti-blanchiment."
+  },
+  {
+    "term": "Rapport annuel de TRACFIN",
+    "category": "6. Institutions, textes et décisions cités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Publication périodique présentant notamment l’activité du service et des données relatives aux déclarations et aux tendances observées."
+  },
+  {
+    "term": "Cour des comptes",
+    "category": "6. Institutions, textes et décisions cités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Institution française chargée notamment de contrôler l’utilisation des fonds publics et d’évaluer des politiques publiques."
+  },
+  {
+    "term": "Transparency International",
+    "category": "6. Institutions, textes et décisions cités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Organisation non gouvernementale internationale qui travaille notamment sur la lutte contre la corruption et la transparence."
+  },
+  {
+    "term": "Paquet anti-blanchiment",
+    "category": "6. Institutions, textes et décisions cités",
+    "part": null,
+    "kind": "definition",
+    "definition": "Ensemble de textes de l’Union européenne adoptés en 2024 pour renforcer et harmoniser le cadre de lutte contre le blanchiment et le financement du terrorisme."
+  },
+  {
+    "term": "LCB-FT",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "LCB FT",
+      "LCBF T"
+    ]
+  },
+  {
+    "term": "TRACFIN",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Trac fin",
+      "traque fin"
+    ]
+  },
+  {
+    "term": "ACPR",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "A C P R",
+      "ACPR"
+    ]
+  },
+  {
+    "term": "CJIP",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "C J I P",
+      "convention judiciaire d’intérêt public"
+    ]
+  },
+  {
+    "term": "Bénéficiaire effectif",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Bénéficiaire affectif",
+      "bénéficiaire effectif"
+    ]
+  },
+  {
+    "term": "Présomption d’innocence",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Présomption d’innocence",
+      "présomption de l’innocence"
+    ]
+  },
+  {
+    "term": "Charge de la preuve",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Charge de preuve",
+      "charge de la preuve"
+    ]
+  },
+  {
+    "term": "Élément moral",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Éléments moraux",
+      "élément morale"
+    ]
+  },
+  {
+    "term": "Élément matériel",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Éléments matériels",
+      "élément matériel"
+    ]
+  },
+  {
+    "term": "Justice négociée",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Justice négociée",
+      "justice négocie"
+    ]
+  },
+  {
+    "term": "Secret bancaire",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Secret bancaire",
+      "secrets bancaires"
+    ]
+  },
+  {
+    "term": "Cour de cassation",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Cour de cassation",
+      "cours de cassation"
+    ]
+  },
+  {
+    "term": "Cour de justice de l’Union européenne",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Cour de justice européenne",
+      "CJUE"
+    ]
+  },
+  {
+    "term": "Panama Papers",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Panama paper",
+      "Panama Papers"
+    ]
+  },
+  {
+    "term": "Partenariat public-privé",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Partenariat public privé",
+      "partenariat public-privé"
+    ]
+  },
+  {
+    "term": "Non-justification de ressources",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Non justification de ressources",
+      "justification des ressources"
+    ]
+  },
+  {
+    "term": "Blanchiment de capitaux",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Blanchiment de capitaux",
+      "blanchiment d’argent"
+    ]
+  },
+  {
+    "term": "Criminalité financière",
+    "category": "7. Variantes et confusions possibles en Speech-to-Text",
+    "part": null,
+    "kind": "variants",
+    "variants": [
+      "Criminalité financière",
+      "criminalité financée"
+    ]
+  }
+]

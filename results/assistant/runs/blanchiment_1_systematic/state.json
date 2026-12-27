@@ -1,0 +1,806 @@
+{
+  "meeting_id": "blanchiment_1",
+  "glossary": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\glossaries\\glossary_financial_crime.json",
+  "part": null,
+  "audio": null,
+  "transcript": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\results\\transcription\\baseline\\blanchiment_1.json",
+  "enrichment": "systematic",
+  "llm": "qwen3:4b",
+  "chunk_seconds": 90.0,
+  "segments": [
+    {
+      "id": "S001",
+      "start": 0.34,
+      "end": 5.74,
+      "text": "Il fut un temps où tout ce qui se passait sur nos comptes bancaires était couvert par le secret bancaire."
+    },
+    {
+      "id": "S002",
+      "start": 5.74,
+      "end": 11.02,
+      "text": "C'est d'ailleurs toujours couvert par le secret bancaire, mais celui-ci a été grandement remis en cause,"
+    },
+    {
+      "id": "S003",
+      "start": 11.22,
+      "end": 14.64,
+      "text": "notamment pour lutter contre le blanchiment de capitaux."
+    },
+    {
+      "id": "S004",
+      "start": 14.96,
+      "end": 19.62,
+      "text": "Il n'y a pas si longtemps, le secret bancaire faisait par exemple obstacle à la coopération judiciaire."
+    },
+    {
+      "id": "S005",
+      "start": 19.64,
+      "end": 24.1,
+      "text": "Ça faisait aussi obstacle à cette idée que les banques devaient surveiller le comportement de leurs clients."
+    },
+    {
+      "id": "S006",
+      "start": 24.43,
+      "end": 27.21,
+      "text": "Le moins que l'on puisse dire est que tout cela a changé."
+    },
+    {
+      "id": "S007",
+      "start": 27.51,
+      "end": 29.63,
+      "text": "L'heure est plutôt désormais à la surveillance."
+    },
+    {
+      "id": "S008",
+      "start": 30.09,
+      "end": 31.43,
+      "text": "Ce qui soulève aussi des questions."
+    },
+    {
+      "id": "S009",
+      "start": 31.95,
+      "end": 36.91,
+      "text": "Avant, il y avait peut-être un excès, il y avait sans doute d'ailleurs un excès d'opacité."
+    },
+    {
+      "id": "S010",
+      "start": 37.95,
+      "end": 40.11,
+      "text": "Maintenant, quelles doivent être les limites de la transparence ?"
+    },
+    {
+      "id": "S011",
+      "start": 40.11,
+      "end": 44.97,
+      "text": "Pour essayer de réfléchir un peu à ça, on peut citer la grande affaire dans ce domaine."
+    },
+    {
+      "id": "S012",
+      "start": 45.3,
+      "end": 49.26,
+      "text": "C'est lié à une question un peu technique. C'est lié au registre des bénéficiaires effectifs."
+    },
+    {
+      "id": "S013",
+      "start": 49.44,
+      "end": 55.22,
+      "text": "Vous savez peut-être, on peut utiliser des constructions juridiques pour dissimuler des activités criminelles."
+    },
+    {
+      "id": "S014",
+      "start": 55.46,
+      "end": 58.5,
+      "text": "Ça envoie derrière une autre grande affaire, les Panama Papers."
+    },
+    {
+      "id": "S015",
+      "start": 58.7,
+      "end": 63.1,
+      "text": "Pour pouvoir enquêter sur ces activités criminelles faites à travers des constructions juridiques,"
+    },
+    {
+      "id": "S016",
+      "start": 63.22,
+      "end": 66.7,
+      "text": "il est nécessaire de déterminer qui contrôle ces entités ou ces personnes morales."
+    },
+    {
+      "id": "S017",
+      "start": 67.32,
+      "end": 71.24,
+      "text": "Autrement dit, on se demande qui est le bénéficiaire effectif de ces entités ou personnes morales."
+    },
+    {
+      "id": "S018",
+      "start": 71.74,
+      "end": 75.76,
+      "text": "Pendant des années, même au sein de l'Union européenne, cela a posé problème."
+    },
+    {
+      "id": "S019",
+      "start": 76.08,
+      "end": 80.9,
+      "text": "Il était difficile d'identifier correctement les bénéficiaires effectifs de certaines entités"
+    },
+    {
+      "id": "S020",
+      "start": 80.9,
+      "end": 85.6,
+      "text": "et donc de remonter à la chaîne pour retrouver les auteurs d'infractions."
+    },
+    {
+      "id": "S021",
+      "start": 85.76,
+      "end": 91.12,
+      "text": "Les autorités publiques, mais aussi la société civile, ont progressivement poussé en faveur de deux choses."
+    },
+    {
+      "id": "S022",
+      "start": 91.93,
+      "end": 95.27,
+      "text": "D'abord, la création de registres centralisés de ces bénéficiaires effectifs."
+    },
+    {
+      "id": "S023",
+      "start": 95.35,
+      "end": 97.39,
+      "text": "Ça, c'est acquis, au moins au sein de l'Union."
+    },
+    {
+      "id": "S024",
+      "start": 97.79,
+      "end": 101.61,
+      "text": "Ensuite, ils ont poussé en faveur de la transparence totale de ces registres."
+    },
+    {
+      "id": "S025",
+      "start": 101.87,
+      "end": 104.25,
+      "text": "N'importe qui pouvait y accéder."
+    },
+    {
+      "id": "S026",
+      "start": 104.91,
+      "end": 106.09,
+      "text": "Or, cela a posé problème."
+    },
+    {
+      "id": "S027",
+      "start": 106.47,
+      "end": 108.35,
+      "text": "Si on crée comme ça des registres..."
+    },
+    {
+      "id": "S028",
+      "start": 108.89,
+      "end": 112.09,
+      "text": "transparent, complètement transparent, librement accessible au public"
+    },
+    {
+      "id": "S029",
+      "start": 112.09,
+      "end": 115.57,
+      "text": "dans le but de lutter contre la criminalité financière,"
+    },
+    {
+      "id": "S030",
+      "start": 115.63,
+      "end": 120.17,
+      "text": "ça rend publiquement accessible des informations qui peuvent être considérées comme sensibles."
+    },
+    {
+      "id": "S031",
+      "start": 120.49,
+      "end": 124.87,
+      "text": "Si le patrimoine d'une personne est exposé, cela soulève par exemple des risques d'enlèvement."
+    },
+    {
+      "id": "S032",
+      "start": 124.95,
+      "end": 128.01,
+      "text": "Cela expose aussi les projets de certaines personnes en matière de succession,"
+    },
+    {
+      "id": "S033",
+      "start": 128.25,
+      "end": 131.07,
+      "text": "ce qui peut créer des tensions au sein de la famille."
+    },
+    {
+      "id": "S034",
+      "start": 131.25,
+      "end": 132.41,
+      "text": "Cette transparence..."
+    },
+    {
+      "id": "S035",
+      "start": 132.67,
+      "end": 136.71,
+      "text": "a été remise en cause. Cette transparence totale a été remise en cause."
+    },
+    {
+      "id": "S036",
+      "start": 136.87,
+      "end": 143.83,
+      "text": "Le 22 novembre 2022, la Cour de justice de l'Union européenne nous a dit que ce registre ne devait pas être public."
+    },
+    {
+      "id": "S037",
+      "start": 144.23,
+      "end": 148.49,
+      "text": "Il doit seulement être accessible aux personnes qui ont un intérêt légitime."
+    },
+    {
+      "id": "S038",
+      "start": 148.91,
+      "end": 153.01,
+      "text": "Il s'agissait en fait, cette transparence totale était une atteinte disproportionnée"
+    },
+    {
+      "id": "S039",
+      "start": 153.01,
+      "end": 154.95,
+      "text": "au droit à la protection des données et à la vie privée."
+    },
+    {
+      "id": "S040",
+      "start": 155.48,
+      "end": 160.02,
+      "text": "Et on peut essayer d'étendre cette logique, en réalité, à d'autres formes de traitement donné en matière anti-blanchiment."
+    },
+    {
+      "id": "S041",
+      "start": 160.14,
+      "end": 162.42,
+      "text": "Il ne faut pas oublier que nous avons tous un compte bancaire."
+    },
+    {
+      "id": "S042",
+      "start": 162.64,
+      "end": 167.14,
+      "text": "Certes, nous ne sommes pas tous les bénéficiaires effectifs de personnes morales,"
+    },
+    {
+      "id": "S043",
+      "start": 167.16,
+      "end": 170.0,
+      "text": "mais nous avons tous un compte bancaire, et celui-ci est surveillance."
+    },
+    {
+      "id": "S044",
+      "start": 170.32,
+      "end": 172.28,
+      "text": "Ce n'était pas le cas il y a quelques décennies."
+    },
+    {
+      "id": "S045",
+      "start": 172.38,
+      "end": 175.56,
+      "text": "C'est désormais assez accepté, finalement, que nous sommes tous comme ça."
+    },
+    {
+      "id": "S046",
+      "start": 176.63,
+      "end": 179.99,
+      "text": "soumis à des formes de surveillance, le fait que le droit a changé"
+    },
+    {
+      "id": "S047",
+      "start": 179.99,
+      "end": 183.77,
+      "text": "et dans le sens toujours plus de transparence, on peut se poser la question des limites."
+    },
+    {
+      "id": "S048",
+      "start": 183.83,
+      "end": 187.01,
+      "text": "Est-ce que la vie privée financière en lien avec les activités économiques"
+    },
+    {
+      "id": "S049",
+      "start": 187.01,
+      "end": 191.85,
+      "text": "doit être totalement abandonnée dans le but de lutter de manière plus effective"
+    },
+    {
+      "id": "S050",
+      "start": 191.85,
+      "end": 195.13,
+      "text": "contre la criminalité financière ? C'est une question qu'on pourrait se poser."
+    }
+  ],
+  "chunks": [
+    [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020"
+    ],
+    [
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026",
+      "S027",
+      "S028",
+      "S029",
+      "S030",
+      "S031",
+      "S032",
+      "S033",
+      "S034",
+      "S035",
+      "S036",
+      "S037",
+      "S038",
+      "S039",
+      "S040",
+      "S041",
+      "S042",
+      "S043",
+      "S044",
+      "S045"
+    ],
+    [
+      "S046",
+      "S047",
+      "S048",
+      "S049",
+      "S050"
+    ]
+  ],
+  "current_chunk": 3,
+  "summary": [
+    {
+      "text": "Les autorités publiques et la société civile ont poussé à la création de registres centralisés de bénéficiaires effectifs, acquis au sein de l'Union.",
+      "segment_ids": [
+        "S021",
+        "S022",
+        "S023"
+      ]
+    },
+    {
+      "text": "La transparence totale de ces registres a été remise en cause car elle expose des informations sensibles (patrimoine, projets de succession) pouvant entraîner des risques d'enlèvement ou de tensions familiales.",
+      "segment_ids": [
+        "S024",
+        "S025",
+        "S026",
+        "S027",
+        "S028",
+        "S029",
+        "S030",
+        "S031",
+        "S032",
+        "S033"
+      ]
+    },
+    {
+      "text": "La CJUE a décidé que ce registre ne devait pas être public mais accessible uniquement aux personnes ayant un intérêt légitime (22 novembre 2022).",
+      "segment_ids": [
+        "S036",
+        "S037"
+      ]
+    },
+    {
+      "text": "Cette transparence totale était une atteinte disproportionnée au droit à la protection des données et à la vie privée.",
+      "segment_ids": [
+        "S038",
+        "S039"
+      ]
+    },
+    {
+      "text": "Il est désormais accepté que tous les citoyens soient sous surveillance bancaire, contrairement à il y a quelques décennies.",
+      "segment_ids": [
+        "S041",
+        "S042",
+        "S043",
+        "S044",
+        "S045"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "Q1",
+      "type": "open_question",
+      "what": "Quelles doivent être les limites de la transparence ?",
+      "who": null,
+      "when": null,
+      "quote": "Maintenant, quelles doivent être les limites de la transparence ?",
+      "segment_ids": [
+        "S010",
+        "S011"
+      ],
+      "start": 37.95,
+      "end": 44.97,
+      "chunk": 0,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "Q2",
+      "type": "open_question",
+      "what": "Quelles sont les limites de la transparence financière ?",
+      "who": null,
+      "when": null,
+      "quote": "Est-ce que la vie privée financière en lien avec les activités économiques doit être totalement abandonnée dans le but de lutter de manière plus effective contre la criminalité financière ? C'est une question qu'on pourrait se poser.",
+      "segment_ids": [
+        "S048",
+        "S049",
+        "S050"
+      ],
+      "start": 183.83,
+      "end": 195.13,
+      "chunk": 2,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    }
+  ],
+  "enrichments": [
+    {
+      "term": "Blanchiment de capitaux",
+      "definition": "Infraction consistant notamment à faciliter la justification mensongère de l’origine de biens ou revenus issus d’un crime ou d’un délit, ou à apporter son concours à des opérations de placement, dissimulation ou conversion de tels produits.",
+      "category": "1. LCB-FT et criminalité financière",
+      "segment_ids": [
+        "S003"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Bénéficiaire effectif",
+      "definition": "Personne physique qui possède ou contrôle effectivement une société ou une autre entité, selon les critères juridiques applicables.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S017",
+        "S019"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Construction juridique",
+      "definition": "Structure ou montage juridique susceptible d’organiser la détention ou le contrôle d’actifs ou d’activités.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S013",
+        "S015"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Panama Papers",
+      "definition": "Nom donné à une fuite de documents révélant des informations sur des sociétés offshore et des structures de détention ; l’expression est citée dans le podcast comme exemple de débat sur la transparence.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S014"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Personne morale",
+      "definition": "Entité dotée d’une personnalité juridique distincte de celle des personnes physiques qui la composent.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S016",
+        "S017"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Registre des bénéficiaires effectifs",
+      "definition": "Registre recensant les informations relatives aux personnes physiques qui possèdent ou contrôlent effectivement des entités.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S012"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Secret bancaire",
+      "definition": "Obligation de confidentialité applicable à certaines informations détenues par les établissements bancaires, sous réserve des exceptions prévues par la loi.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S001",
+        "S002",
+        "S004"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Atteinte disproportionnée",
+      "definition": "Atteinte à un droit ou une liberté dont les effets dépassent ce qui est nécessaire ou justifié au regard de l’objectif poursuivi.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S038"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Bénéficiaire effectif",
+      "definition": "Personne physique qui possède ou contrôle effectivement une société ou une autre entité, selon les critères juridiques applicables.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S022",
+        "S042"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Cour de justice de l’Union européenne (CJUE)",
+      "definition": "Juridiction de l’Union européenne chargée notamment d’interpréter le droit de l’Union.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S036"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Criminalité financière",
+      "definition": "Ensemble d’infractions ayant une dimension financière, telles que le blanchiment, la fraude ou certaines infractions économiques.",
+      "category": "1. LCB-FT et criminalité financière",
+      "segment_ids": [
+        "S029"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Intérêt légitime",
+      "definition": "Motif reconnu par le droit pouvant justifier l’accès à certaines informations, selon les conditions applicables.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S037"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Personne morale",
+      "definition": "Entité dotée d’une personnalité juridique distincte de celle des personnes physiques qui la composent.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S042"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Protection des données",
+      "definition": "Ensemble des règles et mesures visant à protéger les données à caractère personnel.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S039"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Criminalité financière",
+      "definition": "Ensemble d’infractions ayant une dimension financière, telles que le blanchiment, la fraude ou certaines infractions économiques.",
+      "category": "1. LCB-FT et criminalité financière",
+      "segment_ids": [
+        "S050"
+      ],
+      "chunk": 2
+    },
+    {
+      "term": "Vie privée financière",
+      "definition": "Sphère de confidentialité liée aux informations financières d’une personne.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S048"
+      ],
+      "chunk": 2
+    }
+  ],
+  "rejected": [
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Quel est le cadre juridique pour définir les personnes concernées par la transparence des registres ?",
+        "who": null,
+        "when": null,
+        "quote": "Il s'agissait en fait, cette transparence totale était une atteinte disproportionnée au droit à la protection des données et à la vie privée.",
+        "segments": [
+          "S038"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Comment définir les personnes morales et les personnes physiques dans le contexte des registres de bénéficiaires effectifs ?",
+        "who": null,
+        "when": null,
+        "quote": "Certes, nous ne sommes pas tous les bénéficiaires effectifs de personnes morales,",
+        "segments": [
+          "S042"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Quelles sont les mesures à prendre pour éviter les risques d'enlèvement liés à la transparence des registres ?",
+        "who": null,
+        "when": null,
+        "quote": "Si le patrimoine d'une personne est exposé, cela soulève par exemple des risques d'enlèvement.",
+        "segments": [
+          "S031"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Quelles sont les conséquences pour les familles en cas de transparence totale des registres ?",
+        "who": null,
+        "when": null,
+        "quote": "Cela expose aussi les projets de certaines personnes en matière de succession, ce qui peut créer des tensions au sein de la famille.",
+        "segments": [
+          "S032",
+          "S033"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Quel est le délai pour mettre en place les registres centralisés de bénéficiaires effectifs ?",
+        "who": null,
+        "when": null,
+        "quote": "D'abord, la création de registres centralisés de ces bénéficiaires effectifs.",
+        "segments": [
+          "S022"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Quel est le cadre juridique pour la transparence des registres de bénéficiaires effectifs ?",
+        "who": null,
+        "when": null,
+        "quote": "Cette transparence totale a été remise en cause.",
+        "segments": [
+          "S035"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    }
+  ],
+  "status": "à valider",
+  "error": "",
+  "visited_nodes": [
+    "check_input",
+    "transcribe",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "write_minutes",
+    "done"
+  ],
+  "transitions": [
+    {
+      "from": "check_input",
+      "to": "transcribe",
+      "condition": "input_ok"
+    },
+    {
+      "from": "transcribe",
+      "to": "enrich",
+      "condition": "speech_found"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "write_minutes",
+      "condition": "all_passages_done"
+    },
+    {
+      "from": "write_minutes",
+      "to": "done",
+      "condition": "minutes_written"
+    }
+  ],
+  "timings": {
+    "asr_s": 26.0,
+    "llm_s": 25.25,
+    "llm_calls": 6
+  }
+}

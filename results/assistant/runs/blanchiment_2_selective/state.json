@@ -1,0 +1,643 @@
+{
+  "meeting_id": "blanchiment_2",
+  "glossary": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\glossaries\\glossary_financial_crime.json",
+  "part": null,
+  "audio": null,
+  "transcript": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\results\\transcription\\baseline\\blanchiment_2.json",
+  "enrichment": "selective",
+  "llm": "qwen3:4b",
+  "chunk_seconds": 90.0,
+  "segments": [
+    {
+      "id": "S001",
+      "start": 0.34,
+      "end": 7.32,
+      "text": "Une question que je vous pose Maxime d'ailleurs, est-ce que tout ce mécanisme est en train de redessiner la frontière entre vie privée et intérêt général ?"
+    },
+    {
+      "id": "S002",
+      "start": 7.77,
+      "end": 11.53,
+      "text": "Avant, la vie privée l'emportait clairement sur l'intérêt général,"
+    },
+    {
+      "id": "S003",
+      "start": 11.57,
+      "end": 13.69,
+      "text": "en tout cas la vie privée, disons, financière."
+    },
+    {
+      "id": "S004",
+      "start": 13.73,
+      "end": 14.99,
+      "text": "Aujourd'hui, c'est plutôt l'inverse."
+    },
+    {
+      "id": "S005",
+      "start": 15.21,
+      "end": 17.27,
+      "text": "Effectivement, en matière financière en particulier,"
+    },
+    {
+      "id": "S006",
+      "start": 17.39,
+      "end": 20.67,
+      "text": "on considère qu'il doit y avoir un maximum de transparence."
+    },
+    {
+      "id": "S007",
+      "start": 20.71,
+      "end": 23.29,
+      "text": "En même temps, on est à l'ère, disons, numérique,"
+    },
+    {
+      "id": "S008",
+      "start": 24.05,
+      "end": 26.09,
+      "text": "avec les réseaux sociaux, Instagram, etc."
+    },
+    {
+      "id": "S009",
+      "start": 26.49,
+      "end": 30.45,
+      "text": "On a aussi un besoin, d'ailleurs exprimé par la Cour de justice"
+    },
+    {
+      "id": "S010",
+      "start": 30.45,
+      "end": 32.13,
+      "text": "de l'Union européenne aussi de manière assez importante."
+    },
+    {
+      "id": "S011",
+      "start": 32.77,
+      "end": 34.93,
+      "text": "de protéger, d'encadrer, de mettre des limites."
+    },
+    {
+      "id": "S012",
+      "start": 35.35,
+      "end": 37.47,
+      "text": "Certes, il y a beaucoup d'informations qui circulent,"
+    },
+    {
+      "id": "S013",
+      "start": 37.47,
+      "end": 39.81,
+      "text": "mais donc il faut quand même mettre des limites quelque part."
+    },
+    {
+      "id": "S014",
+      "start": 39.95,
+      "end": 42.73,
+      "text": "Et on peut se demander si cette nécessité de mettre des limites"
+    },
+    {
+      "id": "S015",
+      "start": 42.73,
+      "end": 44.93,
+      "text": "dans le monde numérique de manière générale"
+    },
+    {
+      "id": "S016",
+      "start": 44.93,
+      "end": 47.45,
+      "text": "ne devrait pas aussi trouver à s'appliquer en matière de données bancaires."
+    },
+    {
+      "id": "S017",
+      "start": 47.51,
+      "end": 48.99,
+      "text": "Les banques ont de plus en plus de données,"
+    },
+    {
+      "id": "S018",
+      "start": 49.07,
+      "end": 50.89,
+      "text": "elles peuvent en faire de plus en plus de choses avec l'IA,"
+    },
+    {
+      "id": "S019",
+      "start": 51.01,
+      "end": 54.07,
+      "text": "notamment, là aussi, il faut fixer des limites sur ce qui peut en être fait."
+    },
+    {
+      "id": "S020",
+      "start": 54.68,
+      "end": 63.58,
+      "text": "Lors du dernier forum TRACFIN, son directeur, M. Magnan, avait indiqué qu'effectivement, les services étaient, disons, débordés par le nombre de déclarations, pour le dire de manière assez simple."
+    },
+    {
+      "id": "S021",
+      "start": 63.68,
+      "end": 78.44,
+      "text": "La question est la suivante. Est-ce que ce dispositif, finalement, à force de vouloir toujours détecter plus, de multiplier les professions assujetties, donc les obligations déclaratives et de signalement, est-ce qu'on a un risque de perte en efficacité, selon vous ?"
+    },
+    {
+      "id": "S022",
+      "start": 78.71,
+      "end": 80.63,
+      "text": "Oui, c'est la question essentielle."
+    },
+    {
+      "id": "S023",
+      "start": 80.65,
+      "end": 84.45,
+      "text": "En réalité, dans ce secteur-là, vous avez mentionné TRACFIN."
+    },
+    {
+      "id": "S024",
+      "start": 84.55,
+      "end": 91.47,
+      "text": "Dans le dernier rapport annuel de TRACFIN, on mentionne 211 165 déclarations."
+    },
+    {
+      "id": "S025",
+      "start": 91.47,
+      "end": 92.09,
+      "text": "C'est beaucoup."
+    },
+    {
+      "id": "S026",
+      "start": 92.29,
+      "end": 93.45,
+      "text": "Est-ce que c'est trop ?"
+    },
+    {
+      "id": "S027",
+      "start": 93.45,
+      "end": 97.55,
+      "text": "On pourrait se demander, notamment à la lumière d'un rapport de Transparency International"
+    },
+    {
+      "id": "S028",
+      "start": 97.55,
+      "end": 100.81,
+      "text": "qui a été publié le 24 juin 2026, donc qui est assez récent,"
+    },
+    {
+      "id": "S029",
+      "start": 100.91,
+      "end": 103.19,
+      "text": "un rapport qui mentionne l'absence de moyens."
+    },
+    {
+      "id": "S030",
+      "start": 103.71,
+      "end": 106.87,
+      "text": "On a parlé de privatisation, on a parlé de partenariat public-privé,"
+    },
+    {
+      "id": "S031",
+      "start": 106.89,
+      "end": 108.31,
+      "text": "vous avez exprimé quelques doutes."
+    },
+    {
+      "id": "S032",
+      "start": 108.31,
+      "end": 112.25,
+      "text": "On peut aussi se demander si en réalité, dans tout ça,"
+    },
+    {
+      "id": "S033",
+      "start": 112.73,
+      "end": 115.71,
+      "text": "Il n'y a pas une question de moyens accordés au secteur public."
+    },
+    {
+      "id": "S034",
+      "start": 115.89,
+      "end": 121.21,
+      "text": "Est-ce que le secteur public, et notamment Tracfin, est suffisamment équipé"
+    },
+    {
+      "id": "S035",
+      "start": 121.21,
+      "end": 123.89,
+      "text": "pour faire face à cette quantité importante d'informations ?"
+    },
+    {
+      "id": "S036",
+      "start": 123.89,
+      "end": 127.15,
+      "text": "On demande beaucoup au secteur privé, mais est-ce qu'en face,"
+    },
+    {
+      "id": "S037",
+      "start": 127.33,
+      "end": 132.23,
+      "text": "on a les capacités pour le secteur public d'exploiter toutes ces données ?"
+    },
+    {
+      "id": "S038",
+      "start": 132.23,
+      "end": 134.87,
+      "text": "Est-ce que c'est assez ciblé ? Est-ce qu'on a les compétences ?"
+    },
+    {
+      "id": "S039",
+      "start": 134.87,
+      "end": 136.41,
+      "text": "Est-ce que finalement, il y a des résultats ?"
+    },
+    {
+      "id": "S040",
+      "start": 136.63,
+      "end": 139.91,
+      "text": "dans ce régime préventif anti-blanchiment."
+    },
+    {
+      "id": "S041",
+      "start": 140.01,
+      "end": 142.91,
+      "text": "Je mentionnerai simplement le fait qu'en 2023,"
+    },
+    {
+      "id": "S042",
+      "start": 143.23,
+      "end": 145.33,
+      "text": "la Cour des comptes française publie un rapport."
+    },
+    {
+      "id": "S043",
+      "start": 145.82,
+      "end": 148.8,
+      "text": "sur l'évolution du dispositif français de lutte contre le blanchiment."
+    },
+    {
+      "id": "S044",
+      "start": 148.96,
+      "end": 151.72,
+      "text": "Elle nous dit en 2023, et c'est toujours vrai aujourd'hui,"
+    },
+    {
+      "id": "S045",
+      "start": 151.88,
+      "end": 154.9,
+      "text": "l'efficacité du dispositif reste difficile à mesurer"
+    },
+    {
+      "id": "S046",
+      "start": 154.9,
+      "end": 159.08,
+      "text": "et les mesures mises en œuvre ne font pas l'objet d'une analyse de leurs coûts et bénéfices."
+    },
+    {
+      "id": "S047",
+      "start": 159.14,
+      "end": 163.02,
+      "text": "Autrement dit, on dépense toujours plus, en tout cas, on impose toujours plus au secteur privé."
+    },
+    {
+      "id": "S048",
+      "start": 163.1,
+      "end": 166.0,
+      "text": "Est-ce que ça fonctionne ? Est-ce qu'il faut aller encore plus loin ?"
+    },
+    {
+      "id": "S049",
+      "start": 166.0,
+      "end": 169.32,
+      "text": "Il faudrait vraiment approfondir ces recherches."
+    }
+  ],
+  "chunks": [
+    [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023"
+    ],
+    [
+      "S024",
+      "S025",
+      "S026",
+      "S027",
+      "S028",
+      "S029",
+      "S030",
+      "S031",
+      "S032",
+      "S033",
+      "S034",
+      "S035",
+      "S036",
+      "S037",
+      "S038",
+      "S039",
+      "S040",
+      "S041",
+      "S042",
+      "S043",
+      "S044",
+      "S045",
+      "S046",
+      "S047",
+      "S048",
+      "S049"
+    ]
+  ],
+  "current_chunk": 2,
+  "summary": [
+    {
+      "text": "La vie privée financière emportait clairement l'intérêt général avant, mais aujourd'hui l'inverse est vrai en matière financière.",
+      "segment_ids": [
+        "S002",
+        "S003",
+        "S004",
+        "S005"
+      ]
+    },
+    {
+      "text": "Il faut mettre des limites dans le monde numérique pour protéger et encadrer les données, notamment en matière de données bancaires.",
+      "segment_ids": [
+        "S009",
+        "S010",
+        "S011",
+        "S012",
+        "S013",
+        "S014",
+        "S015",
+        "S016"
+      ]
+    },
+    {
+      "text": "Les banques ont de plus en plus de données et peuvent en faire de plus en plus de choses avec l'IA, il faut donc fixer des limites.",
+      "segment_ids": [
+        "S017",
+        "S018",
+        "S019"
+      ]
+    },
+    {
+      "text": "Le dernier forum TRACFIN a montré que les services étaient débordés par le nombre de déclarations.",
+      "segment_ids": [
+        "S020"
+      ]
+    },
+    {
+      "text": "La question essentielle est si ce dispositif, en multipliant les professions assujetties et les obligations déclaratives, risque de perte en efficacité.",
+      "segment_ids": [
+        "S021",
+        "S022",
+        "S023"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "Q1",
+      "type": "open_question",
+      "what": "Est-ce que ce dispositif, à force de vouloir toujours détecter plus, de multiplier les professions assujetties, donc les obligations déclaratives et de signalement, est-ce qu'on a un risque de perte en efficacité ?",
+      "who": null,
+      "when": null,
+      "quote": "La question est la suivante. Est-ce que ce dispositif, finalement, à force de vouloir toujours détecter plus, de multiplier les professions assujetties, donc les obligations déclaratives et de signalement, est-ce qu'on a un risque de perte en efficacité, selon vous ?",
+      "segment_ids": [
+        "S021"
+      ],
+      "start": 63.68,
+      "end": 78.44,
+      "chunk": 0,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "Q2",
+      "type": "open_question",
+      "what": "Est-ce que le secteur public, et notamment Tracfin, est suffisamment équipé pour faire face à cette quantité importante d'informations ?",
+      "who": null,
+      "when": null,
+      "quote": "Est-ce que le secteur public, et notamment Tracfin, est suffisamment équipé pour faire face à cette quantité importante d'informations ?",
+      "segment_ids": [
+        "S034",
+        "S035"
+      ],
+      "start": 115.89,
+      "end": 123.89,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "Q3",
+      "type": "open_question",
+      "what": "Est-ce qu'on a les compétences ?",
+      "who": null,
+      "when": null,
+      "quote": "Est-ce que c'est assez ciblé ? Est-ce qu'on a les compétences ?",
+      "segment_ids": [
+        "S038"
+      ],
+      "start": 132.23,
+      "end": 134.87,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "Q4",
+      "type": "open_question",
+      "what": "Est-ce que finalement, il y a des résultats ?",
+      "who": null,
+      "when": null,
+      "quote": "Est-ce que finalement, il y a des résultats ?",
+      "segment_ids": [
+        "S039"
+      ],
+      "start": 134.87,
+      "end": 136.41,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    },
+    {
+      "id": "Q5",
+      "type": "open_question",
+      "what": "Est-ce que ça fonctionne ? Est-ce qu'il faut aller encore plus loin ?",
+      "who": null,
+      "when": null,
+      "quote": "Est-ce que ça fonctionne ? Est-ce qu'il faut aller encore plus loin ?",
+      "segment_ids": [
+        "S048"
+      ],
+      "start": 163.1,
+      "end": 166.0,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    }
+  ],
+  "enrichments": [
+    {
+      "term": "TRACFIN",
+      "definition": "Service français de renseignement financier chargé notamment de recevoir et d’analyser les déclarations de soupçon.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S020",
+        "S023"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Obligation déclarative",
+      "definition": "Obligation de transmettre certaines informations aux autorités compétentes lorsque les conditions légales sont réunies.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S021"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Rapport annuel de TRACFIN",
+      "definition": "Publication périodique présentant notamment l’activité du service et des données relatives aux déclarations et aux tendances observées.",
+      "category": "6. Institutions, textes et décisions cités",
+      "segment_ids": [
+        "S024"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Cour des comptes",
+      "definition": "Institution française chargée notamment de contrôler l’utilisation des fonds publics et d’évaluer des politiques publiques.",
+      "category": "6. Institutions, textes et décisions cités",
+      "segment_ids": [
+        "S042"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Partenariat public-privé",
+      "definition": "Forme de coopération entre acteurs publics et privés ; dans le contexte du podcast, le terme concerne notamment l’échange d’informations en matière de lutte contre le blanchiment.",
+      "category": "2. Droit pénal et principes juridiques",
+      "segment_ids": [
+        "S030"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Transparency International",
+      "definition": "Organisation non gouvernementale internationale qui travaille notamment sur la lutte contre la corruption et la transparence.",
+      "category": "6. Institutions, textes et décisions cités",
+      "segment_ids": [
+        "S027"
+      ],
+      "chunk": 1
+    }
+  ],
+  "rejected": [
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Il faudrait vraiment approfondir ces recherches.",
+        "who": null,
+        "when": null,
+        "quote": "Il faudrait vraiment approfondir ces recherches.",
+        "segments": [
+          "S049"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    }
+  ],
+  "status": "à valider",
+  "error": "",
+  "visited_nodes": [
+    "check_input",
+    "transcribe",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "write_minutes",
+    "done"
+  ],
+  "transitions": [
+    {
+      "from": "check_input",
+      "to": "transcribe",
+      "condition": "input_ok"
+    },
+    {
+      "from": "transcribe",
+      "to": "enrich",
+      "condition": "speech_found"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "write_minutes",
+      "condition": "all_passages_done"
+    },
+    {
+      "from": "write_minutes",
+      "to": "done",
+      "condition": "minutes_written"
+    }
+  ],
+  "timings": {
+    "asr_s": 24.9,
+    "llm_s": 15.88,
+    "llm_calls": 4
+  }
+}

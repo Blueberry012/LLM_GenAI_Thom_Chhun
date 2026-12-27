@@ -1,0 +1,380 @@
+{
+  "recording_id": "lcbft",
+  "source_pdf": "Audio 4_LCB_FT/Transcript Audio 4.pdf",
+  "turns": [
+    {
+      "text": "Bonjour à toutes et à tous, et bienvenue dans ce webinaire consacré à la lutte contre le blanchiment de capitaux et le financement du terrorisme, que l’on désigne généralement par l’acronyme LCB-FT.",
+      "speaker": null
+    },
+    {
+      "text": "Aujourd’hui, nous allons nous intéresser à la manière dont un établissement bancaire identifie les opérations potentiellement suspectes, évalue le risque associé à ses clients et exploite ses données pour améliorer l’efficacité de son dispositif de surveillance.",
+      "speaker": null
+    },
+    {
+      "text": "C’est un sujet qui se situe à la croisée de plusieurs domaines : la conformité réglementaire, la gestion des risques, l’analyse financière, les systèmes d’information et, de plus en plus, la Data Science.",
+      "speaker": null
+    },
+    {
+      "text": "Pour commencer, il faut distinguer deux notions. Le blanchiment de capitaux consiste à dissimuler l’origine illicite de fonds afin de leur donner une apparence légale. Le financement du terrorisme concerne, quant à lui, la collecte, la mise à disposition ou l’utilisation de fonds destinés à financer des activités terroristes. Les fonds concernés ne sont pas nécessairement issus d’une activité criminelle : c’est notamment leur destination qui peut poser problème.",
+      "speaker": null
+    },
+    {
+      "text": "Dans les deux cas, les établissements assujettis doivent mettre en oeuvre une approche fondée sur les risques, appelée risk-based approach. Cela signifie que les contrôles ne sont pas identiques pour tous les clients et toutes les opérations. Leur intensité dépend notamment du profil du client, de la nature de la relation d’affaires, des produits utilisés, des zones géographiques concernées et des opérations observées.",
+      "speaker": null
+    },
+    {
+      "text": "L’objectif n’est donc pas de considérer chaque transaction inhabituelle comme frauduleuse. Il s’agit de détecter les signaux qui méritent une analyse approfondie, de documenter les investigations et de prendre les mesures appropriées lorsque les soupçons sont suffisamment caractérisés.",
+      "speaker": null
+    },
+    {
+      "text": "Voyons maintenant comment ce dispositif fonctionne concrètement.",
+      "speaker": null
+    },
+    {
+      "text": "La première brique d’un dispositif LCB-FT repose sur le KYC, pour Know Your Customer, autrement dit la connaissance du client.",
+      "speaker": null
+    },
+    {
+      "text": "Lorsqu’une personne ouvre un compte bancaire, l’établissement doit recueillir et vérifier certaines informations permettant de connaître son identité, de comprendre sa situation et d’évaluer les risques associés à la relation d’affaires.",
+      "speaker": null
+    },
+    {
+      "text": "Pour un particulier, cela peut notamment concerner l’identité, l’adresse, l’activité professionnelle, la résidence fiscale et, selon le contexte, l’origine des fonds ou du patrimoine.",
+      "speaker": null
+    },
+    {
+      "text": "Pour une entreprise, le processus peut être plus complexe. Il faut comprendre la structure juridique, identifier les dirigeants, analyser l’actionnariat et déterminer qui exerce effectivement le contrôle de l’entité.",
+      "speaker": null
+    },
+    {
+      "text": "C’est ici qu’intervient la notion de bénéficiaire effectif. Il s’agit, selon les critères juridiques applicables, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, directement ou indirectement.",
+      "speaker": null
+    },
+    {
+      "text": "Imaginons une société commerciale détenue par plusieurs holdings, elles-mêmes établies dans différents pays. L’analyse du bénéficiaire effectif nécessite alors de remonter la chaîne de détention, de reconstituer les liens de contrôle et de vérifier que les informations recueillies sont cohérentes.",
+      "speaker": null
+    },
+    {
+      "text": "Cette étape peut faire appel à des registres officiels, à des documents d’identification et à des outils de filtrage spécialisés.",
+      "speaker": null
+    },
+    {
+      "text": "Un autre concept important est celui de PPE, ou personne politiquement exposée. En anglais, on parle de PEP, pour Politically Exposed Person. Il s’agit de personnes exerçant ou ayant exercé certaines fonctions publiques importantes, ainsi que, dans les conditions prévues par la réglementation, de membres de leur famille ou de personnes qui leur sont étroitement associées.",
+      "speaker": null
+    },
+    {
+      "text": "Le statut de PPE ne signifie pas qu’une personne a commis une infraction. Il constitue un facteur de risque qui peut justifier des mesures de vigilance renforcée.",
+      "speaker": null
+    },
+    {
+      "text": "Nous devons également distinguer la customer due diligence, souvent abrégée CDD, de l’enhanced due diligence, ou EDD. La première désigne les diligences de connaissance et de vigilance appliquées au client. La seconde correspond à des mesures de vigilance renforcée lorsque le niveau de risque le justifie.",
+      "speaker": null
+    },
+    {
+      "text": "Dans la pratique, ces informations ne sont pas toujours disponibles dans un seul système. Les données KYC peuvent être réparties entre un outil de gestion de la relation client, un référentiel client, un système documentaire et une plateforme de conformité.",
+      "speaker": null
+    },
+    {
+      "text": "Cette fragmentation pose un problème de qualité des données. Un client peut être enregistré sous plusieurs identifiants, son adresse peut être obsolète ou son activité professionnelle ne pas être correctement renseignée.",
+      "speaker": null
+    },
+    {
+      "text": "Il faut donc s’assurer que les données sont suffisamment complètes, exactes et à jour. Le processus de KYC refresh, ou actualisation du KYC, permet de revoir périodiquement les informations relatives aux clients, selon leur profil de risque et les obligations applicables.",
+      "speaker": null
+    },
+    {
+      "text": "Enfin, la notion de source of funds désigne l’origine des fonds utilisés dans une opération ou dans la relation d’affaires. La source of wealth renvoie plutôt à l’origine du patrimoine global d’une personne.",
+      "speaker": null
+    },
+    {
+      "text": "Cette distinction est importante. Comprendre d’où provient un virement de cinquante mille euros n’est pas exactement la même chose que comprendre comment un client a constitué un patrimoine de plusieurs millions d’euros.",
+      "speaker": null
+    },
+    {
+      "text": "Une fois les informations du client recueillies, l’établissement peut procéder à des opérations de screening, c’est-à-dire de filtrage par rapport à différentes listes et sources d’information.",
+      "speaker": null
+    },
+    {
+      "text": "Le sanctions screening consiste notamment à rechercher des correspondances avec les listes de sanctions financières applicables. Le filtrage peut également concerner certaines personnes politiquement exposées et d’autres catégories de personnes ou d’entités présentant un risque particulier.",
+      "speaker": null
+    },
+    {
+      "text": "Un point mérite notre attention : une correspondance informatique ne constitue pas automatiquement une correspondance réelle.",
+      "speaker": null
+    },
+    {
+      "text": "Prenons le cas d’un client appelé Jean Martin. Le système détecte un nom similaire dans une liste de surveillance. Pourtant, la personne figurant dans la liste peut avoir une autre date de naissance, une autre nationalité ou une autre adresse.",
+      "speaker": null
+    },
+    {
+      "text": "Nous sommes alors face à une potential match, c’est-à-dire une correspondance potentielle, qui doit être examinée.",
+      "speaker": null
+    },
+    {
+      "text": "Les outils utilisent différentes méthodes de rapprochement : comparaison exacte, normalisation des chaînes de caractères, recherche phonétique ou rapprochement approximatif, également appelé fuzzy matching.",
+      "speaker": null
+    },
+    {
+      "text": "La normalisation peut consister à supprimer certains accents, à uniformiser les majuscules ou à harmoniser les formats de noms. Le fuzzy matching permet, quant à lui, d’identifier des ressemblances malgré certaines différences d’orthographe.",
+      "speaker": null
+    },
+    {
+      "text": "Mais ces techniques peuvent générer des faux positifs, ou false positives. Il s’agit de résultats signalés par le système qui, après vérification, ne correspondent pas à une situation problématique.",
+      "speaker": null
+    },
+    {
+      "text": "À l’inverse, un faux négatif, ou false negative, correspond à une situation pertinente qui n’a pas été détectée par le dispositif.",
+      "speaker": null
+    },
+    {
+      "text": "L’enjeu consiste à trouver un équilibre entre la capacité de détection et le volume d’alertes à traiter.",
+      "speaker": null
+    },
+    {
+      "text": "Si les critères de screening sont trop larges, les analystes risquent de recevoir un nombre excessif d’alertes non pertinentes. S’ils sont trop restrictifs, certaines correspondances importantes peuvent passer inaperçues.",
+      "speaker": null
+    },
+    {
+      "text": "Il faut donc surveiller la qualité des règles de rapprochement, la pertinence des listes utilisées, leur fréquence de mise à jour et les résultats des contrôles.",
+      "speaker": null
+    },
+    {
+      "text": "Il faut aussi rappeler que le filtrage des sanctions et la surveillance des transactions sont deux mécanismes distincts. Le premier recherche notamment des correspondances avec des listes de personnes ou d’entités visées par des mesures restrictives. Le second cherche des comportements transactionnels inhabituels ou potentiellement suspects.",
+      "speaker": null
+    },
+    {
+      "text": "Ces mécanismes peuvent être complémentaires, mais ils ne répondent pas exactement aux mêmes objectifs.",
+      "speaker": null
+    },
+    {
+      "text": "Passons maintenant au transaction monitoring, autrement dit la surveillance des transactions.",
+      "speaker": null
+    },
+    {
+      "text": "Le principe consiste à analyser les opérations réalisées sur les comptes afin de détecter des comportements qui pourraient être incompatibles avec le profil connu du client ou présenter des caractéristiques associées à des typologies de blanchiment.",
+      "speaker": null
+    },
+    {
+      "text": "Les systèmes de surveillance s’appuient souvent sur des scénarios de détection, des règles métier et des seuils d’alerte.",
+      "speaker": null
+    },
+    {
+      "text": "Par exemple, une règle peut signaler une série de virements dont les montants, la fréquence ou les destinations présentent certaines caractéristiques.",
+      "speaker": null
+    },
+    {
+      "text": "Un autre scénario peut identifier des dépôts suivis rapidement de transferts vers plusieurs comptes, dans des conditions qui paraissent inhabituelles au regard du fonctionnement habituel du compte.",
+      "speaker": null
+    },
+    {
+      "text": "Il existe également des scénarios visant le fractionnement des opérations, parfois désigné par le terme anglais structuring. Cette pratique consiste à diviser des mouvements financiers en plusieurs transactions pour tenter d’éviter certains mécanismes de contrôle ou de déclaration.",
+      "speaker": null
+    },
+    {
+      "text": "Attention toutefois : le fractionnement n’est qu’une typologie possible. Plusieurs petites transactions ne sont pas, à elles seules, la preuve d’un blanchiment.",
+      "speaker": null
+    },
+    {
+      "text": "Pour interpréter correctement une alerte, il faut examiner le contexte, le profil client, l’historique transactionnel et les explications disponibles.",
+      "speaker": null
+    },
+    {
+      "text": "Prenons un exemple fictif. Une entreprise de conseil reçoit habituellement des virements mensuels de ses clients, pour des montants relativement stables. Sur une période de trois jours, elle reçoit soudainement vingt-sept virements provenant de personnes physiques, puis transfère presque immédiatement la majorité des sommes vers plusieurs comptes situés à l’étranger.",
+      "speaker": null
+    },
+    {
+      "text": "Le système de transaction monitoring déclenche une alerte parce que plusieurs caractéristiques s’écartent du comportement historique du compte.",
+      "speaker": null
+    },
+    {
+      "text": "L’analyste doit alors examiner les contreparties, les montants, les dates, les pays concernés et les motifs déclarés des paiements. Il doit aussi déterminer si ces opérations sont cohérentes avec l’activité économique de l’entreprise.",
+      "speaker": null
+    },
+    {
+      "text": "La notion de counterparty, ou contrepartie, désigne ici l’autre partie impliquée dans une transaction. L’analyse peut nécessiter une vérification des bénéficiaires, des donneurs d’ordre et des liens éventuels entre les différents comptes.",
+      "speaker": null
+    },
+    {
+      "text": "Le système peut également calculer un score de risque, ou risk score, à partir de plusieurs variables : fréquence des transactions, montants cumulés, pays de destination, catégorie de client et historique des alertes.",
+      "speaker": null
+    },
+    {
+      "text": "Ce score sert à prioriser les investigations. Il ne doit pas être interprété automatiquement comme une preuve de comportement criminel.",
+      "speaker": null
+    },
+    {
+      "text": "On distingue par ailleurs les contrôles fondés sur des règles déterministes et les méthodes plus avancées de détection d’anomalies.",
+      "speaker": null
+    },
+    {
+      "text": "Une règle déterministe peut, par exemple, déclencher une alerte lorsque plusieurs critères prédéfinis sont réunis. Un modèle statistique ou de Machine Learning peut, quant à lui, identifier des comportements atypiques à partir de données historiques.",
+      "speaker": null
+    },
+    {
+      "text": "Des techniques de clustering, de classification supervisée ou de détection d’anomalies peuvent contribuer à cette analyse. Leur pertinence dépend toutefois de la qualité des données, de la disponibilité des exemples étiquetés et de la capacité à expliquer les résultats.",
+      "speaker": null
+    },
+    {
+      "text": "Il faut également tenir compte du concept drift, c’est-à-dire de l’évolution des comportements observés au fil du temps. Un modèle entraîné sur des transactions historiques peut devenir moins performant si les habitudes des clients, les produits bancaires ou les méthodes utilisées par les criminels évoluent.",
+      "speaker": null
+    },
+    {
+      "text": "C’est pourquoi les scénarios et les modèles doivent être surveillés, évalués et ajustés dans un cadre de gouvernance approprié.",
+      "speaker": null
+    },
+    {
+      "text": "Une alerte générée par un système ne constitue que le point de départ de l’investigation.",
+      "speaker": null
+    },
+    {
+      "text": "Le dossier est généralement attribué à un analyste conformité ou à un spécialiste LCB-FT. Celui- ci rassemble les informations nécessaires, vérifie les éléments disponibles et documente son analyse.",
+      "speaker": null
+    },
+    {
+      "text": "Le processus peut comprendre plusieurs étapes : la qualification de l’alerte, l’analyse des transactions, l’examen du profil KYC, la consultation des documents justificatifs, la recherche de liens entre les contreparties et la formalisation d’une conclusion.",
+      "speaker": null
+    },
+    {
+      "text": "Il faut distinguer une alerte clôturée parce qu’elle est expliquée de manière satisfaisante d’une alerte qui nécessite une investigation complémentaire.",
+      "speaker": null
+    },
+    {
+      "text": "La première peut être qualifiée de false positive lorsque les vérifications établissent qu’elle ne correspond pas au risque recherché. Dans le second cas, l’analyste peut demander des informations complémentaires, transmettre le dossier à un niveau de contrôle supérieur ou procéder à une escalade vers une équipe spécialisée.",
+      "speaker": null
+    },
+    {
+      "text": "Le terme case management désigne les outils et les processus qui permettent de gérer ces dossiers d’investigation. Ils assurent notamment le suivi des alertes, l’attribution des responsabilités, la conservation des éléments examinés et la traçabilité des décisions.",
+      "speaker": null
+    },
+    {
+      "text": "Cette traçabilité est essentielle. Il faut pouvoir comprendre pourquoi une alerte a été clôturée, pourquoi une investigation a été approfondie et quelles informations ont été utilisées pour prendre une décision.",
+      "speaker": null
+    },
+    {
+      "text": "Si les soupçons sont caractérisés, l’établissement doit examiner ses obligations de déclaration. En France, TRACFIN, le service de renseignement financier national, reçoit notamment les déclarations de soupçon des professionnels assujettis.",
+      "speaker": null
+    },
+    {
+      "text": "Une déclaration de soupçon n’est pas une condamnation et ne signifie pas que l’infraction est définitivement établie. Elle permet de transmettre aux autorités compétentes des informations répondant aux critères légaux applicables.",
+      "speaker": null
+    },
+    {
+      "text": "Il ne faut donc pas confondre une alerte automatique, une suspicion analysée par un professionnel et une déclaration de soupçon effectivement transmise à TRACFIN.",
+      "speaker": null
+    },
+    {
+      "text": "Les obligations de confidentialité sont également fondamentales. Les informations relatives à une déclaration de soupçon ne peuvent pas être communiquées librement au client concerné. Les équipes doivent respecter les règles applicables, les procédures internes et les restrictions d’accès aux dossiers.",
+      "speaker": null
+    },
+    {
+      "text": "Enfin, il faut distinguer la déclaration de soupçon de la déclaration ou du traitement d’une opération au titre d’autres obligations réglementaires, notamment celles relatives aux sanctions financières ou au gel des avoirs. Ces mécanismes répondent à des cadres juridiques différents.",
+      "speaker": null
+    },
+    {
+      "text": "Nous allons terminer par la dimension Data, qui joue un rôle central dans la performance opérationnelle d’un dispositif LCB-FT.",
+      "speaker": null
+    },
+    {
+      "text": "Un établissement peut disposer d’outils de surveillance sophistiqués et de nombreux scénarios de détection, mais si les données d’entrée sont incomplètes, incohérentes ou obsolètes, la qualité des résultats sera compromise.",
+      "speaker": null
+    },
+    {
+      "text": "Il faut donc mettre en place des contrôles de Data Quality sur les données clients, les transactions, les contreparties et les référentiels utilisés par les outils de conformité.",
+      "speaker": null
+    },
+    {
+      "text": "Par exemple, un pays de résidence manquant, un identifiant client dupliqué, une date de naissance incorrecte ou un code de devise invalide peuvent perturber certains contrôles.",
+      "speaker": null
+    },
+    {
+      "text": "La normalisation des données permet de réduire certaines incohérences de format. La déduplication aide à identifier plusieurs enregistrements correspondant potentiellement à la même personne. La réconciliation permet de comparer les volumes ou les montants entre les systèmes sources et les plateformes de surveillance.",
+      "speaker": null
+    },
+    {
+      "text": "Nous devons aussi documenter le data lineage, c’est-à-dire le parcours des données entre leur système d’origine, les étapes de transformation et le résultat présenté dans l’outil de conformité.",
+      "speaker": null
+    },
+    {
+      "text": "Cette traçabilité permet de comprendre pourquoi une transaction a été analysée, quelles règles lui ont été appliquées et quelles données ont contribué au score de risque.",
+      "speaker": null
+    },
+    {
+      "text": "Pour piloter l’activité, plusieurs KPI peuvent être définis.",
+      "speaker": null
+    },
+    {
+      "text": "Le premier est le volume d’alertes générées sur une période donnée. Le deuxième est le délai moyen de traitement d’une alerte. Le troisième est le nombre de dossiers en attente, parfois appelé backlog.",
+      "speaker": null
+    },
+    {
+      "text": "Nous pouvons également suivre le taux de faux positifs, le taux de conversion des alertes en investigations approfondies et le taux d’alertes dépassant les délais internes de traitement.",
+      "speaker": null
+    },
+    {
+      "text": "Ces indicateurs doivent être interprétés avec prudence. Un taux élevé de clôture des alertes n’est pas nécessairement synonyme d’efficacité. Il peut refléter un grand nombre de faux positifs, mais aussi des différences dans les règles de qualification ou dans la complexité des dossiers.",
+      "speaker": null
+    },
+    {
+      "text": "Il faut donc analyser les résultats selon plusieurs dimensions : le type de client, le scénario de détection, le produit bancaire, la zone géographique et le niveau de risque.",
+      "speaker": null
+    },
+    {
+      "text": "L’objectif est d’identifier les règles peu pertinentes, de réduire les alertes inutiles sans dégrader la détection et d’améliorer l’allocation des ressources aux dossiers les plus importants.",
+      "speaker": null
+    },
+    {
+      "text": "Enfin, l’utilisation de modèles de Machine Learning nécessite une gouvernance spécifique. Les données d’entraînement doivent être contrôlées, les performances évaluées et les limites du modèle documentées. Il faut aussi examiner l’explicabilité, les biais éventuels et les risques liés aux changements de comportement.",
+      "speaker": null
+    },
+    {
+      "text": "Un modèle qui produit un score élevé doit pouvoir fournir des éléments compréhensibles permettant à l’analyste de poursuivre son investigation. La décision finale doit rester inscrite dans un processus de contrôle adapté, et ne pas être assimilée mécaniquement au résultat d’un algorithme.",
+      "speaker": null
+    },
+    {
+      "text": "Pour conclure ce webinaire, retenons que la LCB-FT repose sur plusieurs composantes complémentaires.",
+      "speaker": null
+    },
+    {
+      "text": "La première est la connaissance du client, avec le KYC, l’identification du bénéficiaire effectif et l’évaluation du risque associé à la relation d’affaires.",
+      "speaker": null
+    },
+    {
+      "text": "La deuxième est le screening, qui permet notamment de contrôler les correspondances avec les listes de sanctions et certaines catégories de personnes présentant un risque particulier.",
+      "speaker": null
+    },
+    {
+      "text": "La troisième est le transaction monitoring, qui analyse les opérations et génère des alertes à partir de scénarios, de règles métier ou de modèles analytiques.",
+      "speaker": null
+    },
+    {
+      "text": "La quatrième est l’investigation, qui permet de comprendre le contexte, de documenter les décisions et d’examiner les obligations de déclaration lorsque les soupçons sont caractérisés.",
+      "speaker": null
+    },
+    {
+      "text": "La cinquième est la qualité des données et la gouvernance des outils. Sans données fiables, règles documentées et contrôles adaptés, même un système sophistiqué peut produire des résultats insuffisants.",
+      "speaker": null
+    },
+    {
+      "text": "La difficulté consiste à détecter les situations pertinentes, à limiter les faux positifs, à éviter les faux négatifs et à garantir que les investigations sont réalisées dans des conditions conformes aux obligations applicables.",
+      "speaker": null
+    },
+    {
+      "text": "C’est cette combinaison entre expertise métier, réglementation, données et technologie qui permet de construire un dispositif de lutte contre le blanchiment de capitaux et le financement du terrorisme efficace et robuste.",
+      "speaker": null
+    },
+    {
+      "text": "Merci à toutes et à tous pour votre attention. Nous arrivons à la fin de ce webinaire consacré à la LCB-FT, à la surveillance des transactions et à l’exploitation des données au service de la conformité.",
+      "speaker": null
+    }
+  ],
+  "dropped": [
+    "Première partie — Le KYC et la connaissance du client",
+    "Deuxième partie — Le screening et les listes de surveillance",
+    "Troisième partie — Le transaction monitoring et la détection des opérations suspectes",
+    "Quatrième partie — L’investigation et la gestion des alertes",
+    "Cinquième partie — Les données, les indicateurs et l’amélioration du dispositif",
+    "Conclusion — Les points essentiels à retenir"
+  ],
+  "text": "Bonjour à toutes et à tous, et bienvenue dans ce webinaire consacré à la lutte contre le blanchiment de capitaux et le financement du terrorisme, que l’on désigne généralement par l’acronyme LCB-FT. Aujourd’hui, nous allons nous intéresser à la manière dont un établissement bancaire identifie les opérations potentiellement suspectes, évalue le risque associé à ses clients et exploite ses données pour améliorer l’efficacité de son dispositif de surveillance. C’est un sujet qui se situe à la croisée de plusieurs domaines : la conformité réglementaire, la gestion des risques, l’analyse financière, les systèmes d’information et, de plus en plus, la Data Science. Pour commencer, il faut distinguer deux notions. Le blanchiment de capitaux consiste à dissimuler l’origine illicite de fonds afin de leur donner une apparence légale. Le financement du terrorisme concerne, quant à lui, la collecte, la mise à disposition ou l’utilisation de fonds destinés à financer des activités terroristes. Les fonds concernés ne sont pas nécessairement issus d’une activité criminelle : c’est notamment leur destination qui peut poser problème. Dans les deux cas, les établissements assujettis doivent mettre en oeuvre une approche fondée sur les risques, appelée risk-based approach. Cela signifie que les contrôles ne sont pas identiques pour tous les clients et toutes les opérations. Leur intensité dépend notamment du profil du client, de la nature de la relation d’affaires, des produits utilisés, des zones géographiques concernées et des opérations observées. L’objectif n’est donc pas de considérer chaque transaction inhabituelle comme frauduleuse. Il s’agit de détecter les signaux qui méritent une analyse approfondie, de documenter les investigations et de prendre les mesures appropriées lorsque les soupçons sont suffisamment caractérisés. Voyons maintenant comment ce dispositif fonctionne concrètement. La première brique d’un dispositif LCB-FT repose sur le KYC, pour Know Your Customer, autrement dit la connaissance du client. Lorsqu’une personne ouvre un compte bancaire, l’établissement doit recueillir et vérifier certaines informations permettant de connaître son identité, de comprendre sa situation et d’évaluer les risques associés à la relation d’affaires. Pour un particulier, cela peut notamment concerner l’identité, l’adresse, l’activité professionnelle, la résidence fiscale et, selon le contexte, l’origine des fonds ou du patrimoine. Pour une entreprise, le processus peut être plus complexe. Il faut comprendre la structure juridique, identifier les dirigeants, analyser l’actionnariat et déterminer qui exerce effectivement le contrôle de l’entité. C’est ici qu’intervient la notion de bénéficiaire effectif. Il s’agit, selon les critères juridiques applicables, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, directement ou indirectement. Imaginons une société commerciale détenue par plusieurs holdings, elles-mêmes établies dans différents pays. L’analyse du bénéficiaire effectif nécessite alors de remonter la chaîne de détention, de reconstituer les liens de contrôle et de vérifier que les informations recueillies sont cohérentes. Cette étape peut faire appel à des registres officiels, à des documents d’identification et à des outils de filtrage spécialisés. Un autre concept important est celui de PPE, ou personne politiquement exposée. En anglais, on parle de PEP, pour Politically Exposed Person. Il s’agit de personnes exerçant ou ayant exercé certaines fonctions publiques importantes, ainsi que, dans les conditions prévues par la réglementation, de membres de leur famille ou de personnes qui leur sont étroitement associées. Le statut de PPE ne signifie pas qu’une personne a commis une infraction. Il constitue un facteur de risque qui peut justifier des mesures de vigilance renforcée. Nous devons également distinguer la customer due diligence, souvent abrégée CDD, de l’enhanced due diligence, ou EDD. La première désigne les diligences de connaissance et de vigilance appliquées au client. La seconde correspond à des mesures de vigilance renforcée lorsque le niveau de risque le justifie. Dans la pratique, ces informations ne sont pas toujours disponibles dans un seul système. Les données KYC peuvent être réparties entre un outil de gestion de la relation client, un référentiel client, un système documentaire et une plateforme de conformité. Cette fragmentation pose un problème de qualité des données. Un client peut être enregistré sous plusieurs identifiants, son adresse peut être obsolète ou son activité professionnelle ne pas être correctement renseignée. Il faut donc s’assurer que les données sont suffisamment complètes, exactes et à jour. Le processus de KYC refresh, ou actualisation du KYC, permet de revoir périodiquement les informations relatives aux clients, selon leur profil de risque et les obligations applicables. Enfin, la notion de source of funds désigne l’origine des fonds utilisés dans une opération ou dans la relation d’affaires. La source of wealth renvoie plutôt à l’origine du patrimoine global d’une personne. Cette distinction est importante. Comprendre d’où provient un virement de cinquante mille euros n’est pas exactement la même chose que comprendre comment un client a constitué un patrimoine de plusieurs millions d’euros. Une fois les informations du client recueillies, l’établissement peut procéder à des opérations de screening, c’est-à-dire de filtrage par rapport à différentes listes et sources d’information. Le sanctions screening consiste notamment à rechercher des correspondances avec les listes de sanctions financières applicables. Le filtrage peut également concerner certaines personnes politiquement exposées et d’autres catégories de personnes ou d’entités présentant un risque particulier. Un point mérite notre attention : une correspondance informatique ne constitue pas automatiquement une correspondance réelle. Prenons le cas d’un client appelé Jean Martin. Le système détecte un nom similaire dans une liste de surveillance. Pourtant, la personne figurant dans la liste peut avoir une autre date de naissance, une autre nationalité ou une autre adresse. Nous sommes alors face à une potential match, c’est-à-dire une correspondance potentielle, qui doit être examinée. Les outils utilisent différentes méthodes de rapprochement : comparaison exacte, normalisation des chaînes de caractères, recherche phonétique ou rapprochement approximatif, également appelé fuzzy matching. La normalisation peut consister à supprimer certains accents, à uniformiser les majuscules ou à harmoniser les formats de noms. Le fuzzy matching permet, quant à lui, d’identifier des ressemblances malgré certaines différences d’orthographe. Mais ces techniques peuvent générer des faux positifs, ou false positives. Il s’agit de résultats signalés par le système qui, après vérification, ne correspondent pas à une situation problématique. À l’inverse, un faux négatif, ou false negative, correspond à une situation pertinente qui n’a pas été détectée par le dispositif. L’enjeu consiste à trouver un équilibre entre la capacité de détection et le volume d’alertes à traiter. Si les critères de screening sont trop larges, les analystes risquent de recevoir un nombre excessif d’alertes non pertinentes. S’ils sont trop restrictifs, certaines correspondances importantes peuvent passer inaperçues. Il faut donc surveiller la qualité des règles de rapprochement, la pertinence des listes utilisées, leur fréquence de mise à jour et les résultats des contrôles. Il faut aussi rappeler que le filtrage des sanctions et la surveillance des transactions sont deux mécanismes distincts. Le premier recherche notamment des correspondances avec des listes de personnes ou d’entités visées par des mesures restrictives. Le second cherche des comportements transactionnels inhabituels ou potentiellement suspects. Ces mécanismes peuvent être complémentaires, mais ils ne répondent pas exactement aux mêmes objectifs. Passons maintenant au transaction monitoring, autrement dit la surveillance des transactions. Le principe consiste à analyser les opérations réalisées sur les comptes afin de détecter des comportements qui pourraient être incompatibles avec le profil connu du client ou présenter des caractéristiques associées à des typologies de blanchiment. Les systèmes de surveillance s’appuient souvent sur des scénarios de détection, des règles métier et des seuils d’alerte. Par exemple, une règle peut signaler une série de virements dont les montants, la fréquence ou les destinations présentent certaines caractéristiques. Un autre scénario peut identifier des dépôts suivis rapidement de transferts vers plusieurs comptes, dans des conditions qui paraissent inhabituelles au regard du fonctionnement habituel du compte. Il existe également des scénarios visant le fractionnement des opérations, parfois désigné par le terme anglais structuring. Cette pratique consiste à diviser des mouvements financiers en plusieurs transactions pour tenter d’éviter certains mécanismes de contrôle ou de déclaration. Attention toutefois : le fractionnement n’est qu’une typologie possible. Plusieurs petites transactions ne sont pas, à elles seules, la preuve d’un blanchiment. Pour interpréter correctement une alerte, il faut examiner le contexte, le profil client, l’historique transactionnel et les explications disponibles. Prenons un exemple fictif. Une entreprise de conseil reçoit habituellement des virements mensuels de ses clients, pour des montants relativement stables. Sur une période de trois jours, elle reçoit soudainement vingt-sept virements provenant de personnes physiques, puis transfère presque immédiatement la majorité des sommes vers plusieurs comptes situés à l’étranger. Le système de transaction monitoring déclenche une alerte parce que plusieurs caractéristiques s’écartent du comportement historique du compte. L’analyste doit alors examiner les contreparties, les montants, les dates, les pays concernés et les motifs déclarés des paiements. Il doit aussi déterminer si ces opérations sont cohérentes avec l’activité économique de l’entreprise. La notion de counterparty, ou contrepartie, désigne ici l’autre partie impliquée dans une transaction. L’analyse peut nécessiter une vérification des bénéficiaires, des donneurs d’ordre et des liens éventuels entre les différents comptes. Le système peut également calculer un score de risque, ou risk score, à partir de plusieurs variables : fréquence des transactions, montants cumulés, pays de destination, catégorie de client et historique des alertes. Ce score sert à prioriser les investigations. Il ne doit pas être interprété automatiquement comme une preuve de comportement criminel. On distingue par ailleurs les contrôles fondés sur des règles déterministes et les méthodes plus avancées de détection d’anomalies. Une règle déterministe peut, par exemple, déclencher une alerte lorsque plusieurs critères prédéfinis sont réunis. Un modèle statistique ou de Machine Learning peut, quant à lui, identifier des comportements atypiques à partir de données historiques. Des techniques de clustering, de classification supervisée ou de détection d’anomalies peuvent contribuer à cette analyse. Leur pertinence dépend toutefois de la qualité des données, de la disponibilité des exemples étiquetés et de la capacité à expliquer les résultats. Il faut également tenir compte du concept drift, c’est-à-dire de l’évolution des comportements observés au fil du temps. Un modèle entraîné sur des transactions historiques peut devenir moins performant si les habitudes des clients, les produits bancaires ou les méthodes utilisées par les criminels évoluent. C’est pourquoi les scénarios et les modèles doivent être surveillés, évalués et ajustés dans un cadre de gouvernance approprié. Une alerte générée par un système ne constitue que le point de départ de l’investigation. Le dossier est généralement attribué à un analyste conformité ou à un spécialiste LCB-FT. Celui- ci rassemble les informations nécessaires, vérifie les éléments disponibles et documente son analyse. Le processus peut comprendre plusieurs étapes : la qualification de l’alerte, l’analyse des transactions, l’examen du profil KYC, la consultation des documents justificatifs, la recherche de liens entre les contreparties et la formalisation d’une conclusion. Il faut distinguer une alerte clôturée parce qu’elle est expliquée de manière satisfaisante d’une alerte qui nécessite une investigation complémentaire. La première peut être qualifiée de false positive lorsque les vérifications établissent qu’elle ne correspond pas au risque recherché. Dans le second cas, l’analyste peut demander des informations complémentaires, transmettre le dossier à un niveau de contrôle supérieur ou procéder à une escalade vers une équipe spécialisée. Le terme case management désigne les outils et les processus qui permettent de gérer ces dossiers d’investigation. Ils assurent notamment le suivi des alertes, l’attribution des responsabilités, la conservation des éléments examinés et la traçabilité des décisions. Cette traçabilité est essentielle. Il faut pouvoir comprendre pourquoi une alerte a été clôturée, pourquoi une investigation a été approfondie et quelles informations ont été utilisées pour prendre une décision. Si les soupçons sont caractérisés, l’établissement doit examiner ses obligations de déclaration. En France, TRACFIN, le service de renseignement financier national, reçoit notamment les déclarations de soupçon des professionnels assujettis. Une déclaration de soupçon n’est pas une condamnation et ne signifie pas que l’infraction est définitivement établie. Elle permet de transmettre aux autorités compétentes des informations répondant aux critères légaux applicables. Il ne faut donc pas confondre une alerte automatique, une suspicion analysée par un professionnel et une déclaration de soupçon effectivement transmise à TRACFIN. Les obligations de confidentialité sont également fondamentales. Les informations relatives à une déclaration de soupçon ne peuvent pas être communiquées librement au client concerné. Les équipes doivent respecter les règles applicables, les procédures internes et les restrictions d’accès aux dossiers. Enfin, il faut distinguer la déclaration de soupçon de la déclaration ou du traitement d’une opération au titre d’autres obligations réglementaires, notamment celles relatives aux sanctions financières ou au gel des avoirs. Ces mécanismes répondent à des cadres juridiques différents. Nous allons terminer par la dimension Data, qui joue un rôle central dans la performance opérationnelle d’un dispositif LCB-FT. Un établissement peut disposer d’outils de surveillance sophistiqués et de nombreux scénarios de détection, mais si les données d’entrée sont incomplètes, incohérentes ou obsolètes, la qualité des résultats sera compromise. Il faut donc mettre en place des contrôles de Data Quality sur les données clients, les transactions, les contreparties et les référentiels utilisés par les outils de conformité. Par exemple, un pays de résidence manquant, un identifiant client dupliqué, une date de naissance incorrecte ou un code de devise invalide peuvent perturber certains contrôles. La normalisation des données permet de réduire certaines incohérences de format. La déduplication aide à identifier plusieurs enregistrements correspondant potentiellement à la même personne. La réconciliation permet de comparer les volumes ou les montants entre les systèmes sources et les plateformes de surveillance. Nous devons aussi documenter le data lineage, c’est-à-dire le parcours des données entre leur système d’origine, les étapes de transformation et le résultat présenté dans l’outil de conformité. Cette traçabilité permet de comprendre pourquoi une transaction a été analysée, quelles règles lui ont été appliquées et quelles données ont contribué au score de risque. Pour piloter l’activité, plusieurs KPI peuvent être définis. Le premier est le volume d’alertes générées sur une période donnée. Le deuxième est le délai moyen de traitement d’une alerte. Le troisième est le nombre de dossiers en attente, parfois appelé backlog. Nous pouvons également suivre le taux de faux positifs, le taux de conversion des alertes en investigations approfondies et le taux d’alertes dépassant les délais internes de traitement. Ces indicateurs doivent être interprétés avec prudence. Un taux élevé de clôture des alertes n’est pas nécessairement synonyme d’efficacité. Il peut refléter un grand nombre de faux positifs, mais aussi des différences dans les règles de qualification ou dans la complexité des dossiers. Il faut donc analyser les résultats selon plusieurs dimensions : le type de client, le scénario de détection, le produit bancaire, la zone géographique et le niveau de risque. L’objectif est d’identifier les règles peu pertinentes, de réduire les alertes inutiles sans dégrader la détection et d’améliorer l’allocation des ressources aux dossiers les plus importants. Enfin, l’utilisation de modèles de Machine Learning nécessite une gouvernance spécifique. Les données d’entraînement doivent être contrôlées, les performances évaluées et les limites du modèle documentées. Il faut aussi examiner l’explicabilité, les biais éventuels et les risques liés aux changements de comportement. Un modèle qui produit un score élevé doit pouvoir fournir des éléments compréhensibles permettant à l’analyste de poursuivre son investigation. La décision finale doit rester inscrite dans un processus de contrôle adapté, et ne pas être assimilée mécaniquement au résultat d’un algorithme. Pour conclure ce webinaire, retenons que la LCB-FT repose sur plusieurs composantes complémentaires. La première est la connaissance du client, avec le KYC, l’identification du bénéficiaire effectif et l’évaluation du risque associé à la relation d’affaires. La deuxième est le screening, qui permet notamment de contrôler les correspondances avec les listes de sanctions et certaines catégories de personnes présentant un risque particulier. La troisième est le transaction monitoring, qui analyse les opérations et génère des alertes à partir de scénarios, de règles métier ou de modèles analytiques. La quatrième est l’investigation, qui permet de comprendre le contexte, de documenter les décisions et d’examiner les obligations de déclaration lorsque les soupçons sont caractérisés. La cinquième est la qualité des données et la gouvernance des outils. Sans données fiables, règles documentées et contrôles adaptés, même un système sophistiqué peut produire des résultats insuffisants. La difficulté consiste à détecter les situations pertinentes, à limiter les faux positifs, à éviter les faux négatifs et à garantir que les investigations sont réalisées dans des conditions conformes aux obligations applicables. C’est cette combinaison entre expertise métier, réglementation, données et technologie qui permet de construire un dispositif de lutte contre le blanchiment de capitaux et le financement du terrorisme efficace et robuste. Merci à toutes et à tous pour votre attention. Nous arrivons à la fin de ce webinaire consacré à la LCB-FT, à la surveillance des transactions et à l’exploitation des données au service de la conformité.",
+  "n_words": 2756
+}

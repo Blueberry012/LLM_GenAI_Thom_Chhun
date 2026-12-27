@@ -1,0 +1,27 @@
+[00:01] Et il me semble que CB veut dire carte bleue et que c'est une marque française de moyens de paiement concurrent de Visa, mais je n'ai pas le système en tête exactement.
+[00:13] Contrairement à ce qu'on peut croire, CB, ça ne veut pas dire carte bleue, mais groupement de cartes bancaires.
+[00:19] Carte bleue, c'était la marque de la première carte de paiement française.
+[00:24] Elle a été absorbée par Visa en 2010.
+[00:30] Autres instruments de paiement recensés dans la loi,
+[00:33] les virements, les prélèvements, les chèques, les titres de restaurant et la monnaie électronique.
+[00:40] Par exemple, l'argent stocké sur une carte cadeau.
+[00:43] Ces instruments peuvent être conjugués à des solutions de paiement qui peuvent prendre plusieurs formes.
+[00:50] Les portefeuilles électroniques de Google Pay ou Paypal, qui stockent une version dématérialisée de nos cartes bancaires.
+[00:57] La solution de paiement mobile Lydia, qui propose de faire des virements à partir de nos numéros de téléphone au lieu de nos coordonnées bancaires.
+[01:06] ou encore Wiro, une solution de paiement instantanée de compte à compte
+[01:10] à partir d'un numéro de téléphone ou d'un e-mail.
+[01:15] À chaque fois qu'un instrument et une solution de paiement sont utilisés,
+[01:19] les intermédiaires sont rémunérés.
+[01:21] C'est notamment pour ça que certaines banques proposent des cartes gratuites,
+[01:26] parce qu'elles sont très heureuses de vous compter parmi leurs clients, mais pas que.
+[01:30] C'est aussi parce qu'elles perçoivent des frais, dits d'interchange, à chaque fois que la dite carte est utilisée.
+[01:37] Et les données liées à nos paiements sont aussi une source d'enrichissement.
+[01:45] Comme les coûts liés à l'utilisation des instruments et des solutions de paiement ne sont pas toujours visibles pour nous, les utilisateurs,
+[01:52] ce sont d'autres critères que le prix qui vont nous orienter à choisir de régler de telle ou telle façon.
+[01:58] PayPal, je m'en sers pas mal pour tout ce qui est abonnement type Netflix, etc.
+[02:03] Parce que si je change de carte bleue, comme ça arrivait récemment,
+[02:06] je change juste mes cartes bleues dans Paypal et ça change du coup
+[02:08] le moyen de paiement, enfin je veux dire automatiquement,
+[02:10] ce qui est vide, tout le côté, l'abonnement n'est pas reconduit
+[02:14] parce que j'ai oublié de changer la carte bleue sur tel ou tel service.
+[02:18] C'est vachement pratique.

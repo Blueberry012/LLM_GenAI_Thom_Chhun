@@ -1,0 +1,593 @@
+{
+  "meeting_id": "ep1_cartes_1",
+  "glossary": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\glossaries\\glossary_podcasts.json",
+  "part": "EPISODE I",
+  "audio": null,
+  "transcript": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\results\\transcription\\baseline\\ep1_cartes_1.json",
+  "enrichment": "systematic",
+  "llm": "qwen3:4b",
+  "chunk_seconds": 90.0,
+  "segments": [
+    {
+      "id": "S001",
+      "start": 0.79,
+      "end": 11.73,
+      "text": "Et il me semble que CB veut dire carte bleue et que c'est une marque française de moyens de paiement concurrent de Visa, mais je n'ai pas le système en tête exactement."
+    },
+    {
+      "id": "S002",
+      "start": 13.03,
+      "end": 18.75,
+      "text": "Contrairement à ce qu'on peut croire, CB, ça ne veut pas dire carte bleue, mais groupement de cartes bancaires."
+    },
+    {
+      "id": "S003",
+      "start": 19.49,
+      "end": 23.15,
+      "text": "Carte bleue, c'était la marque de la première carte de paiement française."
+    },
+    {
+      "id": "S004",
+      "start": 23.9,
+      "end": 26.28,
+      "text": "Elle a été absorbée par Visa en 2010."
+    },
+    {
+      "id": "S005",
+      "start": 29.56,
+      "end": 32.46,
+      "text": "Autres instruments de paiement recensés dans la loi,"
+    },
+    {
+      "id": "S006",
+      "start": 33.18,
+      "end": 38.98,
+      "text": "les virements, les prélèvements, les chèques, les titres de restaurant et la monnaie électronique."
+    },
+    {
+      "id": "S007",
+      "start": 39.58,
+      "end": 42.54,
+      "text": "Par exemple, l'argent stocké sur une carte cadeau."
+    },
+    {
+      "id": "S008",
+      "start": 43.35,
+      "end": 48.93,
+      "text": "Ces instruments peuvent être conjugués à des solutions de paiement qui peuvent prendre plusieurs formes."
+    },
+    {
+      "id": "S009",
+      "start": 49.99,
+      "end": 56.85,
+      "text": "Les portefeuilles électroniques de Google Pay ou Paypal, qui stockent une version dématérialisée de nos cartes bancaires."
+    },
+    {
+      "id": "S010",
+      "start": 57.07,
+      "end": 65.21,
+      "text": "La solution de paiement mobile Lydia, qui propose de faire des virements à partir de nos numéros de téléphone au lieu de nos coordonnées bancaires."
+    },
+    {
+      "id": "S011",
+      "start": 65.82,
+      "end": 69.9,
+      "text": "ou encore Wiro, une solution de paiement instantanée de compte à compte"
+    },
+    {
+      "id": "S012",
+      "start": 69.9,
+      "end": 72.62,
+      "text": "à partir d'un numéro de téléphone ou d'un e-mail."
+    },
+    {
+      "id": "S013",
+      "start": 74.76,
+      "end": 78.9,
+      "text": "À chaque fois qu'un instrument et une solution de paiement sont utilisés,"
+    },
+    {
+      "id": "S014",
+      "start": 78.92,
+      "end": 80.9,
+      "text": "les intermédiaires sont rémunérés."
+    },
+    {
+      "id": "S015",
+      "start": 81.12,
+      "end": 85.54,
+      "text": "C'est notamment pour ça que certaines banques proposent des cartes gratuites,"
+    },
+    {
+      "id": "S016",
+      "start": 86.1,
+      "end": 89.76,
+      "text": "parce qu'elles sont très heureuses de vous compter parmi leurs clients, mais pas que."
+    },
+    {
+      "id": "S017",
+      "start": 90.49,
+      "end": 96.27,
+      "text": "C'est aussi parce qu'elles perçoivent des frais, dits d'interchange, à chaque fois que la dite carte est utilisée."
+    },
+    {
+      "id": "S018",
+      "start": 96.69,
+      "end": 100.73,
+      "text": "Et les données liées à nos paiements sont aussi une source d'enrichissement."
+    },
+    {
+      "id": "S019",
+      "start": 104.54,
+      "end": 111.3,
+      "text": "Comme les coûts liés à l'utilisation des instruments et des solutions de paiement ne sont pas toujours visibles pour nous, les utilisateurs,"
+    },
+    {
+      "id": "S020",
+      "start": 112.08,
+      "end": 117.4,
+      "text": "ce sont d'autres critères que le prix qui vont nous orienter à choisir de régler de telle ou telle façon."
+    },
+    {
+      "id": "S021",
+      "start": 118.04,
+      "end": 122.32,
+      "text": "PayPal, je m'en sers pas mal pour tout ce qui est abonnement type Netflix, etc."
+    },
+    {
+      "id": "S022",
+      "start": 122.99,
+      "end": 125.75,
+      "text": "Parce que si je change de carte bleue, comme ça arrivait récemment,"
+    },
+    {
+      "id": "S023",
+      "start": 125.79,
+      "end": 127.81,
+      "text": "je change juste mes cartes bleues dans Paypal et ça change du coup"
+    },
+    {
+      "id": "S024",
+      "start": 127.81,
+      "end": 130.33,
+      "text": "le moyen de paiement, enfin je veux dire automatiquement,"
+    },
+    {
+      "id": "S025",
+      "start": 130.39,
+      "end": 133.61,
+      "text": "ce qui est vide, tout le côté, l'abonnement n'est pas reconduit"
+    },
+    {
+      "id": "S026",
+      "start": 133.61,
+      "end": 137.35,
+      "text": "parce que j'ai oublié de changer la carte bleue sur tel ou tel service."
+    },
+    {
+      "id": "S027",
+      "start": 137.53,
+      "end": 138.07,
+      "text": "C'est vachement pratique."
+    }
+  ],
+  "chunks": [
+    [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016"
+    ],
+    [
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026",
+      "S027"
+    ]
+  ],
+  "current_chunk": 2,
+  "summary": [
+    {
+      "text": "CB ne signifie pas « carte bleue » mais « groupement de cartes bancaires »",
+      "segment_ids": [
+        "S002"
+      ]
+    },
+    {
+      "text": "Carte bleue était la marque française de la première carte de paiement",
+      "segment_ids": [
+        "S003"
+      ]
+    },
+    {
+      "text": "Carte bleue a été absorbée par Visa en 2010",
+      "segment_ids": [
+        "S004"
+      ]
+    },
+    {
+      "text": "Les instruments de paiement recensés incluent les virements, prélèvements, chèques, titres de restaurant et la monnaie électronique",
+      "segment_ids": [
+        "S005",
+        "S006"
+      ]
+    },
+    {
+      "text": "Les portefeuilles électroniques (Google Pay, PayPal) stockent des cartes bancaires dématérialisées",
+      "segment_ids": [
+        "S009"
+      ]
+    },
+    {
+      "text": "Lydia permet des virements via le numéro de téléphone au lieu des coordonnées bancaires",
+      "segment_ids": [
+        "S010"
+      ]
+    },
+    {
+      "text": "Wiro offre des paiements instantanés entre comptes à partir d'un numéro de téléphone ou d'un e-mail",
+      "segment_ids": [
+        "S011",
+        "S012"
+      ]
+    },
+    {
+      "text": "Les intermédiaires sont rémunérés chaque fois qu'un instrument et une solution de paiement sont utilisés",
+      "segment_ids": [
+        "S013",
+        "S014"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "type": "action",
+      "what": "Modifier les cartes bleues dans PayPal pour changer automatiquement le moyen de paiement",
+      "who": null,
+      "when": null,
+      "quote": "je change juste mes cartes bleues dans Paypal et ça change du coup",
+      "segment_ids": [
+        "S023"
+      ],
+      "start": 125.79,
+      "end": 127.81,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    }
+  ],
+  "enrichments": [
+    {
+      "term": "Apple Pay / Google Pay",
+      "definition": "Services permettant d’effectuer des paiements à partir d’un appareil compatible.",
+      "category": "5. Marques et termes à reconnaître à l’oral",
+      "segment_ids": [
+        "S009"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "CB",
+      "definition": "Groupement Cartes Bancaires, réseau français de paiement par carte. Le podcast précise que le sigle ne signifie pas « carte bleue ».",
+      "category": "2. Réseaux, solutions et intermédiaires",
+      "segment_ids": [
+        "S001",
+        "S002"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Carte bancaire",
+      "definition": "Carte permettant de réaliser des paiements et, selon le contrat, des retraits.",
+      "category": "1. Instruments et moyens de paiement",
+      "segment_ids": [
+        "S002",
+        "S009"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Carte bleue",
+      "definition": "Ancienne marque française de carte de paiement, distincte du sigle CB tel qu’expliqué dans le podcast.",
+      "category": "5. Marques et termes à reconnaître à l’oral",
+      "segment_ids": [
+        "S001",
+        "S002",
+        "S003"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Instrument de paiement",
+      "definition": "Dispositif ou procédure permettant d’initier un paiement, par exemple une carte, un virement, un prélèvement ou un chèque.",
+      "category": "1. Instruments et moyens de paiement",
+      "segment_ids": [
+        "S005"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Intermédiaire",
+      "definition": "Acteur intervenant dans la chaîne de paiement et contribuant à l’autorisation, au traitement, au transfert ou au règlement.",
+      "category": "3. Frais et modèle économique",
+      "segment_ids": [
+        "S014"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Lydia",
+      "definition": "Solution de paiement mentionnée dans le document.",
+      "category": "5. Marques et termes à reconnaître à l’oral",
+      "segment_ids": [
+        "S010"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Monnaie électronique",
+      "definition": "Valeur monétaire stockée sous forme électronique, par exemple sur certains supports ou comptes de paiement.",
+      "category": "1. Instruments et moyens de paiement",
+      "segment_ids": [
+        "S006"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Moyen de paiement",
+      "definition": "Expression courante désignant le moyen utilisé pour régler un achat ; le podcast emploie notamment cette expression pour parler de la carte et des solutions de paiement.",
+      "category": "1. Instruments et moyens de paiement",
+      "segment_ids": [
+        "S001"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "PayPal",
+      "definition": "Service de paiement en ligne cité comme portefeuille ou solution de paiement.",
+      "category": "5. Marques et termes à reconnaître à l’oral",
+      "segment_ids": [
+        "S009"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Portefeuille électronique",
+      "definition": "Service qui conserve de manière dématérialisée des informations de paiement et facilite les transactions.",
+      "category": "2. Réseaux, solutions et intermédiaires",
+      "segment_ids": [
+        "S009"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Prélèvement",
+      "definition": "Opération par laquelle un bénéficiaire demande le transfert d’une somme depuis le compte du payeur, avec son autorisation.",
+      "category": "1. Instruments et moyens de paiement",
+      "segment_ids": [
+        "S006"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Solution de paiement",
+      "definition": "Service ou interface facilitant l’utilisation d’un instrument de paiement, par exemple un portefeuille électronique.",
+      "category": "2. Réseaux, solutions et intermédiaires",
+      "segment_ids": [
+        "S008",
+        "S010",
+        "S011",
+        "S013"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Virement",
+      "definition": "Transfert d’argent d’un compte à un autre.",
+      "category": "1. Instruments et moyens de paiement",
+      "segment_ids": [
+        "S006",
+        "S010"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Visa / Mastercard",
+      "definition": "Réseaux internationaux de cartes de paiement mentionnés dans l’épisode.",
+      "category": "2. Réseaux, solutions et intermédiaires",
+      "segment_ids": [
+        "S001",
+        "S004"
+      ],
+      "chunk": 0
+    },
+    {
+      "term": "Carte bleue",
+      "definition": "Ancienne marque française de carte de paiement, distincte du sigle CB tel qu’expliqué dans le podcast.",
+      "category": "5. Marques et termes à reconnaître à l’oral",
+      "segment_ids": [
+        "S022",
+        "S023",
+        "S026"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Moyen de paiement",
+      "definition": "Expression courante désignant le moyen utilisé pour régler un achat ; le podcast emploie notamment cette expression pour parler de la carte et des solutions de paiement.",
+      "category": "1. Instruments et moyens de paiement",
+      "segment_ids": [
+        "S024"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "PayPal",
+      "definition": "Service de paiement en ligne cité comme portefeuille ou solution de paiement.",
+      "category": "5. Marques et termes à reconnaître à l’oral",
+      "segment_ids": [
+        "S021",
+        "S023"
+      ],
+      "chunk": 1
+    },
+    {
+      "term": "Solution de paiement",
+      "definition": "Service ou interface facilitant l’utilisation d’un instrument de paiement, par exemple un portefeuille électronique.",
+      "category": "2. Réseaux, solutions et intermédiaires",
+      "segment_ids": [
+        "S019"
+      ],
+      "chunk": 1
+    }
+  ],
+  "rejected": [
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "Certaines banques proposent des cartes gratuites pour compenser les frais des intermédiaires",
+        "segments": [
+          "S015",
+          "S016"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "extract",
+      "chunk": 0,
+      "reason": "recopie du passage",
+      "items": 16
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Quels sont les critères utilisés pour choisir le moyen de paiement ?",
+        "who": null,
+        "when": null,
+        "quote": "ce sont d'autres critères que le prix qui vont nous orienter à choisir de régler de telle ou telle façon.",
+        "segments": [
+          "S019",
+          "S020"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    },
+    {
+      "skill": "extract",
+      "chunk": 1,
+      "item": {
+        "type": "open_question",
+        "what": "Pourquoi les utilisateurs oublient-ils de changer la carte bleue sur certains services ?",
+        "who": null,
+        "when": null,
+        "quote": "parce que j'ai oublié de changer la carte bleue sur tel ou tel service.",
+        "segments": [
+          "S026"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    }
+  ],
+  "status": "à valider",
+  "error": "",
+  "visited_nodes": [
+    "check_input",
+    "transcribe",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "write_minutes",
+    "done"
+  ],
+  "transitions": [
+    {
+      "from": "check_input",
+      "to": "transcribe",
+      "condition": "input_ok"
+    },
+    {
+      "from": "transcribe",
+      "to": "enrich",
+      "condition": "speech_found"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "write_minutes",
+      "condition": "all_passages_done"
+    },
+    {
+      "from": "write_minutes",
+      "to": "done",
+      "condition": "minutes_written"
+    }
+  ],
+  "timings": {
+    "asr_s": 17.0,
+    "llm_s": 40.23,
+    "llm_calls": 5
+  }
+}

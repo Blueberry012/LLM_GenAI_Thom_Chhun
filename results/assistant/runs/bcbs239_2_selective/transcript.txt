@@ -1,0 +1,31 @@
+[00:01] Pour que ces analyses soient pertinentes, les données utilisées doivent être suffisamment fiables et les hypothèses clairement documentées.
+[00:10] Les reportings doivent aussi permettre d'identifier les limites des données disponibles, les approximations utilisées et les éventuelles lacunes dans la couverture de risque.
+[00:25] Donc, une donnée manquante ne doit pas être dissimulée derrière un indicateur consolidé.
+[00:31] Son impact doit être évalué, documenté et communiqué au destinataire.
+[00:37] Pour conclure, je propose de structurer notre plan d'action autour de quatre priorités.
+[00:44] La première consiste à renforcer la gouvernance des données critiques.
+[00:49] en identifiant les data owners, les data stewards et les responsabilités de chaque équipe.
+[00:56] La deuxième consiste à améliorer la documentation,
+[00:59] c'est-à-dire nous devons disposer de définitions métiers communes,
+[01:05] d'un dictionnaire de données, d'une cartographie des systèmes sources
+[01:10] et d'une traçabilité des transformations.
+[01:14] La troisième priorité concerne les contrôles de qualité. Nous devons formaliser les règles de validation, suivre les indicateurs de qualité et organiser la remédiation des anomènes.
+[01:28] Enfin, la quatrième priorité consiste à améliorer la capacité d'agrégation et de reporting, notamment pour répondre aux demandes urgentes et disposer
+[01:39] d'une vision consolidée des risques.
+[01:43] Ces actions doivent être hiérarchisées selon la criticité des données,
+[01:48] le niveau de risque associé et les difficultés techniques rencontrées.
+[01:54] Pour également définir des indicateurs de suivi,
+[01:57] un calendrier de mise en œuvre et des modalités de gouvernance permettant
+[02:02] de suivre les progrès réalisés.
+[02:06] Enfin, rappelons que BCBS 239
+[02:10] ne se résume pas à un projet informatique.
+[02:14] Il s'agit d'un dispositif qui mobilise les métiers,
+[02:18] la fonction risque, la finance,
+[02:20] la gouvernance des données et la DSEE.
+[02:24] La conformité repose sur la combinaison
+[02:27] de responsabilités clairement définies, de processus robustes, d'une architecture adaptée et de données de qualité.
+[02:38] Notre objectif final est de permettre à la banque de prendre des décisions éclairées à partir d'informations fiables,
+[02:47] disponibles au bon moment et suffisamment complètes pour identifier.
+[02:52] et mesurer, ainsi que piloter tous ces risques-là.
+[02:59] Merci à tous pour votre participation.
+[03:01] Nous pouvons maintenant passer aux questions et définir les prochaines étapes.

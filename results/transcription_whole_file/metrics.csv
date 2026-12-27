@@ -1,0 +1,33 @@
+variant,excerpt_id,split,duration_s,seconds,rtf,prompt_terms,wer,hits,substitutions,deletions,insertions,ref_words,terms_expected,terms_found,terms_invented,term_recall,missed_terms
+baseline,bcbs239_1,dev,196.76,46.2,0.235,0,0.0945,421,13,0,28,434,19,18,1,0.9474,Doublon
+baseline,blanchiment_1,dev,195.36,46.1,0.236,0,0.0344,636,2,1,19,639,14,14,0,1.0,
+baseline,ep1_cartes_1,dev,138.19,18.0,0.13,0,0.0486,378,6,7,6,391,20,18,0,0.9,Carte bancaire; Lydia
+baseline,lcbft_1,dev,195.45,22.0,0.112,0,0.0797,393,17,4,12,414,18,14,1,0.7778,Déduplication; KPI; KYC; LCB-FT
+baseline,bcbs239_2,test,186.69,17.5,0.094,0,0.0838,326,7,13,9,346,8,7,0,0.875,DSI
+baseline,blanchiment_2,test,169.43,25.5,0.151,0,0.0371,557,8,1,12,566,8,5,0,0.625,Rapport annuel de TRACFIN; TRACFIN
+baseline,ep2_productivite_1,test,184.16,23.4,0.127,0,0.0437,500,1,2,19,503,27,27,2,1.0,
+baseline,lcbft_2,test,197.19,48.0,0.243,0,0.2178,357,47,0,41,404,19,11,0,0.5789,KYC; KYC refresh; Relation d’affaires; Source of funds; Source of wealth; Vigilance renforcée
+prompt_glossary,bcbs239_1,dev,196.76,22.4,0.114,36,0.0369,424,10,0,6,434,19,18,0,0.9474,Doublon
+prompt_glossary,blanchiment_1,dev,195.36,27.2,0.139,23,0.0626,619,1,19,20,639,14,14,0,1.0,
+prompt_glossary,ep1_cartes_1,dev,138.19,17.9,0.13,29,0.0281,381,6,4,1,391,20,19,0,0.95,Carte bancaire
+prompt_glossary,lcbft_1,dev,195.45,70.4,0.36,37,0.1473,395,17,2,42,414,18,14,4,0.7778,Déduplication; KYC; LCB-FT; Relation d’affaires
+prompt_glossary,bcbs239_2,test,186.69,17.4,0.093,36,0.0347,339,7,0,5,346,8,7,2,0.875,DSI
+prompt_glossary,blanchiment_2,test,169.43,25.5,0.151,23,0.0247,558,2,6,6,566,8,7,1,0.875,Vie privée financière
+prompt_glossary,ep2_productivite_1,test,184.16,51.7,0.281,29,0.0239,499,2,2,8,503,27,27,0,1.0,
+prompt_glossary,lcbft_2,test,197.19,16.0,0.081,37,0.8267,74,216,114,4,404,19,2,5,0.1053,CDD; Chaîne de détention; Customer due diligence; EDD; KYC; KYC refresh; PEP; PPE; Profil de risque; Qualité des données; Relation d’affaires; Source of funds; Source of wealth; Vigilance renforcée
+prompt_priority,bcbs239_1,dev,196.76,23.1,0.118,35,0.0461,419,13,2,5,434,19,17,0,0.8947,Doublon; Vue consolidée
+prompt_priority,blanchiment_1,dev,195.36,31.5,0.161,24,0.0391,626,3,10,12,639,14,14,0,1.0,
+prompt_priority,ep1_cartes_1,dev,138.19,18.3,0.133,29,0.0332,380,7,4,2,391,20,19,0,0.95,Carte bancaire
+prompt_priority,lcbft_1,dev,195.45,70.5,0.361,44,0.1184,401,11,2,36,414,18,13,0,0.7222,Backlog; Déduplication; KYC; LCB-FT; Relation d’affaires
+prompt_priority,bcbs239_2,test,186.69,36.6,0.196,35,0.0376,336,9,1,3,346,8,7,0,0.875,DSI
+prompt_priority,blanchiment_2,test,169.43,27.1,0.16,24,0.0424,549,6,11,7,566,8,6,1,0.75,Cour des comptes; Vie privée financière
+prompt_priority,ep2_productivite_1,test,184.16,51.8,0.281,28,0.1392,499,2,2,66,503,27,27,1,1.0,
+prompt_priority,lcbft_2,test,197.19,16.2,0.082,44,0.8218,73,170,161,1,404,19,2,0,0.1053,CDD; Chaîne de détention; Customer due diligence; EDD; KYC; KYC refresh; PEP; PPE; Profil de risque; Qualité des données; Relation d’affaires; Source of funds; Source of wealth; Vigilance renforcée
+hotwords_priority,bcbs239_1,dev,196.76,24.6,0.125,35,0.1774,359,8,67,2,434,19,13,0,0.6842,Automatisation; Doublon; Période de crise; Reporting des risques; Superviseur; Traçabilité
+hotwords_priority,blanchiment_1,dev,195.36,29.3,0.15,24,0.2989,454,2,183,6,639,14,11,0,0.7857,Bénéficiaire effectif; Criminalité financière; Panama Papers
+hotwords_priority,ep1_cartes_1,dev,138.19,24.3,0.176,29,0.0307,382,6,3,3,391,20,19,0,0.95,Carte bancaire
+hotwords_priority,lcbft_1,dev,195.45,32.9,0.168,44,0.0894,401,13,0,24,414,18,14,5,0.7778,Backlog; Déduplication; LCB-FT; Relation d’affaires
+hotwords_priority,bcbs239_2,test,186.69,24.5,0.131,35,0.1532,325,20,1,32,346,8,8,0,1.0,
+hotwords_priority,blanchiment_2,test,169.43,24.0,0.142,24,0.2633,423,3,140,6,566,8,5,1,0.625,Cour des comptes; Rapport annuel de TRACFIN; Vie privée financière
+hotwords_priority,ep2_productivite_1,test,184.16,27.7,0.151,28,0.1312,438,1,64,1,503,27,25,0,0.9259,Covid / crise sanitaire / pandémie; Productivité
+hotwords_priority,lcbft_2,test,197.19,21.2,0.107,44,0.3688,258,55,91,3,404,19,11,1,0.5789,KYC refresh; Profil de risque; Qualité des données; Relation d’affaires; Source of funds; Source of wealth; Vigilance renforcée

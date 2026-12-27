@@ -1,0 +1,157 @@
+{
+  "model": "large-v2",
+  "resolved": [
+    {
+      "at": "00:28",
+      "pdf": "d’anomalies non résolues.",
+      "whisper": "d'indicateurs de qualité.",
+      "context": "ou le nombre … ",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:42",
+      "pdf": "au responsable concerné",
+      "whisper": "aux responsables concernés",
+      "context": "doit être adressée … afin qu une",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "00:45",
+      "pdf": "racine",
+      "whisper": "∅",
+      "context": "analyse de cause … soit réalisée",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:55",
+      "pdf": "∅",
+      "whisper": "et",
+      "context": "plan de remédiation … identifier un responsable",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:01",
+      "pdf": "de l’incident.",
+      "whisper": "∅",
+      "context": "à la clôture … ",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:02",
+      "pdf": "∅",
+      "whisper": "de cette réunion",
+      "context": "le troisième sujet … concerne l architecture",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:12",
+      "pdf": "∅",
+      "whisper": "ou bien",
+      "context": "des bases relationnelles … des entrepôts de",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:14",
+      "pdf": "et",
+      "whisper": "ou bien plus,",
+      "context": "entrepôts de données … des plateformes",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:16",
+      "pdf": "∅",
+      "whisper": "qui sont",
+      "context": "des plateformes … plus récentes cette",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:21",
+      "pdf": "∅",
+      "whisper": "justement",
+      "context": "architecture peut rendre … difficile l obtention",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:26",
+      "pdf": "donc",
+      "whisper": "∅",
+      "context": "nous devons … cartographier les flux",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:30",
+      "pdf": "systèmes sources",
+      "whisper": "systèmes-sources",
+      "context": "données documenter les … et identifier les",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "01:43",
+      "pdf": "∅",
+      "whisper": "Ensuite,",
+      "context": "gestion des prêts … elles sont",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:45",
+      "pdf": "ensuite",
+      "whisper": "∅",
+      "context": "elles sont … intégrées dans une",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:47",
+      "pdf": "∅",
+      "whisper": "puis",
+      "context": "plateforme de données … enrichies avec les",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:14",
+      "pdf": "∅",
+      "whisper": "ensuite",
+      "context": "référence les rejets … doivent être documentés",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:57",
+      "pdf": "critiques",
+      "whisper": "clés, les techniques",
+      "context": "les traitements manuels … doivent être documentés",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "03:04",
+      "pdf": "∅",
+      "whisper": "être",
+      "context": "l architecture doit … aussi",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "03:04",
+      "pdf": "être",
+      "whisper": "∅",
+      "context": "aussi … suffisamment adaptable pour",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    }
+  ]
+}

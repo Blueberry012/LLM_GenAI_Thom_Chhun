@@ -1,0 +1,53 @@
+{
+  "model": "large-v2",
+  "resolved": [
+    {
+      "at": "00:03",
+      "pdf": "tout ce mécanisme",
+      "whisper": "l'organisme",
+      "context": "est ce que … est en train",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:27",
+      "pdf": "d'ailleurs",
+      "whisper": "∅",
+      "context": "aussi un besoin … exprimé par la",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:30",
+      "pdf": "aussi",
+      "whisper": "∅",
+      "context": "l union européenne … de manière assez",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:31",
+      "pdf": "de protéger,",
+      "whisper": "∅",
+      "context": "manière assez importante … d encadrer de",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:15",
+      "pdf": "que finalement, il",
+      "whisper": "qu'il",
+      "context": "compétences est ce … y a des",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:27",
+      "pdf": "de lutte",
+      "whisper": "∅",
+      "context": "du dispositif français … contre le blanchiment",
+      "kept": "PDF",
+      "rule": "large-v2"
+    }
+  ]
+}

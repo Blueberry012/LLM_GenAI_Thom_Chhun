@@ -1,0 +1,2925 @@
+{
+  "audio": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\audio\\ep2_productivite_1.wav",
+  "duration_s": 184.16,
+  "elapsed_s": 27.7,
+  "rtf": 0.151,
+  "settings": {
+    "language": "fr",
+    "beam_size": 5,
+    "vad_filter": true,
+    "initial_prompt": null,
+    "hotwords": "ASR, Baisse, recul, décrochage de la productivité, Productivité moyenne, Richesse produite, Covid, crise sanitaire, pandémie, Produit intérieur brut (PIB), Productivité, Productivité du travail, Productivité par tête, Productivité horaire, Productivité apparente du travail, Valeur ajoutée, Production, Secteur marchand, Périmètre de calcul, Taux d’emploi, Main-d’œuvre, Effet de composition de la main-d’œuvre, Insertion professionnelle, Apprentissage, Niveau de qualification, Croissance enrichie en emplois, Rétention des salariés, Activité partielle, Arrêt maladie, Facteurs de production, Capital, Progrès technique",
+    "word_timestamps": true
+  },
+  "text": "En l'absence de correction, on parlera de productivité apparente du travail. Apparente, car la productivité peut être affectée par l'évolution de facteurs de production autres que le seul travail. Bref, derrière chaque calcul, il y a des choix méthodologiques. Ainsi, dans un bulletin publié en mars 2024, la Banque de France a fait le choix de mesurer la productivité apparente, moyenne et par tête du secteur marchand, c'est-à-dire sans prendre en compte les associations et les administrations. Concrètement, elle a divisé la valeur ajoutée créée par le secteur marchand par le nombre de personnes ayant un emploi, quel que soit leur temps de travail. Ce qu'on observait dans ce bulletin, c'est que depuis 2019, la productivité du travail baissait. Depuis le Covid, on observe un plongeon de la productivité, moins 8,5% par rapport à la tendance pré-Covid selon les chiffres de la Banque de France. Ces données ont toutefois été révisées fin mai 2024, pour prendre en compte les chiffres actualisés de la valeur ajoutée et de l'emploi. Contrairement à ce qu'on pourrait croire, cette baisse n'est pas due à une diminution de l'effort des travailleurs. D'un point de vue statistique, le bulletin ne montre pas de lien entre la baisse de la productivité et l'essor du télétravail Le bulletin montre aussi que l'impact de l'activité partielle et des arrêts maladie sur la productivité qui ont pu jouer pendant la crise du Covid s'est résorbé et n'est plus significatif depuis mi-2023. Quelles sont les explications de la Banque de France ? Les causes sont en réalité plus complexes, et parfois même positives. En effet, si on garde en tête que la productivité est un rapport entre des richesses produites et des emplois, la baisse de la productivité veut aussi dire que la création d'emplois a été plus dynamique que celle des richesses. Il y a deux variables. La richesse produite de PIB, vous l'avez dit, le nombre de travailleurs. Aujourd'hui, en fait, on est plus nombreux pour produire la même richesse, c'est ça ? Exactement. On est plus nombreux, la croissance, comme on dit les économistes, s'est enrichie en emplois. En France, des politiques publiques comme la loi Travail de 2017, la loi Avenir professionnel de 2018 en faveur notamment de l'apprentissage, ou les réformes de l'assurance chômage de 2019 et 2023 ont visé à ramener vers l'emploi des personnes qui en étaient éloignées et qui sont généralement moins qualifiées. Ainsi, entre fin 2019 et 2023, le taux d'emploi français a beaucoup augmenté.",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.62,
+      "end": 13.84,
+      "text": "En l'absence de correction, on parlera de productivité apparente du travail. Apparente, car la productivité peut être affectée par l'évolution de facteurs de production autres que le seul travail.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "En",
+          "start": 0.62,
+          "end": 1.02,
+          "p": 0.991
+        },
+        {
+          "w": "l",
+          "start": 1.02,
+          "end": 1.12,
+          "p": 1.0
+        },
+        {
+          "w": "'absence",
+          "start": 1.12,
+          "end": 1.36,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 1.36,
+          "end": 1.46,
+          "p": 1.0
+        },
+        {
+          "w": "correction,",
+          "start": 1.46,
+          "end": 1.78,
+          "p": 0.977
+        },
+        {
+          "w": "on",
+          "start": 2.12,
+          "end": 2.44,
+          "p": 1.0
+        },
+        {
+          "w": "parlera",
+          "start": 2.44,
+          "end": 2.8,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 2.8,
+          "end": 2.98,
+          "p": 1.0
+        },
+        {
+          "w": "productivité",
+          "start": 2.98,
+          "end": 3.86,
+          "p": 0.975
+        },
+        {
+          "w": "apparente",
+          "start": 3.86,
+          "end": 4.88,
+          "p": 0.996
+        },
+        {
+          "w": "du",
+          "start": 4.88,
+          "end": 5.14,
+          "p": 0.999
+        },
+        {
+          "w": "travail.",
+          "start": 5.14,
+          "end": 5.48,
+          "p": 1.0
+        },
+        {
+          "w": "Apparente,",
+          "start": 6.56,
+          "end": 7.2,
+          "p": 0.998
+        },
+        {
+          "w": "car",
+          "start": 7.2,
+          "end": 7.46,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 7.46,
+          "end": 7.62,
+          "p": 1.0
+        },
+        {
+          "w": "productivité",
+          "start": 7.62,
+          "end": 8.4,
+          "p": 1.0
+        },
+        {
+          "w": "peut",
+          "start": 8.4,
+          "end": 8.82,
+          "p": 0.999
+        },
+        {
+          "w": "être",
+          "start": 8.82,
+          "end": 9.06,
+          "p": 0.999
+        },
+        {
+          "w": "affectée",
+          "start": 9.06,
+          "end": 9.76,
+          "p": 1.0
+        },
+        {
+          "w": "par",
+          "start": 9.76,
+          "end": 9.96,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 9.96,
+          "end": 10.04,
+          "p": 1.0
+        },
+        {
+          "w": "'évolution",
+          "start": 10.04,
+          "end": 10.44,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 10.44,
+          "end": 10.66,
+          "p": 0.999
+        },
+        {
+          "w": "facteurs",
+          "start": 10.66,
+          "end": 11.24,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 11.24,
+          "end": 11.52,
+          "p": 1.0
+        },
+        {
+          "w": "production",
+          "start": 11.52,
+          "end": 11.98,
+          "p": 1.0
+        },
+        {
+          "w": "autres",
+          "start": 11.98,
+          "end": 12.8,
+          "p": 0.883
+        },
+        {
+          "w": "que",
+          "start": 12.8,
+          "end": 13.22,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 13.22,
+          "end": 13.32,
+          "p": 1.0
+        },
+        {
+          "w": "seul",
+          "start": 13.32,
+          "end": 13.54,
+          "p": 0.996
+        },
+        {
+          "w": "travail.",
+          "start": 13.54,
+          "end": 13.84,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 14.92,
+      "end": 19.12,
+      "text": "Bref, derrière chaque calcul, il y a des choix méthodologiques.",
+      "avg_logprob": -0.132,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Bref,",
+          "start": 14.92,
+          "end": 15.56,
+          "p": 1.0
+        },
+        {
+          "w": "derrière",
+          "start": 15.78,
+          "end": 16.08,
+          "p": 1.0
+        },
+        {
+          "w": "chaque",
+          "start": 16.08,
+          "end": 16.48,
+          "p": 1.0
+        },
+        {
+          "w": "calcul,",
+          "start": 16.48,
+          "end": 16.84,
+          "p": 1.0
+        },
+        {
+          "w": "il",
+          "start": 17.16,
+          "end": 17.5,
+          "p": 1.0
+        },
+        {
+          "w": "y",
+          "start": 17.5,
+          "end": 17.6,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 17.6,
+          "end": 17.66,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 17.66,
+          "end": 17.76,
+          "p": 1.0
+        },
+        {
+          "w": "choix",
+          "start": 17.76,
+          "end": 17.98,
+          "p": 1.0
+        },
+        {
+          "w": "méthodologiques.",
+          "start": 17.98,
+          "end": 19.12,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 19.74,
+      "end": 35.66,
+      "text": "Ainsi, dans un bulletin publié en mars 2024, la Banque de France a fait le choix de mesurer la productivité apparente, moyenne et par tête du secteur marchand, c'est-à-dire sans prendre en compte les associations et les administrations.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.373,
+      "words": [
+        {
+          "w": "Ainsi,",
+          "start": 19.74,
+          "end": 20.34,
+          "p": 0.966
+        },
+        {
+          "w": "dans",
+          "start": 20.54,
+          "end": 20.84,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 20.84,
+          "end": 21.02,
+          "p": 1.0
+        },
+        {
+          "w": "bulletin",
+          "start": 21.02,
+          "end": 21.42,
+          "p": 1.0
+        },
+        {
+          "w": "publié",
+          "start": 21.42,
+          "end": 21.8,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 21.8,
+          "end": 21.92,
+          "p": 1.0
+        },
+        {
+          "w": "mars",
+          "start": 21.92,
+          "end": 22.22,
+          "p": 1.0
+        },
+        {
+          "w": "2024,",
+          "start": 22.22,
+          "end": 22.64,
+          "p": 0.999
+        },
+        {
+          "w": "la",
+          "start": 23.32,
+          "end": 23.56,
+          "p": 0.997
+        },
+        {
+          "w": "Banque",
+          "start": 23.56,
+          "end": 23.88,
+          "p": 0.996
+        },
+        {
+          "w": "de",
+          "start": 23.88,
+          "end": 23.92,
+          "p": 1.0
+        },
+        {
+          "w": "France",
+          "start": 23.92,
+          "end": 24.22,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 24.22,
+          "end": 24.4,
+          "p": 1.0
+        },
+        {
+          "w": "fait",
+          "start": 24.4,
+          "end": 24.62,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 24.62,
+          "end": 24.72,
+          "p": 1.0
+        },
+        {
+          "w": "choix",
+          "start": 24.72,
+          "end": 25.04,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 25.04,
+          "end": 25.38,
+          "p": 0.999
+        },
+        {
+          "w": "mesurer",
+          "start": 25.38,
+          "end": 25.94,
+          "p": 0.994
+        },
+        {
+          "w": "la",
+          "start": 25.94,
+          "end": 26.16,
+          "p": 0.999
+        },
+        {
+          "w": "productivité",
+          "start": 26.16,
+          "end": 27.04,
+          "p": 0.999
+        },
+        {
+          "w": "apparente,",
+          "start": 27.04,
+          "end": 27.94,
+          "p": 0.995
+        },
+        {
+          "w": "moyenne",
+          "start": 27.94,
+          "end": 28.88,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 28.88,
+          "end": 29.28,
+          "p": 0.988
+        },
+        {
+          "w": "par",
+          "start": 29.28,
+          "end": 29.48,
+          "p": 0.957
+        },
+        {
+          "w": "tête",
+          "start": 29.48,
+          "end": 29.76,
+          "p": 0.995
+        },
+        {
+          "w": "du",
+          "start": 29.76,
+          "end": 30.3,
+          "p": 0.997
+        },
+        {
+          "w": "secteur",
+          "start": 30.3,
+          "end": 30.66,
+          "p": 1.0
+        },
+        {
+          "w": "marchand,",
+          "start": 30.66,
+          "end": 31.02,
+          "p": 0.999
+        },
+        {
+          "w": "c",
+          "start": 31.14,
+          "end": 31.66,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 31.66,
+          "end": 31.8,
+          "p": 1.0
+        },
+        {
+          "w": "-à",
+          "start": 31.8,
+          "end": 31.88,
+          "p": 0.998
+        },
+        {
+          "w": "-dire",
+          "start": 31.88,
+          "end": 32.18,
+          "p": 1.0
+        },
+        {
+          "w": "sans",
+          "start": 32.18,
+          "end": 32.54,
+          "p": 0.989
+        },
+        {
+          "w": "prendre",
+          "start": 32.54,
+          "end": 32.8,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 32.8,
+          "end": 32.96,
+          "p": 1.0
+        },
+        {
+          "w": "compte",
+          "start": 32.96,
+          "end": 33.28,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 33.28,
+          "end": 33.66,
+          "p": 1.0
+        },
+        {
+          "w": "associations",
+          "start": 33.66,
+          "end": 34.1,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 34.1,
+          "end": 34.72,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 34.72,
+          "end": 34.84,
+          "p": 1.0
+        },
+        {
+          "w": "administrations.",
+          "start": 34.84,
+          "end": 35.66,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 37.5,
+      "end": 45.74,
+      "text": "Concrètement, elle a divisé la valeur ajoutée créée par le secteur marchand par le nombre de personnes ayant un emploi, quel que soit leur temps de travail.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.373,
+      "words": [
+        {
+          "w": "Concrètement,",
+          "start": 37.5,
+          "end": 38.1,
+          "p": 1.0
+        },
+        {
+          "w": "elle",
+          "start": 38.24,
+          "end": 38.52,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 38.52,
+          "end": 38.62,
+          "p": 1.0
+        },
+        {
+          "w": "divisé",
+          "start": 38.62,
+          "end": 39.06,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 39.06,
+          "end": 39.46,
+          "p": 1.0
+        },
+        {
+          "w": "valeur",
+          "start": 39.46,
+          "end": 39.72,
+          "p": 1.0
+        },
+        {
+          "w": "ajoutée",
+          "start": 39.72,
+          "end": 40.16,
+          "p": 1.0
+        },
+        {
+          "w": "créée",
+          "start": 40.16,
+          "end": 40.42,
+          "p": 0.999
+        },
+        {
+          "w": "par",
+          "start": 40.42,
+          "end": 40.56,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 40.56,
+          "end": 40.68,
+          "p": 1.0
+        },
+        {
+          "w": "secteur",
+          "start": 40.68,
+          "end": 41.1,
+          "p": 1.0
+        },
+        {
+          "w": "marchand",
+          "start": 41.1,
+          "end": 41.52,
+          "p": 1.0
+        },
+        {
+          "w": "par",
+          "start": 41.52,
+          "end": 42.04,
+          "p": 0.989
+        },
+        {
+          "w": "le",
+          "start": 42.04,
+          "end": 42.26,
+          "p": 1.0
+        },
+        {
+          "w": "nombre",
+          "start": 42.26,
+          "end": 42.52,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 42.52,
+          "end": 42.72,
+          "p": 1.0
+        },
+        {
+          "w": "personnes",
+          "start": 42.72,
+          "end": 43.1,
+          "p": 1.0
+        },
+        {
+          "w": "ayant",
+          "start": 43.1,
+          "end": 43.64,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 43.64,
+          "end": 43.78,
+          "p": 1.0
+        },
+        {
+          "w": "emploi,",
+          "start": 43.78,
+          "end": 44.26,
+          "p": 1.0
+        },
+        {
+          "w": "quel",
+          "start": 44.3,
+          "end": 44.7,
+          "p": 0.997
+        },
+        {
+          "w": "que",
+          "start": 44.7,
+          "end": 44.88,
+          "p": 1.0
+        },
+        {
+          "w": "soit",
+          "start": 44.88,
+          "end": 45.1,
+          "p": 1.0
+        },
+        {
+          "w": "leur",
+          "start": 45.1,
+          "end": 45.22,
+          "p": 1.0
+        },
+        {
+          "w": "temps",
+          "start": 45.22,
+          "end": 45.4,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 45.4,
+          "end": 45.5,
+          "p": 1.0
+        },
+        {
+          "w": "travail.",
+          "start": 45.5,
+          "end": 45.74,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 45.74,
+      "end": 52.68,
+      "text": "Ce qu'on observait dans ce bulletin, c'est que depuis 2019, la productivité du travail baissait.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "w": "Ce",
+          "start": 45.74,
+          "end": 46.68,
+          "p": 0.985
+        },
+        {
+          "w": "qu",
+          "start": 46.68,
+          "end": 46.84,
+          "p": 1.0
+        },
+        {
+          "w": "'on",
+          "start": 46.84,
+          "end": 46.9,
+          "p": 1.0
+        },
+        {
+          "w": "observait",
+          "start": 46.9,
+          "end": 47.46,
+          "p": 1.0
+        },
+        {
+          "w": "dans",
+          "start": 47.46,
+          "end": 47.58,
+          "p": 1.0
+        },
+        {
+          "w": "ce",
+          "start": 47.58,
+          "end": 47.74,
+          "p": 1.0
+        },
+        {
+          "w": "bulletin,",
+          "start": 47.74,
+          "end": 48.22,
+          "p": 0.999
+        },
+        {
+          "w": "c",
+          "start": 48.26,
+          "end": 48.58,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 48.58,
+          "end": 48.7,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 48.7,
+          "end": 48.76,
+          "p": 1.0
+        },
+        {
+          "w": "depuis",
+          "start": 48.76,
+          "end": 49.0,
+          "p": 0.997
+        },
+        {
+          "w": "2019,",
+          "start": 49.0,
+          "end": 49.62,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 49.96,
+          "end": 50.32,
+          "p": 1.0
+        },
+        {
+          "w": "productivité",
+          "start": 50.32,
+          "end": 51.18,
+          "p": 1.0
+        },
+        {
+          "w": "du",
+          "start": 51.18,
+          "end": 51.32,
+          "p": 1.0
+        },
+        {
+          "w": "travail",
+          "start": 51.32,
+          "end": 51.68,
+          "p": 1.0
+        },
+        {
+          "w": "baissait.",
+          "start": 51.68,
+          "end": 52.68,
+          "p": 0.999
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 53.34,
+      "end": 61.24,
+      "text": "Depuis le Covid, on observe un plongeon de la productivité, moins 8,5% par rapport à la tendance pré-Covid selon les chiffres de la Banque de France.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "w": "Depuis",
+          "start": 53.34,
+          "end": 53.82,
+          "p": 0.863
+        },
+        {
+          "w": "le",
+          "start": 53.82,
+          "end": 53.92,
+          "p": 0.993
+        },
+        {
+          "w": "Covid,",
+          "start": 53.92,
+          "end": 54.16,
+          "p": 0.995
+        },
+        {
+          "w": "on",
+          "start": 54.38,
+          "end": 54.82,
+          "p": 1.0
+        },
+        {
+          "w": "observe",
+          "start": 54.82,
+          "end": 55.1,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 55.1,
+          "end": 55.34,
+          "p": 1.0
+        },
+        {
+          "w": "plongeon",
+          "start": 55.34,
+          "end": 55.86,
+          "p": 0.999
+        },
+        {
+          "w": "de",
+          "start": 55.86,
+          "end": 56.0,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 56.0,
+          "end": 56.08,
+          "p": 1.0
+        },
+        {
+          "w": "productivité,",
+          "start": 56.08,
+          "end": 56.76,
+          "p": 1.0
+        },
+        {
+          "w": "moins",
+          "start": 56.78,
+          "end": 56.98,
+          "p": 0.97
+        },
+        {
+          "w": "8",
+          "start": 56.98,
+          "end": 57.26,
+          "p": 0.997
+        },
+        {
+          "w": ",5",
+          "start": 57.26,
+          "end": 58.08,
+          "p": 1.0
+        },
+        {
+          "w": "%",
+          "start": 58.08,
+          "end": 58.48,
+          "p": 0.939
+        },
+        {
+          "w": "par",
+          "start": 58.48,
+          "end": 58.74,
+          "p": 1.0
+        },
+        {
+          "w": "rapport",
+          "start": 58.74,
+          "end": 58.98,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 58.98,
+          "end": 59.08,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 59.08,
+          "end": 59.14,
+          "p": 0.999
+        },
+        {
+          "w": "tendance",
+          "start": 59.14,
+          "end": 59.46,
+          "p": 1.0
+        },
+        {
+          "w": "pré",
+          "start": 59.46,
+          "end": 59.66,
+          "p": 0.999
+        },
+        {
+          "w": "-Covid",
+          "start": 59.66,
+          "end": 59.96,
+          "p": 1.0
+        },
+        {
+          "w": "selon",
+          "start": 59.96,
+          "end": 60.14,
+          "p": 0.711
+        },
+        {
+          "w": "les",
+          "start": 60.14,
+          "end": 60.32,
+          "p": 1.0
+        },
+        {
+          "w": "chiffres",
+          "start": 60.32,
+          "end": 60.56,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 60.56,
+          "end": 60.62,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 60.62,
+          "end": 60.68,
+          "p": 1.0
+        },
+        {
+          "w": "Banque",
+          "start": 60.68,
+          "end": 60.9,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 60.9,
+          "end": 60.98,
+          "p": 1.0
+        },
+        {
+          "w": "France.",
+          "start": 60.98,
+          "end": 61.24,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 61.24,
+      "end": 69.48,
+      "text": "Ces données ont toutefois été révisées fin mai 2024, pour prendre en compte les chiffres actualisés de la valeur ajoutée et de l'emploi.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.01,
+      "words": [
+        {
+          "w": "Ces",
+          "start": 61.24,
+          "end": 61.72,
+          "p": 0.979
+        },
+        {
+          "w": "données",
+          "start": 61.72,
+          "end": 62.08,
+          "p": 1.0
+        },
+        {
+          "w": "ont",
+          "start": 62.08,
+          "end": 62.38,
+          "p": 1.0
+        },
+        {
+          "w": "toutefois",
+          "start": 62.38,
+          "end": 62.78,
+          "p": 1.0
+        },
+        {
+          "w": "été",
+          "start": 62.78,
+          "end": 62.96,
+          "p": 1.0
+        },
+        {
+          "w": "révisées",
+          "start": 62.96,
+          "end": 63.46,
+          "p": 0.997
+        },
+        {
+          "w": "fin",
+          "start": 63.46,
+          "end": 63.72,
+          "p": 1.0
+        },
+        {
+          "w": "mai",
+          "start": 63.72,
+          "end": 63.94,
+          "p": 1.0
+        },
+        {
+          "w": "2024,",
+          "start": 63.94,
+          "end": 64.38,
+          "p": 1.0
+        },
+        {
+          "w": "pour",
+          "start": 64.62,
+          "end": 65.32,
+          "p": 1.0
+        },
+        {
+          "w": "prendre",
+          "start": 65.32,
+          "end": 65.6,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 65.6,
+          "end": 65.88,
+          "p": 1.0
+        },
+        {
+          "w": "compte",
+          "start": 65.88,
+          "end": 66.28,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 66.28,
+          "end": 66.48,
+          "p": 1.0
+        },
+        {
+          "w": "chiffres",
+          "start": 66.48,
+          "end": 66.92,
+          "p": 1.0
+        },
+        {
+          "w": "actualisés",
+          "start": 66.92,
+          "end": 67.64,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 67.64,
+          "end": 67.84,
+          "p": 0.999
+        },
+        {
+          "w": "la",
+          "start": 67.84,
+          "end": 67.96,
+          "p": 1.0
+        },
+        {
+          "w": "valeur",
+          "start": 67.96,
+          "end": 68.24,
+          "p": 1.0
+        },
+        {
+          "w": "ajoutée",
+          "start": 68.24,
+          "end": 68.7,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 68.7,
+          "end": 68.94,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 68.94,
+          "end": 69.02,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 69.02,
+          "end": 69.14,
+          "p": 1.0
+        },
+        {
+          "w": "'emploi.",
+          "start": 69.14,
+          "end": 69.48,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 91.26,
+      "end": 97.44,
+      "text": "Contrairement à ce qu'on pourrait croire, cette baisse n'est pas due à une diminution de l'effort des travailleurs.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "w": "Contrairement",
+          "start": 91.26,
+          "end": 91.74,
+          "p": 0.997
+        },
+        {
+          "w": "à",
+          "start": 91.74,
+          "end": 91.86,
+          "p": 1.0
+        },
+        {
+          "w": "ce",
+          "start": 91.86,
+          "end": 91.88,
+          "p": 1.0
+        },
+        {
+          "w": "qu",
+          "start": 91.88,
+          "end": 92.02,
+          "p": 1.0
+        },
+        {
+          "w": "'on",
+          "start": 92.02,
+          "end": 92.06,
+          "p": 1.0
+        },
+        {
+          "w": "pourrait",
+          "start": 92.06,
+          "end": 92.28,
+          "p": 1.0
+        },
+        {
+          "w": "croire,",
+          "start": 92.28,
+          "end": 92.7,
+          "p": 1.0
+        },
+        {
+          "w": "cette",
+          "start": 92.94,
+          "end": 93.28,
+          "p": 1.0
+        },
+        {
+          "w": "baisse",
+          "start": 93.28,
+          "end": 93.62,
+          "p": 1.0
+        },
+        {
+          "w": "n",
+          "start": 93.62,
+          "end": 93.84,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 93.84,
+          "end": 93.92,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 93.92,
+          "end": 94.04,
+          "p": 1.0
+        },
+        {
+          "w": "due",
+          "start": 94.04,
+          "end": 94.28,
+          "p": 0.996
+        },
+        {
+          "w": "à",
+          "start": 94.28,
+          "end": 94.58,
+          "p": 1.0
+        },
+        {
+          "w": "une",
+          "start": 94.58,
+          "end": 94.76,
+          "p": 1.0
+        },
+        {
+          "w": "diminution",
+          "start": 94.76,
+          "end": 95.36,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 95.36,
+          "end": 95.8,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 95.8,
+          "end": 95.94,
+          "p": 1.0
+        },
+        {
+          "w": "'effort",
+          "start": 95.94,
+          "end": 96.44,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 96.44,
+          "end": 96.68,
+          "p": 1.0
+        },
+        {
+          "w": "travailleurs.",
+          "start": 96.68,
+          "end": 97.44,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 97.44,
+      "end": 105.76,
+      "text": "D'un point de vue statistique, le bulletin ne montre pas de lien entre la baisse de la productivité et l'essor du télétravail",
+      "avg_logprob": -0.022,
+      "no_speech_prob": 0.014,
+      "words": [
+        {
+          "w": "D",
+          "start": 97.44,
+          "end": 98.3,
+          "p": 0.997
+        },
+        {
+          "w": "'un",
+          "start": 98.3,
+          "end": 98.42,
+          "p": 1.0
+        },
+        {
+          "w": "point",
+          "start": 98.42,
+          "end": 98.56,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 98.56,
+          "end": 98.64,
+          "p": 1.0
+        },
+        {
+          "w": "vue",
+          "start": 98.64,
+          "end": 98.72,
+          "p": 1.0
+        },
+        {
+          "w": "statistique,",
+          "start": 98.72,
+          "end": 99.54,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 99.58,
+          "end": 99.98,
+          "p": 0.998
+        },
+        {
+          "w": "bulletin",
+          "start": 99.98,
+          "end": 100.44,
+          "p": 0.999
+        },
+        {
+          "w": "ne",
+          "start": 100.44,
+          "end": 100.6,
+          "p": 1.0
+        },
+        {
+          "w": "montre",
+          "start": 100.6,
+          "end": 100.86,
+          "p": 1.0
+        },
+        {
+          "w": "pas",
+          "start": 100.86,
+          "end": 101.14,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 101.14,
+          "end": 101.26,
+          "p": 1.0
+        },
+        {
+          "w": "lien",
+          "start": 101.26,
+          "end": 101.54,
+          "p": 1.0
+        },
+        {
+          "w": "entre",
+          "start": 101.54,
+          "end": 102.0,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 102.0,
+          "end": 102.24,
+          "p": 1.0
+        },
+        {
+          "w": "baisse",
+          "start": 102.24,
+          "end": 102.58,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 102.58,
+          "end": 102.64,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 102.64,
+          "end": 102.72,
+          "p": 1.0
+        },
+        {
+          "w": "productivité",
+          "start": 102.72,
+          "end": 103.62,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 103.62,
+          "end": 104.1,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 104.1,
+          "end": 104.16,
+          "p": 1.0
+        },
+        {
+          "w": "'essor",
+          "start": 104.16,
+          "end": 104.64,
+          "p": 0.998
+        },
+        {
+          "w": "du",
+          "start": 104.64,
+          "end": 105.02,
+          "p": 1.0
+        },
+        {
+          "w": "télétravail",
+          "start": 105.02,
+          "end": 105.76,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 106.36,
+      "end": 114.16,
+      "text": "Le bulletin montre aussi que l'impact de l'activité partielle et des arrêts maladie sur la productivité qui ont pu jouer pendant la crise du Covid",
+      "avg_logprob": -0.052,
+      "no_speech_prob": 0.005,
+      "words": [
+        {
+          "w": "Le",
+          "start": 106.36,
+          "end": 106.8,
+          "p": 0.953
+        },
+        {
+          "w": "bulletin",
+          "start": 106.8,
+          "end": 107.24,
+          "p": 0.999
+        },
+        {
+          "w": "montre",
+          "start": 107.24,
+          "end": 107.44,
+          "p": 1.0
+        },
+        {
+          "w": "aussi",
+          "start": 107.44,
+          "end": 107.78,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 107.78,
+          "end": 107.94,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 107.94,
+          "end": 108.04,
+          "p": 0.998
+        },
+        {
+          "w": "'impact",
+          "start": 108.04,
+          "end": 108.4,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 108.4,
+          "end": 108.62,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 108.62,
+          "end": 108.74,
+          "p": 1.0
+        },
+        {
+          "w": "'activité",
+          "start": 108.74,
+          "end": 109.22,
+          "p": 1.0
+        },
+        {
+          "w": "partielle",
+          "start": 109.22,
+          "end": 109.7,
+          "p": 0.998
+        },
+        {
+          "w": "et",
+          "start": 109.7,
+          "end": 109.98,
+          "p": 0.998
+        },
+        {
+          "w": "des",
+          "start": 109.98,
+          "end": 110.1,
+          "p": 1.0
+        },
+        {
+          "w": "arrêts",
+          "start": 110.1,
+          "end": 110.46,
+          "p": 1.0
+        },
+        {
+          "w": "maladie",
+          "start": 110.46,
+          "end": 110.88,
+          "p": 0.97
+        },
+        {
+          "w": "sur",
+          "start": 110.88,
+          "end": 111.0,
+          "p": 0.999
+        },
+        {
+          "w": "la",
+          "start": 111.0,
+          "end": 111.14,
+          "p": 1.0
+        },
+        {
+          "w": "productivité",
+          "start": 111.14,
+          "end": 111.96,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 111.96,
+          "end": 112.42,
+          "p": 0.687
+        },
+        {
+          "w": "ont",
+          "start": 112.42,
+          "end": 112.54,
+          "p": 0.999
+        },
+        {
+          "w": "pu",
+          "start": 112.54,
+          "end": 112.74,
+          "p": 0.999
+        },
+        {
+          "w": "jouer",
+          "start": 112.74,
+          "end": 113.0,
+          "p": 1.0
+        },
+        {
+          "w": "pendant",
+          "start": 113.0,
+          "end": 113.44,
+          "p": 0.995
+        },
+        {
+          "w": "la",
+          "start": 113.44,
+          "end": 113.62,
+          "p": 1.0
+        },
+        {
+          "w": "crise",
+          "start": 113.62,
+          "end": 113.78,
+          "p": 0.999
+        },
+        {
+          "w": "du",
+          "start": 113.78,
+          "end": 113.96,
+          "p": 0.992
+        },
+        {
+          "w": "Covid",
+          "start": 113.96,
+          "end": 114.16,
+          "p": 0.976
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 114.16,
+      "end": 118.7,
+      "text": "s'est résorbé et n'est plus significatif depuis mi-2023.",
+      "avg_logprob": -0.23,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "s",
+          "start": 114.16,
+          "end": 114.52,
+          "p": 0.066
+        },
+        {
+          "w": "'est",
+          "start": 114.52,
+          "end": 114.92,
+          "p": 1.0
+        },
+        {
+          "w": "résorbé",
+          "start": 114.92,
+          "end": 115.38,
+          "p": 0.753
+        },
+        {
+          "w": "et",
+          "start": 115.38,
+          "end": 115.86,
+          "p": 0.978
+        },
+        {
+          "w": "n",
+          "start": 115.86,
+          "end": 115.98,
+          "p": 1.0
+        },
+        {
+          "w": "'est",
+          "start": 115.98,
+          "end": 116.04,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 116.04,
+          "end": 116.22,
+          "p": 1.0
+        },
+        {
+          "w": "significatif",
+          "start": 116.22,
+          "end": 116.96,
+          "p": 1.0
+        },
+        {
+          "w": "depuis",
+          "start": 116.96,
+          "end": 117.54,
+          "p": 0.999
+        },
+        {
+          "w": "mi",
+          "start": 117.54,
+          "end": 117.9,
+          "p": 0.975
+        },
+        {
+          "w": "-2023.",
+          "start": 117.9,
+          "end": 118.7,
+          "p": 0.99
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 119.34,
+      "end": 121.38,
+      "text": "Quelles sont les explications de la Banque de France ?",
+      "avg_logprob": -0.23,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Quelles",
+          "start": 119.34,
+          "end": 119.64,
+          "p": 0.641
+        },
+        {
+          "w": "sont",
+          "start": 119.64,
+          "end": 119.74,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 119.74,
+          "end": 119.86,
+          "p": 1.0
+        },
+        {
+          "w": "explications",
+          "start": 119.86,
+          "end": 120.34,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 120.34,
+          "end": 120.5,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 120.5,
+          "end": 120.52,
+          "p": 0.998
+        },
+        {
+          "w": "Banque",
+          "start": 120.52,
+          "end": 120.72,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 120.72,
+          "end": 120.72,
+          "p": 1.0
+        },
+        {
+          "w": "France",
+          "start": 120.72,
+          "end": 121.0,
+          "p": 1.0
+        },
+        {
+          "w": "?",
+          "start": 121.0,
+          "end": 121.38,
+          "p": 0.998
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 121.38,
+      "end": 125.32,
+      "text": "Les causes sont en réalité plus complexes, et parfois même positives.",
+      "avg_logprob": -0.111,
+      "no_speech_prob": 0.022,
+      "words": [
+        {
+          "w": "Les",
+          "start": 121.38,
+          "end": 121.76,
+          "p": 0.988
+        },
+        {
+          "w": "causes",
+          "start": 121.76,
+          "end": 121.98,
+          "p": 0.998
+        },
+        {
+          "w": "sont",
+          "start": 121.98,
+          "end": 122.32,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 122.32,
+          "end": 122.48,
+          "p": 0.999
+        },
+        {
+          "w": "réalité",
+          "start": 122.48,
+          "end": 122.86,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 122.86,
+          "end": 123.22,
+          "p": 1.0
+        },
+        {
+          "w": "complexes,",
+          "start": 123.22,
+          "end": 123.8,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 123.9,
+          "end": 124.24,
+          "p": 1.0
+        },
+        {
+          "w": "parfois",
+          "start": 124.24,
+          "end": 124.48,
+          "p": 1.0
+        },
+        {
+          "w": "même",
+          "start": 124.48,
+          "end": 124.82,
+          "p": 1.0
+        },
+        {
+          "w": "positives.",
+          "start": 124.82,
+          "end": 125.32,
+          "p": 0.997
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 125.98,
+      "end": 132.94,
+      "text": "En effet, si on garde en tête que la productivité est un rapport entre des richesses produites et des emplois,",
+      "avg_logprob": -0.121,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "w": "En",
+          "start": 125.98,
+          "end": 126.52,
+          "p": 0.871
+        },
+        {
+          "w": "effet,",
+          "start": 126.52,
+          "end": 126.9,
+          "p": 0.999
+        },
+        {
+          "w": "si",
+          "start": 127.06,
+          "end": 127.5,
+          "p": 1.0
+        },
+        {
+          "w": "on",
+          "start": 127.5,
+          "end": 127.68,
+          "p": 0.999
+        },
+        {
+          "w": "garde",
+          "start": 127.68,
+          "end": 127.94,
+          "p": 0.998
+        },
+        {
+          "w": "en",
+          "start": 127.94,
+          "end": 128.1,
+          "p": 1.0
+        },
+        {
+          "w": "tête",
+          "start": 128.1,
+          "end": 128.34,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 128.34,
+          "end": 128.6,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 128.6,
+          "end": 128.72,
+          "p": 1.0
+        },
+        {
+          "w": "productivité",
+          "start": 128.72,
+          "end": 129.52,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 129.52,
+          "end": 129.8,
+          "p": 1.0
+        },
+        {
+          "w": "un",
+          "start": 129.8,
+          "end": 129.98,
+          "p": 1.0
+        },
+        {
+          "w": "rapport",
+          "start": 129.98,
+          "end": 130.38,
+          "p": 1.0
+        },
+        {
+          "w": "entre",
+          "start": 130.38,
+          "end": 130.96,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 130.96,
+          "end": 131.18,
+          "p": 0.999
+        },
+        {
+          "w": "richesses",
+          "start": 131.18,
+          "end": 131.6,
+          "p": 1.0
+        },
+        {
+          "w": "produites",
+          "start": 131.6,
+          "end": 132.04,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 132.04,
+          "end": 132.32,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 132.32,
+          "end": 132.5,
+          "p": 1.0
+        },
+        {
+          "w": "emplois,",
+          "start": 132.5,
+          "end": 132.94,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 132.94,
+      "end": 140.3,
+      "text": "la baisse de la productivité veut aussi dire que la création d'emplois a été plus dynamique que celle des richesses.",
+      "avg_logprob": -0.072,
+      "no_speech_prob": 0.043,
+      "words": [
+        {
+          "w": "la",
+          "start": 132.94,
+          "end": 133.32,
+          "p": 0.367
+        },
+        {
+          "w": "baisse",
+          "start": 133.32,
+          "end": 133.7,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 133.7,
+          "end": 133.82,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 133.82,
+          "end": 133.9,
+          "p": 1.0
+        },
+        {
+          "w": "productivité",
+          "start": 133.9,
+          "end": 134.78,
+          "p": 1.0
+        },
+        {
+          "w": "veut",
+          "start": 134.78,
+          "end": 135.18,
+          "p": 0.994
+        },
+        {
+          "w": "aussi",
+          "start": 135.18,
+          "end": 135.58,
+          "p": 1.0
+        },
+        {
+          "w": "dire",
+          "start": 135.58,
+          "end": 135.96,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 135.96,
+          "end": 136.24,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 136.24,
+          "end": 136.34,
+          "p": 1.0
+        },
+        {
+          "w": "création",
+          "start": 136.34,
+          "end": 136.86,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 136.86,
+          "end": 137.06,
+          "p": 1.0
+        },
+        {
+          "w": "'emplois",
+          "start": 137.06,
+          "end": 137.42,
+          "p": 0.99
+        },
+        {
+          "w": "a",
+          "start": 137.42,
+          "end": 137.86,
+          "p": 1.0
+        },
+        {
+          "w": "été",
+          "start": 137.86,
+          "end": 138.24,
+          "p": 1.0
+        },
+        {
+          "w": "plus",
+          "start": 138.24,
+          "end": 138.54,
+          "p": 1.0
+        },
+        {
+          "w": "dynamique",
+          "start": 138.54,
+          "end": 139.12,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 139.12,
+          "end": 139.4,
+          "p": 1.0
+        },
+        {
+          "w": "celle",
+          "start": 139.4,
+          "end": 139.66,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 139.66,
+          "end": 139.8,
+          "p": 1.0
+        },
+        {
+          "w": "richesses.",
+          "start": 139.8,
+          "end": 140.3,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 140.86,
+      "end": 144.72,
+      "text": "Il y a deux variables. La richesse produite de PIB, vous l'avez dit, le nombre de travailleurs.",
+      "avg_logprob": -0.202,
+      "no_speech_prob": 0.268,
+      "words": [
+        {
+          "w": "Il",
+          "start": 140.86,
+          "end": 141.18,
+          "p": 0.947
+        },
+        {
+          "w": "y",
+          "start": 141.18,
+          "end": 141.28,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 141.28,
+          "end": 141.4,
+          "p": 1.0
+        },
+        {
+          "w": "deux",
+          "start": 141.4,
+          "end": 141.52,
+          "p": 0.998
+        },
+        {
+          "w": "variables.",
+          "start": 141.52,
+          "end": 141.94,
+          "p": 1.0
+        },
+        {
+          "w": "La",
+          "start": 142.2,
+          "end": 142.46,
+          "p": 1.0
+        },
+        {
+          "w": "richesse",
+          "start": 142.46,
+          "end": 142.72,
+          "p": 1.0
+        },
+        {
+          "w": "produite",
+          "start": 142.72,
+          "end": 143.0,
+          "p": 0.992
+        },
+        {
+          "w": "de",
+          "start": 143.0,
+          "end": 143.08,
+          "p": 0.338
+        },
+        {
+          "w": "PIB,",
+          "start": 143.08,
+          "end": 143.34,
+          "p": 0.885
+        },
+        {
+          "w": "vous",
+          "start": 143.36,
+          "end": 143.46,
+          "p": 0.999
+        },
+        {
+          "w": "l",
+          "start": 143.46,
+          "end": 143.56,
+          "p": 1.0
+        },
+        {
+          "w": "'avez",
+          "start": 143.56,
+          "end": 143.62,
+          "p": 1.0
+        },
+        {
+          "w": "dit,",
+          "start": 143.62,
+          "end": 143.82,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 143.86,
+          "end": 143.96,
+          "p": 0.997
+        },
+        {
+          "w": "nombre",
+          "start": 143.96,
+          "end": 144.18,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 144.18,
+          "end": 144.3,
+          "p": 1.0
+        },
+        {
+          "w": "travailleurs.",
+          "start": 144.3,
+          "end": 144.72,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 144.72,
+      "end": 149.4,
+      "text": "Aujourd'hui, en fait, on est plus nombreux pour produire la même richesse, c'est ça ?",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.236,
+      "words": [
+        {
+          "w": "Aujourd",
+          "start": 144.72,
+          "end": 145.28,
+          "p": 0.548
+        },
+        {
+          "w": "'hui,",
+          "start": 145.28,
+          "end": 145.94,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 145.94,
+          "end": 146.12,
+          "p": 0.749
+        },
+        {
+          "w": "fait,",
+          "start": 146.12,
+          "end": 146.38,
+          "p": 1.0
+        },
+        {
+          "w": "on",
+          "start": 146.4,
+          "end": 146.68,
+          "p": 1.0
+        },
+        {
+          "w": "est",
+          "start": 146.68,
+          "end": 146.88,
+          "p": 0.865
+        },
+        {
+          "w": "plus",
+          "start": 146.88,
+          "end": 147.18,
+          "p": 1.0
+        },
+        {
+          "w": "nombreux",
+          "start": 147.18,
+          "end": 147.58,
+          "p": 1.0
+        },
+        {
+          "w": "pour",
+          "start": 147.58,
+          "end": 147.86,
+          "p": 0.998
+        },
+        {
+          "w": "produire",
+          "start": 147.86,
+          "end": 148.4,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 148.4,
+          "end": 148.48,
+          "p": 1.0
+        },
+        {
+          "w": "même",
+          "start": 148.48,
+          "end": 148.6,
+          "p": 1.0
+        },
+        {
+          "w": "richesse,",
+          "start": 148.6,
+          "end": 148.98,
+          "p": 1.0
+        },
+        {
+          "w": "c",
+          "start": 149.04,
+          "end": 149.12,
+          "p": 0.999
+        },
+        {
+          "w": "'est",
+          "start": 149.12,
+          "end": 149.16,
+          "p": 1.0
+        },
+        {
+          "w": "ça",
+          "start": 149.16,
+          "end": 149.22,
+          "p": 0.99
+        },
+        {
+          "w": "?",
+          "start": 149.22,
+          "end": 149.4,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 149.8,
+      "end": 154.52,
+      "text": "Exactement. On est plus nombreux, la croissance, comme on dit les économistes, s'est enrichie en emplois.",
+      "avg_logprob": -0.144,
+      "no_speech_prob": 0.038,
+      "words": [
+        {
+          "w": "Exactement.",
+          "start": 149.8,
+          "end": 150.12,
+          "p": 0.983
+        },
+        {
+          "w": "On",
+          "start": 150.12,
+          "end": 150.28,
+          "p": 0.998
+        },
+        {
+          "w": "est",
+          "start": 150.28,
+          "end": 150.6,
+          "p": 0.966
+        },
+        {
+          "w": "plus",
+          "start": 150.6,
+          "end": 150.76,
+          "p": 1.0
+        },
+        {
+          "w": "nombreux,",
+          "start": 150.76,
+          "end": 151.18,
+          "p": 0.999
+        },
+        {
+          "w": "la",
+          "start": 151.3,
+          "end": 151.46,
+          "p": 1.0
+        },
+        {
+          "w": "croissance,",
+          "start": 151.46,
+          "end": 152.0,
+          "p": 1.0
+        },
+        {
+          "w": "comme",
+          "start": 152.0,
+          "end": 152.26,
+          "p": 1.0
+        },
+        {
+          "w": "on",
+          "start": 152.26,
+          "end": 152.36,
+          "p": 0.997
+        },
+        {
+          "w": "dit",
+          "start": 152.36,
+          "end": 152.58,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 152.58,
+          "end": 152.72,
+          "p": 0.344
+        },
+        {
+          "w": "économistes,",
+          "start": 152.72,
+          "end": 153.22,
+          "p": 1.0
+        },
+        {
+          "w": "s",
+          "start": 153.28,
+          "end": 153.34,
+          "p": 0.928
+        },
+        {
+          "w": "'est",
+          "start": 153.34,
+          "end": 153.36,
+          "p": 1.0
+        },
+        {
+          "w": "enrichie",
+          "start": 153.36,
+          "end": 153.94,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 153.94,
+          "end": 154.04,
+          "p": 1.0
+        },
+        {
+          "w": "emplois.",
+          "start": 154.04,
+          "end": 154.52,
+          "p": 0.778
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 154.52,
+      "end": 165.14,
+      "text": "En France, des politiques publiques comme la loi Travail de 2017, la loi Avenir professionnel de 2018 en faveur notamment de l'apprentissage,",
+      "avg_logprob": -0.133,
+      "no_speech_prob": 0.253,
+      "words": [
+        {
+          "w": "En",
+          "start": 154.52,
+          "end": 155.12,
+          "p": 0.973
+        },
+        {
+          "w": "France,",
+          "start": 155.12,
+          "end": 155.76,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 155.8,
+          "end": 156.08,
+          "p": 1.0
+        },
+        {
+          "w": "politiques",
+          "start": 156.08,
+          "end": 156.42,
+          "p": 1.0
+        },
+        {
+          "w": "publiques",
+          "start": 156.42,
+          "end": 157.14,
+          "p": 1.0
+        },
+        {
+          "w": "comme",
+          "start": 157.14,
+          "end": 157.52,
+          "p": 0.975
+        },
+        {
+          "w": "la",
+          "start": 157.52,
+          "end": 157.76,
+          "p": 1.0
+        },
+        {
+          "w": "loi",
+          "start": 157.76,
+          "end": 158.0,
+          "p": 0.988
+        },
+        {
+          "w": "Travail",
+          "start": 158.0,
+          "end": 158.54,
+          "p": 0.696
+        },
+        {
+          "w": "de",
+          "start": 158.54,
+          "end": 158.92,
+          "p": 0.999
+        },
+        {
+          "w": "2017,",
+          "start": 158.92,
+          "end": 159.34,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 159.86,
+          "end": 160.16,
+          "p": 1.0
+        },
+        {
+          "w": "loi",
+          "start": 160.16,
+          "end": 160.42,
+          "p": 1.0
+        },
+        {
+          "w": "Avenir",
+          "start": 160.42,
+          "end": 160.98,
+          "p": 0.996
+        },
+        {
+          "w": "professionnel",
+          "start": 160.98,
+          "end": 161.68,
+          "p": 0.794
+        },
+        {
+          "w": "de",
+          "start": 161.68,
+          "end": 162.06,
+          "p": 1.0
+        },
+        {
+          "w": "2018",
+          "start": 162.06,
+          "end": 162.5,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 162.5,
+          "end": 163.18,
+          "p": 0.82
+        },
+        {
+          "w": "faveur",
+          "start": 163.18,
+          "end": 163.72,
+          "p": 1.0
+        },
+        {
+          "w": "notamment",
+          "start": 163.72,
+          "end": 163.92,
+          "p": 0.998
+        },
+        {
+          "w": "de",
+          "start": 163.92,
+          "end": 164.26,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 164.26,
+          "end": 164.32,
+          "p": 1.0
+        },
+        {
+          "w": "'apprentissage,",
+          "start": 164.32,
+          "end": 165.14,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 165.14,
+      "end": 173.96,
+      "text": "ou les réformes de l'assurance chômage de 2019 et 2023 ont visé à ramener vers l'emploi des personnes qui en étaient éloignées",
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "ou",
+          "start": 165.14,
+          "end": 165.7,
+          "p": 0.015
+        },
+        {
+          "w": "les",
+          "start": 165.7,
+          "end": 165.82,
+          "p": 1.0
+        },
+        {
+          "w": "réformes",
+          "start": 165.82,
+          "end": 166.28,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 166.28,
+          "end": 166.3,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 166.3,
+          "end": 166.4,
+          "p": 1.0
+        },
+        {
+          "w": "'assurance",
+          "start": 166.4,
+          "end": 166.74,
+          "p": 1.0
+        },
+        {
+          "w": "chômage",
+          "start": 166.74,
+          "end": 167.42,
+          "p": 0.946
+        },
+        {
+          "w": "de",
+          "start": 167.42,
+          "end": 167.64,
+          "p": 1.0
+        },
+        {
+          "w": "2019",
+          "start": 167.64,
+          "end": 167.98,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 167.98,
+          "end": 168.6,
+          "p": 1.0
+        },
+        {
+          "w": "2023",
+          "start": 168.6,
+          "end": 169.1,
+          "p": 1.0
+        },
+        {
+          "w": "ont",
+          "start": 169.1,
+          "end": 169.96,
+          "p": 0.94
+        },
+        {
+          "w": "visé",
+          "start": 169.96,
+          "end": 170.48,
+          "p": 1.0
+        },
+        {
+          "w": "à",
+          "start": 170.48,
+          "end": 170.64,
+          "p": 1.0
+        },
+        {
+          "w": "ramener",
+          "start": 170.64,
+          "end": 171.02,
+          "p": 1.0
+        },
+        {
+          "w": "vers",
+          "start": 171.02,
+          "end": 171.16,
+          "p": 1.0
+        },
+        {
+          "w": "l",
+          "start": 171.16,
+          "end": 171.28,
+          "p": 1.0
+        },
+        {
+          "w": "'emploi",
+          "start": 171.28,
+          "end": 171.68,
+          "p": 1.0
+        },
+        {
+          "w": "des",
+          "start": 171.68,
+          "end": 172.06,
+          "p": 1.0
+        },
+        {
+          "w": "personnes",
+          "start": 172.06,
+          "end": 172.46,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 172.46,
+          "end": 172.72,
+          "p": 1.0
+        },
+        {
+          "w": "en",
+          "start": 172.72,
+          "end": 172.86,
+          "p": 1.0
+        },
+        {
+          "w": "étaient",
+          "start": 172.86,
+          "end": 173.1,
+          "p": 1.0
+        },
+        {
+          "w": "éloignées",
+          "start": 173.1,
+          "end": 173.96,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 173.96,
+      "end": 176.36,
+      "text": "et qui sont généralement moins qualifiées.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "et",
+          "start": 173.96,
+          "end": 174.42,
+          "p": 0.994
+        },
+        {
+          "w": "qui",
+          "start": 174.42,
+          "end": 174.52,
+          "p": 1.0
+        },
+        {
+          "w": "sont",
+          "start": 174.52,
+          "end": 174.68,
+          "p": 1.0
+        },
+        {
+          "w": "généralement",
+          "start": 174.68,
+          "end": 175.32,
+          "p": 1.0
+        },
+        {
+          "w": "moins",
+          "start": 175.32,
+          "end": 175.76,
+          "p": 1.0
+        },
+        {
+          "w": "qualifiées.",
+          "start": 175.76,
+          "end": 176.36,
+          "p": 0.756
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 176.7,
+      "end": 183.76,
+      "text": "Ainsi, entre fin 2019 et 2023, le taux d'emploi français a beaucoup augmenté.",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "w": "Ainsi,",
+          "start": 176.7,
+          "end": 177.62,
+          "p": 1.0
+        },
+        {
+          "w": "entre",
+          "start": 177.68,
+          "end": 178.16,
+          "p": 1.0
+        },
+        {
+          "w": "fin",
+          "start": 178.16,
+          "end": 178.54,
+          "p": 1.0
+        },
+        {
+          "w": "2019",
+          "start": 178.54,
+          "end": 179.0,
+          "p": 1.0
+        },
+        {
+          "w": "et",
+          "start": 179.0,
+          "end": 179.64,
+          "p": 1.0
+        },
+        {
+          "w": "2023,",
+          "start": 179.64,
+          "end": 180.1,
+          "p": 1.0
+        },
+        {
+          "w": "le",
+          "start": 180.58,
+          "end": 181.12,
+          "p": 1.0
+        },
+        {
+          "w": "taux",
+          "start": 181.12,
+          "end": 181.46,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 181.46,
+          "end": 181.52,
+          "p": 1.0
+        },
+        {
+          "w": "'emploi",
+          "start": 181.52,
+          "end": 181.98,
+          "p": 0.987
+        },
+        {
+          "w": "français",
+          "start": 181.98,
+          "end": 182.34,
+          "p": 1.0
+        },
+        {
+          "w": "a",
+          "start": 182.34,
+          "end": 182.82,
+          "p": 1.0
+        },
+        {
+          "w": "beaucoup",
+          "start": 182.82,
+          "end": 183.12,
+          "p": 1.0
+        },
+        {
+          "w": "augmenté.",
+          "start": 183.12,
+          "end": 183.76,
+          "p": 1.0
+        }
+      ]
+    }
+  ],
+  "excerpt_id": "ep2_productivite_1",
+  "variant": "hotwords_priority",
+  "adaptation": {
+    "hotwords": "ASR, Baisse, recul, décrochage de la productivité, Productivité moyenne, Richesse produite, Covid, crise sanitaire, pandémie, Produit intérieur brut (PIB), Productivité, Productivité du travail, Productivité par tête, Productivité horaire, Productivité apparente du travail, Valeur ajoutée, Production, Secteur marchand, Périmètre de calcul, Taux d’emploi, Main-d’œuvre, Effet de composition de la main-d’œuvre, Insertion professionnelle, Apprentissage, Niveau de qualification, Croissance enrichie en emplois, Rétention des salariés, Activité partielle, Arrêt maladie, Facteurs de production, Capital, Progrès technique",
+    "n_terms": 28
+  },
+  "hyp_terms": {
+    "Productivité apparente du travail": 1,
+    "Productivité": 7,
+    "Facteurs de production": 1,
+    "Secteur marchand": 2,
+    "Valeur ajoutée": 2,
+    "Productivité du travail": 1,
+    "Covid / crise sanitaire / pandémie": 2,
+    "Tendance pré-Covid": 1,
+    "Baisse / recul / décrochage de la productivité": 3,
+    "Activité partielle": 1,
+    "Richesse produite": 1,
+    "Produit intérieur brut (PIB)": 1,
+    "Apprentissage": 1,
+    "Taux d’emploi": 1
+  },
+  "terms_expected": 27,
+  "terms_found": 25,
+  "terms_invented": 0,
+  "term_recall": 0.9259,
+  "missed_terms": [
+    "Covid / crise sanitaire / pandémie",
+    "Productivité"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "model": "large-v2",
+  "resolved": [
+    {
+      "at": "00:05",
+      "pdf": "déduplication",
+      "whisper": "détection... La duplication...",
+      "context": "la … aide à identifier",
+      "kept": "PDF",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:23",
+      "pdf": "∅",
+      "whisper": "donc...",
+      "context": "nous devons aussi … documenter le data",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:32",
+      "pdf": "le résultat présenté",
+      "whisper": "les résultats présentés",
+      "context": "de transformation et … dans l outil",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "00:53",
+      "pdf": "Le premier",
+      "whisper": "La première",
+      "context": " … est le volume",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "01:04",
+      "pdf": "appelé backlog.",
+      "whisper": "appelés backlogs.",
+      "context": "en attente parfois … ",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "01:13",
+      "pdf": "investigations approfondies",
+      "whisper": "investigation approfondie",
+      "context": "des alertes en … et le taux",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "02:21",
+      "pdf": "∅",
+      "whisper": "noter",
+      "context": "il faut … aussi",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:22",
+      "pdf": "∅",
+      "whisper": "qu'il faut",
+      "context": "aussi … examiner l explicabilité",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:29",
+      "pdf": "aux changements",
+      "whisper": "au changement",
+      "context": "les risques liés … de comportement",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "02:33",
+      "pdf": "∅",
+      "whisper": "par exemple",
+      "context": "modèle qui produit … un score élevé",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    },
+    {
+      "at": "02:49",
+      "pdf": "au résultat",
+      "whisper": "aux résultats",
+      "context": "être assimilée mécaniquement … d un algorithme",
+      "kept": "PDF",
+      "rule": "homophone"
+    },
+    {
+      "at": "02:55",
+      "pdf": "ce webinaire,",
+      "whisper": "cette réunion,",
+      "context": "pour conclure … retenons que la",
+      "kept": "WHISPER",
+      "rule": "large-v2"
+    }
+  ]
+}

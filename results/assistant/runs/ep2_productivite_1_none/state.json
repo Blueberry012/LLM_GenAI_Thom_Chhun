@@ -1,0 +1,501 @@
+{
+  "meeting_id": "ep2_productivite_1",
+  "glossary": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\glossaries\\glossary_podcasts.json",
+  "part": "PARTIE II",
+  "audio": null,
+  "transcript": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\results\\transcription\\baseline\\ep2_productivite_1.json",
+  "enrichment": "none",
+  "llm": "qwen3:4b",
+  "chunk_seconds": 90.0,
+  "segments": [
+    {
+      "id": "S001",
+      "start": 0.82,
+      "end": 5.48,
+      "text": "En l'absence de correction, on parlera de productivité apparente du travail."
+    },
+    {
+      "id": "S002",
+      "start": 6.6,
+      "end": 13.84,
+      "text": "Apparente, car la productivité peut être affectée par l'évolution de facteurs de production autres que le seul travail."
+    },
+    {
+      "id": "S003",
+      "start": 14.96,
+      "end": 19.16,
+      "text": "Bref, derrière chaque calcul, il y a des choix méthodologiques."
+    },
+    {
+      "id": "S004",
+      "start": 19.52,
+      "end": 31.12,
+      "text": "Ainsi, dans un bulletin publié en mars 2024, la Banque de France a fait le choix de mesurer la productivité apparente, moyenne et par tête du secteur marchand,"
+    },
+    {
+      "id": "S005",
+      "start": 31.16,
+      "end": 35.68,
+      "text": "c'est-à-dire sans prendre en compte les associations et les administrations."
+    },
+    {
+      "id": "S006",
+      "start": 37.46,
+      "end": 41.56,
+      "text": "Concrètement, elle a divisé la valeur ajoutée créée par le secteur marchand"
+    },
+    {
+      "id": "S007",
+      "start": 41.89,
+      "end": 45.75,
+      "text": "par le nombre de personnes ayant un emploi, quel que soit leur temps de travail."
+    },
+    {
+      "id": "S008",
+      "start": 46.21,
+      "end": 52.67,
+      "text": "Ce qu'on observait dans ce bulletin, c'est que depuis 2019, la productivité du travail baissait."
+    },
+    {
+      "id": "S009",
+      "start": 53.37,
+      "end": 56.79,
+      "text": "Depuis le Covid, on observe un plongeon de la productivité,"
+    },
+    {
+      "id": "S010",
+      "start": 56.79,
+      "end": 61.23,
+      "text": "moins 8,5% par rapport à la tendance pré-Covid selon les chiffres de la Banque de France."
+    },
+    {
+      "id": "S011",
+      "start": 61.57,
+      "end": 69.53,
+      "text": "Ces données ont toutefois été révisées fin mai 2024 pour prendre en compte les chiffres actualisés de la valeur ajoutée et de l'emploi."
+    },
+    {
+      "id": "S012",
+      "start": 70.69,
+      "end": 77.31,
+      "text": "Par rapport à la tendance pré-crise du Covid, la perte de productivité serait finalement d'environ 6%."
+    },
+    {
+      "id": "S013",
+      "start": 78.84,
+      "end": 82.86,
+      "text": "Pourtant, je n'ai pas l'impression qu'autour de moi, les gens travaillent moins qu'avant."
+    },
+    {
+      "id": "S014",
+      "start": 83.0,
+      "end": 87.9,
+      "text": "On comprend que c'est une donnée macroéconomique qui n'a pas grand-chose à voir avec mon efficacité au bureau."
+    },
+    {
+      "id": "S015",
+      "start": 88.28,
+      "end": 89.8,
+      "text": "Alors qu'est-ce que ça veut dire ?"
+    },
+    {
+      "id": "S016",
+      "start": 91.36,
+      "end": 97.28,
+      "text": "Contrairement à ce qu'on pourrait croire, cette baisse n'est pas due à une diminution de l'effort des travailleurs."
+    },
+    {
+      "id": "S017",
+      "start": 98.1,
+      "end": 105.84,
+      "text": "D'un point de vue statistique, le bulletin ne montre pas de lien entre la baisse de la productivité et l'essor du télétravail."
+    },
+    {
+      "id": "S018",
+      "start": 106.28,
+      "end": 111.96,
+      "text": "Le bulletin montre aussi que l'impact de l'activité partielle et des arrêts maladie sur la productivité"
+    },
+    {
+      "id": "S019",
+      "start": 111.96,
+      "end": 118.68,
+      "text": "qui ont pu jouer pendant la crise du Covid s'est résorbé et n'est plus significatif depuis mi-2023."
+    },
+    {
+      "id": "S020",
+      "start": 119.16,
+      "end": 121.18,
+      "text": "Quelles sont les explications de la Banque de France ?"
+    },
+    {
+      "id": "S021",
+      "start": 121.53,
+      "end": 125.35,
+      "text": "Les causes sont en réalité plus complexes et parfois même positives."
+    },
+    {
+      "id": "S022",
+      "start": 125.97,
+      "end": 133.05,
+      "text": "En effet, si on garde en tête que la productivité est un rapport entre des richesses produites et des emplois,"
+    },
+    {
+      "id": "S023",
+      "start": 133.07,
+      "end": 140.27,
+      "text": "la baisse de la productivité veut aussi dire que la création d'emplois a été plus dynamique que celle des richesses."
+    },
+    {
+      "id": "S024",
+      "start": 140.89,
+      "end": 144.79,
+      "text": "Il y a deux variables, la richesse produite de PIB, vous l'avez dit, le nombre de travailleurs."
+    },
+    {
+      "id": "S025",
+      "start": 145.15,
+      "end": 149.37,
+      "text": "Aujourd'hui, en fait, on est plus nombreux pour produire la même richesse, c'est ça ?"
+    },
+    {
+      "id": "S026",
+      "start": 149.75,
+      "end": 154.53,
+      "text": "Exactement, on est plus nombreux, la croissance, comme on dit les économistes, s'est enrichie en emploi."
+    },
+    {
+      "id": "S027",
+      "start": 154.94,
+      "end": 159.36,
+      "text": "En France, des politiques publiques comme la loi travail de 2017,"
+    },
+    {
+      "id": "S028",
+      "start": 159.86,
+      "end": 165.12,
+      "text": "la loi avenir professionnel de 2018 en faveur notamment de l'apprentissage"
+    },
+    {
+      "id": "S029",
+      "start": 165.12,
+      "end": 169.16,
+      "text": "ou les réformes de l'assurance chômage de 2019 et 2023"
+    },
+    {
+      "id": "S030",
+      "start": 169.16,
+      "end": 173.96,
+      "text": "ont visé à ramener vers l'emploi des personnes qui en étaient éloignées"
+    },
+    {
+      "id": "S031",
+      "start": 173.96,
+      "end": 176.36,
+      "text": "et qui sont généralement moins qualifiées."
+    },
+    {
+      "id": "S032",
+      "start": 177.02,
+      "end": 183.78,
+      "text": "Ainsi, entre fin 2019 et 2023, le taux d'emploi français a beaucoup augmenté."
+    }
+  ],
+  "chunks": [
+    [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015"
+    ],
+    [
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026",
+      "S027",
+      "S028",
+      "S029",
+      "S030",
+      "S031"
+    ],
+    [
+      "S032"
+    ]
+  ],
+  "current_chunk": 3,
+  "summary": [
+    {
+      "text": "Contrairement à ce qu'on pourrait croire, cette baisse n'est pas due à une diminution de l'effort des travailleurs.",
+      "segment_ids": [
+        "S016"
+      ]
+    },
+    {
+      "text": "D'un point de vue statistique, le bulletin ne montre pas de lien entre la baisse de la productivité et l'essor du télétravail.",
+      "segment_ids": [
+        "S017"
+      ]
+    },
+    {
+      "text": "L'impact de l'activité partielle et des arrêts maladie sur la productivité qui ont pu jouer pendant la crise du Covid s'est résorbé et n'est plus significatif depuis mi-2023.",
+      "segment_ids": [
+        "S018",
+        "S019"
+      ]
+    },
+    {
+      "text": "Les causes sont en réalité plus complexes et parfois même positives.",
+      "segment_ids": [
+        "S021"
+      ]
+    },
+    {
+      "text": "Si on garde en tête que la productivité est un rapport entre des richesses produites et des emplois, la baisse de la productivité veut aussi dire que la création d'emplois a été plus dynamique que celle des richesses.",
+      "segment_ids": [
+        "S022",
+        "S023"
+      ]
+    },
+    {
+      "text": "Aujourd'hui, en fait, on est plus nombreux pour produire la même richesse, c'est ça ?",
+      "segment_ids": [
+        "S025"
+      ]
+    },
+    {
+      "text": "Exactement, on est plus nombreux, la croissance, comme on dit les économistes, s'est enrichie en emploi.",
+      "segment_ids": [
+        "S026"
+      ]
+    },
+    {
+      "text": "En France, des politiques publiques comme la loi travail de 2017, la loi avenir professionnel de 2018 en faveur notamment de l'apprentissage ou les réformes de l'assurance chômage de 2019 et 2023 ont visé à ramener vers l'emploi des personnes qui en étaient éloignées et qui sont généralement moins q",
+      "segment_ids": [
+        "S027",
+        "S028",
+        "S029",
+        "S030",
+        "S031"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "Q1",
+      "type": "open_question",
+      "what": "Qu'est-ce que ça veut dire ?",
+      "who": null,
+      "when": null,
+      "quote": "Alors qu'est-ce que ça veut dire ?",
+      "segment_ids": [
+        "S015"
+      ],
+      "start": 88.28,
+      "end": 89.8,
+      "chunk": 0,
+      "status": "proposé",
+      "notes": [
+        "segments cités corrigés d'après la citation"
+      ]
+    },
+    {
+      "id": "Q2",
+      "type": "open_question",
+      "what": "Quelles sont les explications de la Banque de France ?",
+      "who": null,
+      "when": null,
+      "quote": "Quelles sont les explications de la Banque de France ?",
+      "segment_ids": [
+        "S020"
+      ],
+      "start": 119.16,
+      "end": 121.18,
+      "chunk": 1,
+      "status": "proposé",
+      "notes": []
+    }
+  ],
+  "enrichments": [],
+  "rejected": [
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "Par rapport à la tendance pré-crise du Covid, la perte de productivité serait finalement d'environ 6%.",
+        "segments": [
+          "S012"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "Pourtant, je n'ai pas l'impression qu'autour de moi, les gens travaillent moins qu'avant.",
+        "segments": [
+          "S013"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "On comprend que c'est une donnée macroéconomique qui n'a pas grand-chose à voir avec mon efficacité au bureau.",
+        "segments": [
+          "S014"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "summarize",
+      "chunk": 0,
+      "point": {
+        "text": "Alors qu'est-ce que ça veut dire ?",
+        "segments": [
+          "S015"
+        ]
+      },
+      "reason": "plus de 8 points"
+    },
+    {
+      "skill": "extract",
+      "chunk": 2,
+      "item": {
+        "type": "open_question",
+        "what": "Quel est le taux d'emploi français à la fin de 2023 ?",
+        "who": null,
+        "when": null,
+        "quote": "Ainsi, entre fin 2019 et 2023, le taux d'emploi français a beaucoup augmenté.",
+        "segments": [
+          "S032 02:57"
+        ]
+      },
+      "reason": "question ouverte sans question posée ni point laissé en suspens"
+    }
+  ],
+  "status": "à valider",
+  "error": "",
+  "visited_nodes": [
+    "check_input",
+    "transcribe",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "enrich",
+    "summarize",
+    "extract",
+    "next_passage",
+    "write_minutes",
+    "done"
+  ],
+  "transitions": [
+    {
+      "from": "check_input",
+      "to": "transcribe",
+      "condition": "input_ok"
+    },
+    {
+      "from": "transcribe",
+      "to": "enrich",
+      "condition": "speech_found"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "enrich",
+      "condition": "more_passages"
+    },
+    {
+      "from": "enrich",
+      "to": "summarize",
+      "condition": "enriched"
+    },
+    {
+      "from": "summarize",
+      "to": "extract",
+      "condition": "summary_updated"
+    },
+    {
+      "from": "extract",
+      "to": "next_passage",
+      "condition": "items_checked"
+    },
+    {
+      "from": "next_passage",
+      "to": "write_minutes",
+      "condition": "all_passages_done"
+    },
+    {
+      "from": "write_minutes",
+      "to": "done",
+      "condition": "minutes_written"
+    }
+  ],
+  "timings": {
+    "asr_s": 22.1,
+    "llm_s": 25.56,
+    "llm_calls": 6
+  }
+}

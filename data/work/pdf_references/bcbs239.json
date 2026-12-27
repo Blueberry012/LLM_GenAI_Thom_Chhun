@@ -1,0 +1,264 @@
+{
+  "recording_id": "bcbs239",
+  "source_pdf": "Audio 2_BCBS239/Transcript.pdf",
+  "turns": [
+    {
+      "text": "Bonjour à tous. Merci d’être présents pour ce point consacré à la mise en conformité de notre dispositif de gouvernance des données de risque avec les principes BCBS 239.",
+      "speaker": null
+    },
+    {
+      "text": "L’objectif de cette réunion est de faire le point sur trois sujets : la qualité de nos données de risque, notre capacité à agréger ces données rapidement et de manière fiable, et l’amélioration de nos reportings à destination de la direction générale et des instances de gouvernance.",
+      "speaker": null
+    },
+    {
+      "text": "Pour rappel, BCBS 239 signifie Basel Committee on Banking Supervision, numéro 239. Il s’agit des principes publiés en janvier 2013 par le Comité de Bâle sur le contrôle bancaire. Leur objectif est de renforcer les capacités d’agrégation des données de risque et les pratiques de reporting interne des banques, en particulier des établissements d’importance systémique.",
+      "speaker": null
+    },
+    {
+      "text": "Ces principes ont notamment été mis en avant après la crise financière de 2007-2008, qui a révélé des difficultés importantes pour certaines banques à consolider rapidement leurs expositions et à disposer d’une vision globale de leurs risques.",
+      "speaker": null
+    },
+    {
+      "text": "Aujourd’hui, notre enjeu est donc de nous assurer que les données utilisées pour piloter les risques sont fiables, complètes, cohérentes et disponibles dans les délais attendus.",
+      "speaker": null
+    },
+    {
+      "text": "Commençons par la gouvernance des données.",
+      "speaker": null
+    },
+    {
+      "text": "Dans notre organisation, plusieurs directions contribuent à la production et à l’utilisation des données de risque : les équipes Risques, la Finance, les métiers bancaires, la conformité et la Direction des systèmes d’information.",
+      "speaker": null
+    },
+    {
+      "text": "Chaque équipe possède ses propres applications, ses référentiels et ses règles de gestion. Cette organisation peut entraîner des divergences dans la définition d’un même indicateur ou dans la manière de calculer une exposition.",
+      "speaker": null
+    },
+    {
+      "text": "Prenons un exemple concret. Le département Risques et le département Finance utilisent tous les deux une donnée relative à l’exposition d’un client professionnel. Pourtant, cette donnée peut être calculée à partir de sources différentes, avec des règles de transformation distinctes.",
+      "speaker": null
+    },
+    {
+      "text": "Si les deux départements utilisent des définitions différentes sans le savoir, leurs reportings peuvent présenter des montants divergents.",
+      "speaker": null
+    },
+    {
+      "text": "Pour résoudre ce problème, nous devons clarifier les responsabilités liées aux données. Nous devons identifier les Data Owners, c’est-à-dire les responsables métier des données, ainsi que les Data Stewards, qui contribuent à leur définition, à leur documentation et au suivi de leur qualité.",
+      "speaker": null
+    },
+    {
+      "text": "Nous devons également mettre en place un dictionnaire de données commun. Ce dictionnaire doit préciser la définition métier de chaque indicateur, son format, son système source, ses règles de calcul et ses conditions d’utilisation.",
+      "speaker": null
+    },
+    {
+      "text": "Il est important de distinguer le dictionnaire de données du Data Catalog. Le dictionnaire décrit les concepts et leurs définitions. Le Data Catalog permet de centraliser et de rechercher les métadonnées relatives aux jeux de données, aux tables, aux colonnes et aux processus associés.",
+      "speaker": null
+    },
+    {
+      "text": "La Data Lineage, ou traçabilité des données, complète ce dispositif. Elle permet de comprendre le parcours d’une donnée depuis sa source jusqu’au rapport final, en passant par les différentes transformations et agrégations.",
+      "speaker": null
+    },
+    {
+      "text": "Cette traçabilité est essentielle lorsqu’un indicateur présente une anomalie. Elle permet de remonter à l’origine du problème plutôt que de corriger uniquement le résultat visible dans le tableau de bord.",
+      "speaker": null
+    },
+    {
+      "text": "Passons maintenant à l’agrégation des données de risque, également appelée Risk Data Aggregation.",
+      "speaker": null
+    },
+    {
+      "text": "L’agrégation consiste à collecter, rapprocher et consolider des données provenant de différentes entités, applications et lignes métiers afin d’obtenir une vision cohérente de l’exposition globale de la banque.",
+      "speaker": null
+    },
+    {
+      "text": "Cette opération peut concerner le risque de crédit, le risque de marché, le risque de liquidité ou encore le risque opérationnel.",
+      "speaker": null
+    },
+    {
+      "text": "Prenons le cas d’un groupe bancaire présent dans plusieurs pays. Une même contrepartie peut être enregistrée dans différents systèmes, avec des identifiants distincts ou des formats de données différents.",
+      "speaker": null
+    },
+    {
+      "text": "Si nous ne sommes pas capables de rapprocher correctement ces enregistrements, nous risquons de sous-estimer ou de surestimer notre exposition globale à cette contrepartie.",
+      "speaker": null
+    },
+    {
+      "text": "C’est pourquoi l’identification des clients, des contreparties, des entités juridiques et des comptes doit reposer sur des règles cohérentes. Les identifiants uniques, les référentiels communs et les règles de rapprochement jouent ici un rôle majeur.",
+      "speaker": null
+    },
+    {
+      "text": "Nous devons également surveiller plusieurs dimensions de la qualité des données.",
+      "speaker": null
+    },
+    {
+      "text": "La première est l’exactitude : la donnée correspond-elle à la réalité qu’elle est censée représenter ?",
+      "speaker": null
+    },
+    {
+      "text": "La deuxième est la complétude : toutes les données nécessaires sont-elles disponibles, notamment pour les expositions significatives ?",
+      "speaker": null
+    },
+    {
+      "text": "La troisième est la cohérence : les valeurs sont-elles compatibles entre les systèmes et les référentiels ?",
+      "speaker": null
+    },
+    {
+      "text": "La quatrième est la fraîcheur, ou data freshness : les données sont-elles suffisamment récentes pour permettre une décision pertinente ?",
+      "speaker": null
+    },
+    {
+      "text": "Enfin, nous devons contrôler l’intégrité des données, c’est-à-dire nous assurer qu’elles ne sont pas modifiées de manière non autorisée et que leur fiabilité est préservée.",
+      "speaker": null
+    },
+    {
+      "text": "Pour suivre ces dimensions, nous pouvons définir des indicateurs de qualité, ou Data Quality KPIs. Par exemple, le taux de complétude des champs obligatoires, le nombre d’identifiants en doublon, le pourcentage d’enregistrements rejetés ou le nombre d’anomalies non résolues.",
+      "speaker": null
+    },
+    {
+      "text": "Ces indicateurs doivent être associés à des seuils d’alerte et à des règles d’escalade. Lorsqu’un seuil est dépassé, une notification doit être adressée au responsable concerné afin qu’une analyse de cause racine soit réalisée.",
+      "speaker": null
+    },
+    {
+      "text": "L’objectif n’est pas simplement de mesurer les anomalies. Il faut aussi définir un plan de remédiation, identifier un responsable et suivre la résolution jusqu’à la clôture de l’incident.",
+      "speaker": null
+    },
+    {
+      "text": "Le troisième sujet concerne l’architecture des données.",
+      "speaker": null
+    },
+    {
+      "text": "Dans certaines banques, les données sont réparties entre des applications historiques, des bases relationnelles, des entrepôts de données et des plateformes plus récentes. Cette architecture peut rendre difficile l’obtention d’une vue consolidée des risques.",
+      "speaker": null
+    },
+    {
+      "text": "Nous devons donc cartographier les flux de données, documenter les systèmes sources et identifier les transformations appliquées à chaque étape.",
+      "speaker": null
+    },
+    {
+      "text": "Prenons un flux simplifié. Les données de crédit sont d’abord extraites du système de gestion des prêts. Elles sont ensuite intégrées dans une plateforme de données, enrichies avec les informations du référentiel client, puis agrégées pour produire un indicateur d’exposition.",
+      "speaker": null
+    },
+    {
+      "text": "À chaque étape, des contrôles doivent être réalisés.",
+      "speaker": null
+    },
+    {
+      "text": "Par exemple, le nombre d’enregistrements reçus doit être comparé au nombre d’enregistrements intégrés. Les montants agrégés peuvent être rapprochés des données de référence. Les rejets doivent être documentés et les écarts significatifs doivent faire l’objet d’une investigation.",
+      "speaker": null
+    },
+    {
+      "text": "Ces contrôles participent à la réconciliation des données, c’est-à-dire à la comparaison de résultats issus de plusieurs sources ou traitements afin d’expliquer les différences constatées.",
+      "speaker": null
+    },
+    {
+      "text": "L’automatisation est également un enjeu majeur. Des manipulations manuelles répétées dans des fichiers Excel peuvent introduire des erreurs, rendre les traitements difficiles à reproduire et limiter la traçabilité.",
+      "speaker": null
+    },
+    {
+      "text": "Cela ne signifie pas que toute intervention humaine doit être supprimée. Certaines analyses nécessitent un jugement expert. En revanche, les traitements manuels critiques doivent être documentés, contrôlés et réduits lorsque cela est possible.",
+      "speaker": null
+    },
+    {
+      "text": "L’architecture doit aussi être suffisamment adaptable pour répondre à une demande urgente de la direction ou du superviseur, y compris en période de crise.",
+      "speaker": null
+    },
+    {
+      "text": "Abordons maintenant le reporting des risques.",
+      "speaker": null
+    },
+    {
+      "text": "Un reporting de qualité doit présenter une information exacte, complète, compréhensible et adaptée à son destinataire.",
+      "speaker": null
+    },
+    {
+      "text": "Un analyste risque n’a pas nécessairement besoin du même niveau de détail qu’un membre du comité exécutif. Les données doivent donc être présentées selon les besoins des utilisateurs, sans masquer les informations essentielles à la décision.",
+      "speaker": null
+    },
+    {
+      "text": "La fréquence de production est également importante. Certains indicateurs peuvent être produits quotidiennement, tandis que d’autres suivent un calendrier différent en fonction de la nature du risque et des besoins de pilotage.",
+      "speaker": null
+    },
+    {
+      "text": "La rapidité ne doit toutefois pas se faire au détriment de la fiabilité. Un reporting transmis rapidement, mais contenant des erreurs matérielles, peut conduire à une mauvaise décision.",
+      "speaker": null
+    },
+    {
+      "text": "Imaginons qu’une banque découvre une concentration importante d’expositions sur un secteur économique fragilisé. Elle doit pouvoir identifier les contreparties concernées, consolider les montants engagés et mesurer l’impact potentiel sur son profil de risque.",
+      "speaker": null
+    },
+    {
+      "text": "Cette analyse peut nécessiter une segmentation par pays, secteur d’activité, ligne métier ou entité juridique.",
+      "speaker": null
+    },
+    {
+      "text": "Elle peut également nécessiter des scénarios de stress testing. Le stress testing consiste à évaluer la résistance de la banque à des conditions économiques ou financières défavorables, par exemple une hausse brutale des taux d’intérêt, une dégradation du risque de crédit ou une baisse importante de la liquidité disponible.",
+      "speaker": null
+    },
+    {
+      "text": "Pour que ces analyses soient pertinentes, les données utilisées doivent être suffisamment fiables et les hypothèses clairement documentées.",
+      "speaker": null
+    },
+    {
+      "text": "Les reportings doivent aussi permettre d’identifier les limites des données disponibles, les approximations utilisées et les éventuelles lacunes dans la couverture des risques.",
+      "speaker": null
+    },
+    {
+      "text": "Une donnée manquante ne doit pas être dissimulée derrière un indicateur consolidé. Son impact doit être évalué, documenté et communiqué aux destinataires concernés.",
+      "speaker": null
+    },
+    {
+      "text": "Pour conclure, je propose de structurer notre plan d’action autour de quatre priorités.",
+      "speaker": null
+    },
+    {
+      "text": "La première consiste à renforcer la gouvernance des données critiques, en identifiant les Data Owners, les Data Stewards et les responsabilités de chaque équipe.",
+      "speaker": null
+    },
+    {
+      "text": "La deuxième consiste à améliorer la documentation. Nous devons disposer de définitions métier communes, d’un dictionnaire de données, d’une cartographie des systèmes sources et d’une traçabilité des transformations.",
+      "speaker": null
+    },
+    {
+      "text": "La troisième priorité concerne les contrôles de qualité. Nous devons formaliser les règles de validation, suivre les indicateurs de qualité et organiser la remédiation des anomalies.",
+      "speaker": null
+    },
+    {
+      "text": "La quatrième consiste à améliorer la capacité d’agrégation et de reporting, notamment pour répondre aux demandes urgentes et disposer d’une vision consolidée des risques.",
+      "speaker": null
+    },
+    {
+      "text": "Ces actions doivent être hiérarchisées selon la criticité des données, le niveau de risque associé et les difficultés techniques rencontrées.",
+      "speaker": null
+    },
+    {
+      "text": "Il faut également définir des indicateurs de suivi, un calendrier de mise en œuvre et des modalités de gouvernance permettant de suivre les progrès réalisés.",
+      "speaker": null
+    },
+    {
+      "text": "Enfin, rappelons que BCBS 239 ne se résume pas à un projet informatique. Il s’agit d’un dispositif qui mobilise les métiers, la fonction Risques, la Finance, la gouvernance des données et la DSI.",
+      "speaker": null
+    },
+    {
+      "text": "La conformité repose sur la combinaison de responsabilités clairement définies, de processus robustes, d’une architecture adaptée et de données de qualité.",
+      "speaker": null
+    },
+    {
+      "text": "Notre objectif final est de permettre à la banque de prendre des décisions éclairées à partir d’informations fiables, disponibles au bon moment et suffisamment complètes pour identifier, mesurer et piloter ses risques.",
+      "speaker": null
+    },
+    {
+      "text": "Merci à tous pour votre participation. Nous pouvons maintenant passer aux questions et définir les prochaines étapes.",
+      "speaker": null
+    }
+  ],
+  "dropped": [
+    "Introduction — Le contexte de la réunion",
+    "Partie 1 — Gouvernance et responsabilité des données",
+    "Partie 2 — Qualité et agrégation des données de risque",
+    "Partie 3 — Architecture des données et systèmes d’information",
+    "Partie 4 — Reporting, délais et gestion des risques",
+    "Partie 5 — Plan d’action et conclusion"
+  ],
+  "text": "Bonjour à tous. Merci d’être présents pour ce point consacré à la mise en conformité de notre dispositif de gouvernance des données de risque avec les principes BCBS 239. L’objectif de cette réunion est de faire le point sur trois sujets : la qualité de nos données de risque, notre capacité à agréger ces données rapidement et de manière fiable, et l’amélioration de nos reportings à destination de la direction générale et des instances de gouvernance. Pour rappel, BCBS 239 signifie Basel Committee on Banking Supervision, numéro 239. Il s’agit des principes publiés en janvier 2013 par le Comité de Bâle sur le contrôle bancaire. Leur objectif est de renforcer les capacités d’agrégation des données de risque et les pratiques de reporting interne des banques, en particulier des établissements d’importance systémique. Ces principes ont notamment été mis en avant après la crise financière de 2007-2008, qui a révélé des difficultés importantes pour certaines banques à consolider rapidement leurs expositions et à disposer d’une vision globale de leurs risques. Aujourd’hui, notre enjeu est donc de nous assurer que les données utilisées pour piloter les risques sont fiables, complètes, cohérentes et disponibles dans les délais attendus. Commençons par la gouvernance des données. Dans notre organisation, plusieurs directions contribuent à la production et à l’utilisation des données de risque : les équipes Risques, la Finance, les métiers bancaires, la conformité et la Direction des systèmes d’information. Chaque équipe possède ses propres applications, ses référentiels et ses règles de gestion. Cette organisation peut entraîner des divergences dans la définition d’un même indicateur ou dans la manière de calculer une exposition. Prenons un exemple concret. Le département Risques et le département Finance utilisent tous les deux une donnée relative à l’exposition d’un client professionnel. Pourtant, cette donnée peut être calculée à partir de sources différentes, avec des règles de transformation distinctes. Si les deux départements utilisent des définitions différentes sans le savoir, leurs reportings peuvent présenter des montants divergents. Pour résoudre ce problème, nous devons clarifier les responsabilités liées aux données. Nous devons identifier les Data Owners, c’est-à-dire les responsables métier des données, ainsi que les Data Stewards, qui contribuent à leur définition, à leur documentation et au suivi de leur qualité. Nous devons également mettre en place un dictionnaire de données commun. Ce dictionnaire doit préciser la définition métier de chaque indicateur, son format, son système source, ses règles de calcul et ses conditions d’utilisation. Il est important de distinguer le dictionnaire de données du Data Catalog. Le dictionnaire décrit les concepts et leurs définitions. Le Data Catalog permet de centraliser et de rechercher les métadonnées relatives aux jeux de données, aux tables, aux colonnes et aux processus associés. La Data Lineage, ou traçabilité des données, complète ce dispositif. Elle permet de comprendre le parcours d’une donnée depuis sa source jusqu’au rapport final, en passant par les différentes transformations et agrégations. Cette traçabilité est essentielle lorsqu’un indicateur présente une anomalie. Elle permet de remonter à l’origine du problème plutôt que de corriger uniquement le résultat visible dans le tableau de bord. Passons maintenant à l’agrégation des données de risque, également appelée Risk Data Aggregation. L’agrégation consiste à collecter, rapprocher et consolider des données provenant de différentes entités, applications et lignes métiers afin d’obtenir une vision cohérente de l’exposition globale de la banque. Cette opération peut concerner le risque de crédit, le risque de marché, le risque de liquidité ou encore le risque opérationnel. Prenons le cas d’un groupe bancaire présent dans plusieurs pays. Une même contrepartie peut être enregistrée dans différents systèmes, avec des identifiants distincts ou des formats de données différents. Si nous ne sommes pas capables de rapprocher correctement ces enregistrements, nous risquons de sous-estimer ou de surestimer notre exposition globale à cette contrepartie. C’est pourquoi l’identification des clients, des contreparties, des entités juridiques et des comptes doit reposer sur des règles cohérentes. Les identifiants uniques, les référentiels communs et les règles de rapprochement jouent ici un rôle majeur. Nous devons également surveiller plusieurs dimensions de la qualité des données. La première est l’exactitude : la donnée correspond-elle à la réalité qu’elle est censée représenter ? La deuxième est la complétude : toutes les données nécessaires sont-elles disponibles, notamment pour les expositions significatives ? La troisième est la cohérence : les valeurs sont-elles compatibles entre les systèmes et les référentiels ? La quatrième est la fraîcheur, ou data freshness : les données sont-elles suffisamment récentes pour permettre une décision pertinente ? Enfin, nous devons contrôler l’intégrité des données, c’est-à-dire nous assurer qu’elles ne sont pas modifiées de manière non autorisée et que leur fiabilité est préservée. Pour suivre ces dimensions, nous pouvons définir des indicateurs de qualité, ou Data Quality KPIs. Par exemple, le taux de complétude des champs obligatoires, le nombre d’identifiants en doublon, le pourcentage d’enregistrements rejetés ou le nombre d’anomalies non résolues. Ces indicateurs doivent être associés à des seuils d’alerte et à des règles d’escalade. Lorsqu’un seuil est dépassé, une notification doit être adressée au responsable concerné afin qu’une analyse de cause racine soit réalisée. L’objectif n’est pas simplement de mesurer les anomalies. Il faut aussi définir un plan de remédiation, identifier un responsable et suivre la résolution jusqu’à la clôture de l’incident. Le troisième sujet concerne l’architecture des données. Dans certaines banques, les données sont réparties entre des applications historiques, des bases relationnelles, des entrepôts de données et des plateformes plus récentes. Cette architecture peut rendre difficile l’obtention d’une vue consolidée des risques. Nous devons donc cartographier les flux de données, documenter les systèmes sources et identifier les transformations appliquées à chaque étape. Prenons un flux simplifié. Les données de crédit sont d’abord extraites du système de gestion des prêts. Elles sont ensuite intégrées dans une plateforme de données, enrichies avec les informations du référentiel client, puis agrégées pour produire un indicateur d’exposition. À chaque étape, des contrôles doivent être réalisés. Par exemple, le nombre d’enregistrements reçus doit être comparé au nombre d’enregistrements intégrés. Les montants agrégés peuvent être rapprochés des données de référence. Les rejets doivent être documentés et les écarts significatifs doivent faire l’objet d’une investigation. Ces contrôles participent à la réconciliation des données, c’est-à-dire à la comparaison de résultats issus de plusieurs sources ou traitements afin d’expliquer les différences constatées. L’automatisation est également un enjeu majeur. Des manipulations manuelles répétées dans des fichiers Excel peuvent introduire des erreurs, rendre les traitements difficiles à reproduire et limiter la traçabilité. Cela ne signifie pas que toute intervention humaine doit être supprimée. Certaines analyses nécessitent un jugement expert. En revanche, les traitements manuels critiques doivent être documentés, contrôlés et réduits lorsque cela est possible. L’architecture doit aussi être suffisamment adaptable pour répondre à une demande urgente de la direction ou du superviseur, y compris en période de crise. Abordons maintenant le reporting des risques. Un reporting de qualité doit présenter une information exacte, complète, compréhensible et adaptée à son destinataire. Un analyste risque n’a pas nécessairement besoin du même niveau de détail qu’un membre du comité exécutif. Les données doivent donc être présentées selon les besoins des utilisateurs, sans masquer les informations essentielles à la décision. La fréquence de production est également importante. Certains indicateurs peuvent être produits quotidiennement, tandis que d’autres suivent un calendrier différent en fonction de la nature du risque et des besoins de pilotage. La rapidité ne doit toutefois pas se faire au détriment de la fiabilité. Un reporting transmis rapidement, mais contenant des erreurs matérielles, peut conduire à une mauvaise décision. Imaginons qu’une banque découvre une concentration importante d’expositions sur un secteur économique fragilisé. Elle doit pouvoir identifier les contreparties concernées, consolider les montants engagés et mesurer l’impact potentiel sur son profil de risque. Cette analyse peut nécessiter une segmentation par pays, secteur d’activité, ligne métier ou entité juridique. Elle peut également nécessiter des scénarios de stress testing. Le stress testing consiste à évaluer la résistance de la banque à des conditions économiques ou financières défavorables, par exemple une hausse brutale des taux d’intérêt, une dégradation du risque de crédit ou une baisse importante de la liquidité disponible. Pour que ces analyses soient pertinentes, les données utilisées doivent être suffisamment fiables et les hypothèses clairement documentées. Les reportings doivent aussi permettre d’identifier les limites des données disponibles, les approximations utilisées et les éventuelles lacunes dans la couverture des risques. Une donnée manquante ne doit pas être dissimulée derrière un indicateur consolidé. Son impact doit être évalué, documenté et communiqué aux destinataires concernés. Pour conclure, je propose de structurer notre plan d’action autour de quatre priorités. La première consiste à renforcer la gouvernance des données critiques, en identifiant les Data Owners, les Data Stewards et les responsabilités de chaque équipe. La deuxième consiste à améliorer la documentation. Nous devons disposer de définitions métier communes, d’un dictionnaire de données, d’une cartographie des systèmes sources et d’une traçabilité des transformations. La troisième priorité concerne les contrôles de qualité. Nous devons formaliser les règles de validation, suivre les indicateurs de qualité et organiser la remédiation des anomalies. La quatrième consiste à améliorer la capacité d’agrégation et de reporting, notamment pour répondre aux demandes urgentes et disposer d’une vision consolidée des risques. Ces actions doivent être hiérarchisées selon la criticité des données, le niveau de risque associé et les difficultés techniques rencontrées. Il faut également définir des indicateurs de suivi, un calendrier de mise en œuvre et des modalités de gouvernance permettant de suivre les progrès réalisés. Enfin, rappelons que BCBS 239 ne se résume pas à un projet informatique. Il s’agit d’un dispositif qui mobilise les métiers, la fonction Risques, la Finance, la gouvernance des données et la DSI. La conformité repose sur la combinaison de responsabilités clairement définies, de processus robustes, d’une architecture adaptée et de données de qualité. Notre objectif final est de permettre à la banque de prendre des décisions éclairées à partir d’informations fiables, disponibles au bon moment et suffisamment complètes pour identifier, mesurer et piloter ses risques. Merci à tous pour votre participation. Nous pouvons maintenant passer aux questions et définir les prochaines étapes.",
+  "n_words": 1663
+}

@@ -1,0 +1,1580 @@
+{
+  "audio": "F:\\A5\\LLM\\LLM_GenAI_Project_Thom_Chhun\\data\\dataset\\audio\\lcbft_2.wav",
+  "duration_s": 197.19,
+  "elapsed_s": 16.2,
+  "rtf": 0.082,
+  "settings": {
+    "language": "fr",
+    "beam_size": 5,
+    "vad_filter": true,
+    "initial_prompt": "Échange en français, finance et banque. Vocabulaire : LCB-FT, KYC, KYB, PPE, PEP, CDD, EDD, TRACFIN, Source of funds, Source of wealth, Fuzzy matching, Transaction monitoring, Clustering, Concept drift, Case management, Risk score, False positive, False negative, Data lineage, AML, CFT, LCB, FT, KYC refresh, Data Quality, KPI, SI, Machine Learning, Bénéficiaire effectif, Relation d’affaires, Vigilance renforcée, Approche fondée sur les risques, Risk-based approach, Customer due diligence, Enhanced due diligence, Structure juridique, Chaîne de détention, Contrôle effectif, Screening, Sanctions screening, Potential match, Normalisation, Liste de sanctions, Correspondance exacte.",
+    "hotwords": null,
+    "word_timestamps": true
+  },
+  "text": "C'est ici qu'intervient la notion de bénéficiaire effectif. Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte. C'est ici qu'intervient la notion de bénéficiaire effectif. Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte. Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte. Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte. Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte. Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte. Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte.",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.88,
+      "end": 19.2,
+      "text": "C'est ici qu'intervient la notion de bénéficiaire effectif. Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte.",
+      "avg_logprob": -0.138,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "w": "C",
+          "start": 0.88,
+          "end": 1.14,
+          "p": 0.948
+        },
+        {
+          "w": "'est",
+          "start": 1.14,
+          "end": 1.38,
+          "p": 1.0
+        },
+        {
+          "w": "ici",
+          "start": 1.38,
+          "end": 2.26,
+          "p": 0.998
+        },
+        {
+          "w": "qu",
+          "start": 2.26,
+          "end": 2.56,
+          "p": 0.996
+        },
+        {
+          "w": "'intervient",
+          "start": 2.56,
+          "end": 3.72,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 3.72,
+          "end": 3.86,
+          "p": 1.0
+        },
+        {
+          "w": "notion",
+          "start": 3.86,
+          "end": 4.1,
+          "p": 1.0
+        },
+        {
+          "w": "de",
+          "start": 4.1,
+          "end": 4.72,
+          "p": 0.998
+        },
+        {
+          "w": "bénéficiaire",
+          "start": 4.72,
+          "end": 5.42,
+          "p": 0.99
+        },
+        {
+          "w": "effectif.",
+          "start": 5.42,
+          "end": 6.12,
+          "p": 0.99
+        },
+        {
+          "w": "Il",
+          "start": 6.16,
+          "end": 6.82,
+          "p": 1.0
+        },
+        {
+          "w": "s",
+          "start": 6.82,
+          "end": 6.92,
+          "p": 1.0
+        },
+        {
+          "w": "'agit,",
+          "start": 6.92,
+          "end": 7.12,
+          "p": 1.0
+        },
+        {
+          "w": "selon",
+          "start": 7.16,
+          "end": 7.52,
+          "p": 1.0
+        },
+        {
+          "w": "les",
+          "start": 7.52,
+          "end": 7.94,
+          "p": 0.999
+        },
+        {
+          "w": "critères",
+          "start": 7.94,
+          "end": 8.5,
+          "p": 1.0
+        },
+        {
+          "w": "juridiques",
+          "start": 8.5,
+          "end": 9.82,
+          "p": 0.997
+        },
+        {
+          "w": "qui",
+          "start": 9.82,
+          "end": 9.94,
+          "p": 0.982
+        },
+        {
+          "w": "sont",
+          "start": 9.94,
+          "end": 10.02,
+          "p": 1.0
+        },
+        {
+          "w": "appliqués,",
+          "start": 10.02,
+          "end": 10.6,
+          "p": 0.997
+        },
+        {
+          "w": "de",
+          "start": 10.98,
+          "end": 11.78,
+          "p": 1.0
+        },
+        {
+          "w": "la",
+          "start": 11.78,
+          "end": 11.94,
+          "p": 0.324
+        },
+        {
+          "w": "ou",
+          "start": 11.94,
+          "end": 12.16,
+          "p": 0.996
+        },
+        {
+          "w": "des",
+          "start": 12.16,
+          "end": 12.34,
+          "p": 1.0
+        },
+        {
+          "w": "personnes",
+          "start": 12.34,
+          "end": 12.68,
+          "p": 1.0
+        },
+        {
+          "w": "physiques",
+          "start": 12.68,
+          "end": 13.08,
+          "p": 1.0
+        },
+        {
+          "w": "qui",
+          "start": 13.08,
+          "end": 13.26,
+          "p": 0.999
+        },
+        {
+          "w": "possèdent",
+          "start": 13.26,
+          "end": 13.74,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 13.74,
+          "end": 13.82,
+          "p": 1.0
+        },
+        {
+          "w": "contrôlent",
+          "start": 13.82,
+          "end": 14.36,
+          "p": 0.999
+        },
+        {
+          "w": "effectivement",
+          "start": 14.36,
+          "end": 14.78,
+          "p": 0.976
+        },
+        {
+          "w": "une",
+          "start": 14.78,
+          "end": 15.6,
+          "p": 1.0
+        },
+        {
+          "w": "société,",
+          "start": 15.6,
+          "end": 15.94,
+          "p": 1.0
+        },
+        {
+          "w": "que",
+          "start": 16.22,
+          "end": 17.0,
+          "p": 0.447
+        },
+        {
+          "w": "ce",
+          "start": 17.0,
+          "end": 17.16,
+          "p": 0.996
+        },
+        {
+          "w": "soit",
+          "start": 17.16,
+          "end": 17.28,
+          "p": 1.0
+        },
+        {
+          "w": "d",
+          "start": 17.28,
+          "end": 17.38,
+          "p": 0.863
+        },
+        {
+          "w": "'une",
+          "start": 17.38,
+          "end": 17.4,
+          "p": 1.0
+        },
+        {
+          "w": "manière",
+          "start": 17.4,
+          "end": 17.56,
+          "p": 1.0
+        },
+        {
+          "w": "directe",
+          "start": 17.56,
+          "end": 18.24,
+          "p": 1.0
+        },
+        {
+          "w": "ou",
+          "start": 18.24,
+          "end": 18.52,
+          "p": 1.0
+        },
+        {
+          "w": "indirecte.",
+          "start": 18.52,
+          "end": 19.2,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 19.2,
+      "end": 49.18,
+      "text": "C'est ici qu'intervient la notion de bénéficiaire effectif. Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte.",
+      "avg_logprob": -0.095,
+      "no_speech_prob": 0.131,
+      "words": [
+        {
+          "w": "C",
+          "start": 19.2,
+          "end": 20.36,
+          "p": 0.003
+        },
+        {
+          "w": "'est",
+          "start": 20.36,
+          "end": 20.4,
+          "p": 0.799
+        },
+        {
+          "w": "ici",
+          "start": 20.4,
+          "end": 20.44,
+          "p": 0.002
+        },
+        {
+          "w": "qu",
+          "start": 20.44,
+          "end": 29.26,
+          "p": 0.255
+        },
+        {
+          "w": "'intervient",
+          "start": 29.26,
+          "end": 30.54,
+          "p": 0.527
+        },
+        {
+          "w": "la",
+          "start": 30.54,
+          "end": 30.78,
+          "p": 0.242
+        },
+        {
+          "w": "notion",
+          "start": 30.78,
+          "end": 30.78,
+          "p": 0.003
+        },
+        {
+          "w": "de",
+          "start": 30.78,
+          "end": 30.78,
+          "p": 0.747
+        },
+        {
+          "w": "bénéficiaire",
+          "start": 30.78,
+          "end": 34.32,
+          "p": 0.793
+        },
+        {
+          "w": "effectif.",
+          "start": 34.32,
+          "end": 34.96,
+          "p": 0.52
+        },
+        {
+          "w": "Il",
+          "start": 34.96,
+          "end": 35.42,
+          "p": 0.037
+        },
+        {
+          "w": "s",
+          "start": 35.42,
+          "end": 35.56,
+          "p": 0.038
+        },
+        {
+          "w": "'agit,",
+          "start": 35.56,
+          "end": 35.82,
+          "p": 0.983
+        },
+        {
+          "w": "selon",
+          "start": 35.9,
+          "end": 36.38,
+          "p": 0.015
+        },
+        {
+          "w": "les",
+          "start": 36.38,
+          "end": 36.38,
+          "p": 0.095
+        },
+        {
+          "w": "critères",
+          "start": 36.38,
+          "end": 36.38,
+          "p": 0.164
+        },
+        {
+          "w": "juridiques",
+          "start": 36.38,
+          "end": 36.38,
+          "p": 0.655
+        },
+        {
+          "w": "qui",
+          "start": 36.38,
+          "end": 36.38,
+          "p": 0.002
+        },
+        {
+          "w": "sont",
+          "start": 36.38,
+          "end": 36.38,
+          "p": 0.23
+        },
+        {
+          "w": "appliqués,",
+          "start": 36.38,
+          "end": 36.38,
+          "p": 0.652
+        },
+        {
+          "w": "de",
+          "start": 36.38,
+          "end": 36.38,
+          "p": 0.507
+        },
+        {
+          "w": "la",
+          "start": 36.38,
+          "end": 36.84,
+          "p": 0.238
+        },
+        {
+          "w": "ou",
+          "start": 36.84,
+          "end": 37.44,
+          "p": 0.0
+        },
+        {
+          "w": "des",
+          "start": 37.44,
+          "end": 37.44,
+          "p": 0.038
+        },
+        {
+          "w": "personnes",
+          "start": 37.44,
+          "end": 37.44,
+          "p": 0.002
+        },
+        {
+          "w": "physiques",
+          "start": 37.44,
+          "end": 37.66,
+          "p": 0.466
+        },
+        {
+          "w": "qui",
+          "start": 37.66,
+          "end": 37.66,
+          "p": 0.211
+        },
+        {
+          "w": "possèdent",
+          "start": 37.66,
+          "end": 37.66,
+          "p": 0.723
+        },
+        {
+          "w": "ou",
+          "start": 37.66,
+          "end": 37.66,
+          "p": 0.019
+        },
+        {
+          "w": "contrôlent",
+          "start": 37.66,
+          "end": 41.1,
+          "p": 0.712
+        },
+        {
+          "w": "effectivement",
+          "start": 41.1,
+          "end": 44.28,
+          "p": 0.0
+        },
+        {
+          "w": "une",
+          "start": 44.28,
+          "end": 47.14,
+          "p": 0.081
+        },
+        {
+          "w": "société,",
+          "start": 47.14,
+          "end": 47.14,
+          "p": 0.025
+        },
+        {
+          "w": "que",
+          "start": 47.14,
+          "end": 47.14,
+          "p": 0.006
+        },
+        {
+          "w": "ce",
+          "start": 47.14,
+          "end": 47.46,
+          "p": 0.304
+        },
+        {
+          "w": "soit",
+          "start": 47.46,
+          "end": 47.52,
+          "p": 0.961
+        },
+        {
+          "w": "d",
+          "start": 47.52,
+          "end": 47.74,
+          "p": 0.015
+        },
+        {
+          "w": "'une",
+          "start": 47.74,
+          "end": 47.74,
+          "p": 0.65
+        },
+        {
+          "w": "manière",
+          "start": 47.74,
+          "end": 47.74,
+          "p": 0.003
+        },
+        {
+          "w": "directe",
+          "start": 47.74,
+          "end": 48.8,
+          "p": 0.48
+        },
+        {
+          "w": "ou",
+          "start": 48.8,
+          "end": 48.8,
+          "p": 0.609
+        },
+        {
+          "w": "indirecte.",
+          "start": 48.8,
+          "end": 49.18,
+          "p": 0.506
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 49.2,
+      "end": 79.16,
+      "text": "Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte.",
+      "avg_logprob": -0.061,
+      "no_speech_prob": 0.024,
+      "words": [
+        {
+          "w": "Il",
+          "start": 49.2,
+          "end": 51.5,
+          "p": 0.019
+        },
+        {
+          "w": "s",
+          "start": 51.5,
+          "end": 51.74,
+          "p": 0.84
+        },
+        {
+          "w": "'agit,",
+          "start": 51.74,
+          "end": 55.52,
+          "p": 0.992
+        },
+        {
+          "w": "selon",
+          "start": 55.52,
+          "end": 56.38,
+          "p": 0.007
+        },
+        {
+          "w": "les",
+          "start": 56.38,
+          "end": 58.54,
+          "p": 0.122
+        },
+        {
+          "w": "critères",
+          "start": 58.54,
+          "end": 58.94,
+          "p": 0.16
+        },
+        {
+          "w": "juridiques",
+          "start": 58.94,
+          "end": 59.0,
+          "p": 0.661
+        },
+        {
+          "w": "qui",
+          "start": 59.0,
+          "end": 59.0,
+          "p": 0.003
+        },
+        {
+          "w": "sont",
+          "start": 59.0,
+          "end": 59.0,
+          "p": 0.252
+        },
+        {
+          "w": "appliqués,",
+          "start": 59.0,
+          "end": 59.0,
+          "p": 0.651
+        },
+        {
+          "w": "de",
+          "start": 59.0,
+          "end": 59.0,
+          "p": 0.474
+        },
+        {
+          "w": "la",
+          "start": 59.0,
+          "end": 59.0,
+          "p": 0.169
+        },
+        {
+          "w": "ou",
+          "start": 59.0,
+          "end": 59.0,
+          "p": 0.0
+        },
+        {
+          "w": "des",
+          "start": 59.0,
+          "end": 59.84,
+          "p": 0.07
+        },
+        {
+          "w": "personnes",
+          "start": 59.84,
+          "end": 60.08,
+          "p": 0.002
+        },
+        {
+          "w": "physiques",
+          "start": 60.08,
+          "end": 66.56,
+          "p": 0.47
+        },
+        {
+          "w": "qui",
+          "start": 66.56,
+          "end": 67.1,
+          "p": 0.118
+        },
+        {
+          "w": "possèdent",
+          "start": 67.1,
+          "end": 70.0,
+          "p": 0.712
+        },
+        {
+          "w": "ou",
+          "start": 70.0,
+          "end": 70.0,
+          "p": 0.025
+        },
+        {
+          "w": "contrôlent",
+          "start": 70.0,
+          "end": 70.52,
+          "p": 0.712
+        },
+        {
+          "w": "effectivement",
+          "start": 70.52,
+          "end": 73.46,
+          "p": 0.0
+        },
+        {
+          "w": "une",
+          "start": 73.46,
+          "end": 74.14,
+          "p": 0.067
+        },
+        {
+          "w": "société,",
+          "start": 74.14,
+          "end": 74.14,
+          "p": 0.002
+        },
+        {
+          "w": "que",
+          "start": 74.14,
+          "end": 74.14,
+          "p": 0.01
+        },
+        {
+          "w": "ce",
+          "start": 74.14,
+          "end": 75.2,
+          "p": 0.427
+        },
+        {
+          "w": "soit",
+          "start": 75.2,
+          "end": 75.94,
+          "p": 0.972
+        },
+        {
+          "w": "d",
+          "start": 75.94,
+          "end": 77.02,
+          "p": 0.016
+        },
+        {
+          "w": "'une",
+          "start": 77.02,
+          "end": 77.02,
+          "p": 0.667
+        },
+        {
+          "w": "manière",
+          "start": 77.02,
+          "end": 77.02,
+          "p": 0.006
+        },
+        {
+          "w": "directe",
+          "start": 77.02,
+          "end": 77.98,
+          "p": 0.482
+        },
+        {
+          "w": "ou",
+          "start": 77.98,
+          "end": 78.0,
+          "p": 0.613
+        },
+        {
+          "w": "indirecte.",
+          "start": 78.0,
+          "end": 79.16,
+          "p": 0.532
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 79.2,
+      "end": 108.72,
+      "text": "Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte.",
+      "avg_logprob": -0.043,
+      "no_speech_prob": 0.066,
+      "words": [
+        {
+          "w": "Il",
+          "start": 79.2,
+          "end": 79.76,
+          "p": 0.0
+        },
+        {
+          "w": "s",
+          "start": 79.76,
+          "end": 80.26,
+          "p": 0.055
+        },
+        {
+          "w": "'agit,",
+          "start": 80.26,
+          "end": 82.74,
+          "p": 0.995
+        },
+        {
+          "w": "selon",
+          "start": 84.6,
+          "end": 92.44,
+          "p": 0.008
+        },
+        {
+          "w": "les",
+          "start": 92.44,
+          "end": 92.56,
+          "p": 0.086
+        },
+        {
+          "w": "critères",
+          "start": 92.56,
+          "end": 92.82,
+          "p": 0.164
+        },
+        {
+          "w": "juridiques",
+          "start": 92.82,
+          "end": 103.66,
+          "p": 0.655
+        },
+        {
+          "w": "qui",
+          "start": 103.66,
+          "end": 106.24,
+          "p": 0.003
+        },
+        {
+          "w": "sont",
+          "start": 106.24,
+          "end": 106.46,
+          "p": 0.245
+        },
+        {
+          "w": "appliqués,",
+          "start": 106.46,
+          "end": 106.46,
+          "p": 0.653
+        },
+        {
+          "w": "de",
+          "start": 106.54,
+          "end": 106.8,
+          "p": 0.505
+        },
+        {
+          "w": "la",
+          "start": 106.8,
+          "end": 107.02,
+          "p": 0.163
+        },
+        {
+          "w": "ou",
+          "start": 107.02,
+          "end": 107.6,
+          "p": 0.0
+        },
+        {
+          "w": "des",
+          "start": 107.6,
+          "end": 107.68,
+          "p": 0.142
+        },
+        {
+          "w": "personnes",
+          "start": 107.68,
+          "end": 107.68,
+          "p": 0.095
+        },
+        {
+          "w": "physiques",
+          "start": 107.68,
+          "end": 107.68,
+          "p": 0.492
+        },
+        {
+          "w": "qui",
+          "start": 107.68,
+          "end": 107.68,
+          "p": 0.248
+        },
+        {
+          "w": "possèdent",
+          "start": 107.68,
+          "end": 107.96,
+          "p": 0.715
+        },
+        {
+          "w": "ou",
+          "start": 107.96,
+          "end": 108.04,
+          "p": 0.05
+        },
+        {
+          "w": "contrôlent",
+          "start": 108.04,
+          "end": 108.04,
+          "p": 0.686
+        },
+        {
+          "w": "effectivement",
+          "start": 108.04,
+          "end": 108.04,
+          "p": 0.0
+        },
+        {
+          "w": "une",
+          "start": 108.04,
+          "end": 108.04,
+          "p": 0.086
+        },
+        {
+          "w": "société,",
+          "start": 108.04,
+          "end": 108.04,
+          "p": 0.0
+        },
+        {
+          "w": "que",
+          "start": 108.04,
+          "end": 108.04,
+          "p": 0.011
+        },
+        {
+          "w": "ce",
+          "start": 108.04,
+          "end": 108.04,
+          "p": 0.489
+        },
+        {
+          "w": "soit",
+          "start": 108.04,
+          "end": 108.04,
+          "p": 0.978
+        },
+        {
+          "w": "d",
+          "start": 108.04,
+          "end": 108.04,
+          "p": 0.036
+        },
+        {
+          "w": "'une",
+          "start": 108.04,
+          "end": 108.16,
+          "p": 0.749
+        },
+        {
+          "w": "manière",
+          "start": 108.16,
+          "end": 108.16,
+          "p": 0.003
+        },
+        {
+          "w": "directe",
+          "start": 108.16,
+          "end": 108.2,
+          "p": 0.484
+        },
+        {
+          "w": "ou",
+          "start": 108.2,
+          "end": 108.2,
+          "p": 0.597
+        },
+        {
+          "w": "indirecte.",
+          "start": 108.2,
+          "end": 108.72,
+          "p": 0.542
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 109.2,
+      "end": 139.18,
+      "text": "Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte.",
+      "avg_logprob": -0.051,
+      "no_speech_prob": 0.032,
+      "words": [
+        {
+          "w": "Il",
+          "start": 109.2,
+          "end": 109.66,
+          "p": 0.0
+        },
+        {
+          "w": "s",
+          "start": 109.66,
+          "end": 112.3,
+          "p": 0.193
+        },
+        {
+          "w": "'agit,",
+          "start": 112.3,
+          "end": 112.42,
+          "p": 0.988
+        },
+        {
+          "w": "selon",
+          "start": 113.06,
+          "end": 113.2,
+          "p": 0.027
+        },
+        {
+          "w": "les",
+          "start": 113.2,
+          "end": 113.2,
+          "p": 0.076
+        },
+        {
+          "w": "critères",
+          "start": 113.2,
+          "end": 113.9,
+          "p": 0.143
+        },
+        {
+          "w": "juridiques",
+          "start": 113.9,
+          "end": 114.26,
+          "p": 0.655
+        },
+        {
+          "w": "qui",
+          "start": 114.26,
+          "end": 114.26,
+          "p": 0.003
+        },
+        {
+          "w": "sont",
+          "start": 114.26,
+          "end": 114.26,
+          "p": 0.182
+        },
+        {
+          "w": "appliqués,",
+          "start": 114.26,
+          "end": 116.26,
+          "p": 0.654
+        },
+        {
+          "w": "de",
+          "start": 116.62,
+          "end": 117.44,
+          "p": 0.488
+        },
+        {
+          "w": "la",
+          "start": 117.44,
+          "end": 117.44,
+          "p": 0.148
+        },
+        {
+          "w": "ou",
+          "start": 117.44,
+          "end": 117.74,
+          "p": 0.0
+        },
+        {
+          "w": "des",
+          "start": 117.74,
+          "end": 117.92,
+          "p": 0.312
+        },
+        {
+          "w": "personnes",
+          "start": 117.92,
+          "end": 121.86,
+          "p": 0.001
+        },
+        {
+          "w": "physiques",
+          "start": 121.86,
+          "end": 128.2,
+          "p": 0.483
+        },
+        {
+          "w": "qui",
+          "start": 128.2,
+          "end": 128.2,
+          "p": 0.179
+        },
+        {
+          "w": "possèdent",
+          "start": 128.2,
+          "end": 130.08,
+          "p": 0.73
+        },
+        {
+          "w": "ou",
+          "start": 130.08,
+          "end": 130.28,
+          "p": 0.022
+        },
+        {
+          "w": "contrôlent",
+          "start": 130.28,
+          "end": 130.36,
+          "p": 0.677
+        },
+        {
+          "w": "effectivement",
+          "start": 130.36,
+          "end": 130.38,
+          "p": 0.0
+        },
+        {
+          "w": "une",
+          "start": 130.38,
+          "end": 130.4,
+          "p": 0.092
+        },
+        {
+          "w": "société,",
+          "start": 130.4,
+          "end": 130.6,
+          "p": 0.001
+        },
+        {
+          "w": "que",
+          "start": 131.12,
+          "end": 131.54,
+          "p": 0.01
+        },
+        {
+          "w": "ce",
+          "start": 131.54,
+          "end": 132.84,
+          "p": 0.33
+        },
+        {
+          "w": "soit",
+          "start": 132.84,
+          "end": 134.76,
+          "p": 0.941
+        },
+        {
+          "w": "d",
+          "start": 134.76,
+          "end": 135.06,
+          "p": 0.019
+        },
+        {
+          "w": "'une",
+          "start": 135.06,
+          "end": 135.7,
+          "p": 0.642
+        },
+        {
+          "w": "manière",
+          "start": 135.7,
+          "end": 136.16,
+          "p": 0.006
+        },
+        {
+          "w": "directe",
+          "start": 136.16,
+          "end": 138.14,
+          "p": 0.48
+        },
+        {
+          "w": "ou",
+          "start": 138.14,
+          "end": 138.36,
+          "p": 0.642
+        },
+        {
+          "w": "indirecte.",
+          "start": 138.36,
+          "end": 139.18,
+          "p": 0.521
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 139.2,
+      "end": 169.16,
+      "text": "Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte.",
+      "avg_logprob": -0.028,
+      "no_speech_prob": 0.022,
+      "words": [
+        {
+          "w": "Il",
+          "start": 139.2,
+          "end": 139.64,
+          "p": 0.0
+        },
+        {
+          "w": "s",
+          "start": 139.64,
+          "end": 141.58,
+          "p": 0.008
+        },
+        {
+          "w": "'agit,",
+          "start": 141.58,
+          "end": 146.66,
+          "p": 0.987
+        },
+        {
+          "w": "selon",
+          "start": 147.7,
+          "end": 149.68,
+          "p": 0.013
+        },
+        {
+          "w": "les",
+          "start": 149.68,
+          "end": 150.64,
+          "p": 0.141
+        },
+        {
+          "w": "critères",
+          "start": 150.64,
+          "end": 151.06,
+          "p": 0.185
+        },
+        {
+          "w": "juridiques",
+          "start": 151.06,
+          "end": 151.28,
+          "p": 0.652
+        },
+        {
+          "w": "qui",
+          "start": 151.28,
+          "end": 151.28,
+          "p": 0.004
+        },
+        {
+          "w": "sont",
+          "start": 151.28,
+          "end": 151.28,
+          "p": 0.191
+        },
+        {
+          "w": "appliqués,",
+          "start": 151.28,
+          "end": 151.66,
+          "p": 0.649
+        },
+        {
+          "w": "de",
+          "start": 151.66,
+          "end": 151.8,
+          "p": 0.453
+        },
+        {
+          "w": "la",
+          "start": 151.8,
+          "end": 151.8,
+          "p": 0.14
+        },
+        {
+          "w": "ou",
+          "start": 151.8,
+          "end": 151.8,
+          "p": 0.0
+        },
+        {
+          "w": "des",
+          "start": 151.8,
+          "end": 152.48,
+          "p": 0.136
+        },
+        {
+          "w": "personnes",
+          "start": 152.48,
+          "end": 152.48,
+          "p": 0.001
+        },
+        {
+          "w": "physiques",
+          "start": 152.48,
+          "end": 152.58,
+          "p": 0.481
+        },
+        {
+          "w": "qui",
+          "start": 152.58,
+          "end": 152.58,
+          "p": 0.174
+        },
+        {
+          "w": "possèdent",
+          "start": 152.58,
+          "end": 152.84,
+          "p": 0.721
+        },
+        {
+          "w": "ou",
+          "start": 152.84,
+          "end": 152.84,
+          "p": 0.022
+        },
+        {
+          "w": "contrôlent",
+          "start": 152.84,
+          "end": 158.16,
+          "p": 0.68
+        },
+        {
+          "w": "effectivement",
+          "start": 158.16,
+          "end": 158.16,
+          "p": 0.0
+        },
+        {
+          "w": "une",
+          "start": 158.16,
+          "end": 158.46,
+          "p": 0.079
+        },
+        {
+          "w": "société,",
+          "start": 158.46,
+          "end": 158.46,
+          "p": 0.003
+        },
+        {
+          "w": "que",
+          "start": 158.46,
+          "end": 158.46,
+          "p": 0.009
+        },
+        {
+          "w": "ce",
+          "start": 158.46,
+          "end": 160.36,
+          "p": 0.366
+        },
+        {
+          "w": "soit",
+          "start": 160.36,
+          "end": 160.92,
+          "p": 0.958
+        },
+        {
+          "w": "d",
+          "start": 160.92,
+          "end": 165.76,
+          "p": 0.021
+        },
+        {
+          "w": "'une",
+          "start": 165.76,
+          "end": 165.88,
+          "p": 0.629
+        },
+        {
+          "w": "manière",
+          "start": 165.88,
+          "end": 166.6,
+          "p": 0.004
+        },
+        {
+          "w": "directe",
+          "start": 166.6,
+          "end": 166.72,
+          "p": 0.48
+        },
+        {
+          "w": "ou",
+          "start": 166.72,
+          "end": 166.74,
+          "p": 0.59
+        },
+        {
+          "w": "indirecte.",
+          "start": 166.74,
+          "end": 169.16,
+          "p": 0.536
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 169.2,
+      "end": 197.14,
+      "text": "Il s'agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, que ce soit d'une manière directe ou indirecte.",
+      "avg_logprob": -0.062,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "w": "Il",
+          "start": 169.2,
+          "end": 169.4,
+          "p": 0.0
+        },
+        {
+          "w": "s",
+          "start": 169.4,
+          "end": 169.54,
+          "p": 0.002
+        },
+        {
+          "w": "'agit,",
+          "start": 169.54,
+          "end": 169.68,
+          "p": 0.969
+        },
+        {
+          "w": "selon",
+          "start": 169.68,
+          "end": 171.8,
+          "p": 0.03
+        },
+        {
+          "w": "les",
+          "start": 171.8,
+          "end": 174.24,
+          "p": 0.071
+        },
+        {
+          "w": "critères",
+          "start": 174.24,
+          "end": 174.68,
+          "p": 0.118
+        },
+        {
+          "w": "juridiques",
+          "start": 174.68,
+          "end": 177.18,
+          "p": 0.656
+        },
+        {
+          "w": "qui",
+          "start": 177.18,
+          "end": 177.2,
+          "p": 0.006
+        },
+        {
+          "w": "sont",
+          "start": 177.2,
+          "end": 177.22,
+          "p": 0.269
+        },
+        {
+          "w": "appliqués,",
+          "start": 177.22,
+          "end": 180.16,
+          "p": 0.649
+        },
+        {
+          "w": "de",
+          "start": 180.32,
+          "end": 181.82,
+          "p": 0.537
+        },
+        {
+          "w": "la",
+          "start": 181.82,
+          "end": 182.42,
+          "p": 0.154
+        },
+        {
+          "w": "ou",
+          "start": 182.42,
+          "end": 183.52,
+          "p": 0.0
+        },
+        {
+          "w": "des",
+          "start": 183.52,
+          "end": 183.52,
+          "p": 0.27
+        },
+        {
+          "w": "personnes",
+          "start": 183.52,
+          "end": 183.52,
+          "p": 0.001
+        },
+        {
+          "w": "physiques",
+          "start": 183.52,
+          "end": 185.46,
+          "p": 0.477
+        },
+        {
+          "w": "qui",
+          "start": 185.46,
+          "end": 185.48,
+          "p": 0.234
+        },
+        {
+          "w": "possèdent",
+          "start": 185.48,
+          "end": 187.72,
+          "p": 0.729
+        },
+        {
+          "w": "ou",
+          "start": 187.72,
+          "end": 187.74,
+          "p": 0.024
+        },
+        {
+          "w": "contrôlent",
+          "start": 187.74,
+          "end": 190.26,
+          "p": 0.702
+        },
+        {
+          "w": "effectivement",
+          "start": 190.26,
+          "end": 190.26,
+          "p": 0.0
+        },
+        {
+          "w": "une",
+          "start": 190.26,
+          "end": 190.26,
+          "p": 0.082
+        },
+        {
+          "w": "société,",
+          "start": 190.26,
+          "end": 190.26,
+          "p": 0.005
+        },
+        {
+          "w": "que",
+          "start": 190.58,
+          "end": 191.36,
+          "p": 0.009
+        },
+        {
+          "w": "ce",
+          "start": 191.36,
+          "end": 191.38,
+          "p": 0.213
+        },
+        {
+          "w": "soit",
+          "start": 191.38,
+          "end": 192.36,
+          "p": 0.953
+        },
+        {
+          "w": "d",
+          "start": 192.36,
+          "end": 194.94,
+          "p": 0.019
+        },
+        {
+          "w": "'une",
+          "start": 194.94,
+          "end": 194.94,
+          "p": 0.67
+        },
+        {
+          "w": "manière",
+          "start": 194.94,
+          "end": 196.82,
+          "p": 0.003
+        },
+        {
+          "w": "directe",
+          "start": 196.82,
+          "end": 196.92,
+          "p": 0.478
+        },
+        {
+          "w": "ou",
+          "start": 196.92,
+          "end": 197.14,
+          "p": 0.638
+        },
+        {
+          "w": "indirecte.",
+          "start": 197.14,
+          "end": 197.14,
+          "p": 0.535
+        }
+      ]
+    }
+  ],
+  "excerpt_id": "lcbft_2",
+  "variant": "prompt_priority",
+  "adaptation": {
+    "initial_prompt": "Échange en français, finance et banque. Vocabulaire : LCB-FT, KYC, KYB, PPE, PEP, CDD, EDD, TRACFIN, Source of funds, Source of wealth, Fuzzy matching, Transaction monitoring, Clustering, Concept drift, Case management, Risk score, False positive, False negative, Data lineage, AML, CFT, LCB, FT, KYC refresh, Data Quality, KPI, SI, Machine Learning, Bénéficiaire effectif, Relation d’affaires, Vigilance renforcée, Approche fondée sur les risques, Risk-based approach, Customer due diligence, Enhanced due diligence, Structure juridique, Chaîne de détention, Contrôle effectif, Screening, Sanctions screening, Potential match, Normalisation, Liste de sanctions, Correspondance exacte.",
+    "n_terms": 44
+  },
+  "hyp_terms": {
+    "Bénéficiaire effectif": 2
+  },
+  "terms_expected": 19,
+  "terms_found": 2,
+  "terms_invented": 0,
+  "term_recall": 0.1053,
+  "missed_terms": [
+    "CDD",
+    "Chaîne de détention",
+    "Customer due diligence",
+    "EDD",
+    "KYC",
+    "KYC refresh",
+    "PEP",
+    "PPE",
+    "Profil de risque",
+    "Qualité des données",
+    "Relation d’affaires",
+    "Source of funds",
+    "Source of wealth",
+    "Vigilance renforcée"
+  ]
+}

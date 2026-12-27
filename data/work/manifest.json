@@ -1,0 +1,27 @@
+{
+  "ep1_cartes": {
+    "audio": "Audio 1_Carte bancaire & Economie/Episode 1.mp3",
+    "reference_pdf": "Audio 1_Carte bancaire & Economie/Transcript EP 1.pdf",
+    "glossary": "glossary_podcasts.json"
+  },
+  "ep2_productivite": {
+    "audio": "Audio 1_Carte bancaire & Economie/Episode 2.mp3",
+    "reference_pdf": "Audio 1_Carte bancaire & Economie/Transcript EP 2.pdf",
+    "glossary": "glossary_podcasts.json"
+  },
+  "bcbs239": {
+    "audio": "Audio 2_BCBS239/BCBS239_DataGov.mp3",
+    "reference_pdf": "Audio 2_BCBS239/Transcript.pdf",
+    "glossary": "glossary_bcbs239.json"
+  },
+  "blanchiment": {
+    "audio": "Audio 3_LCB_FT_Droit/Blanchiment.mp3",
+    "reference_pdf": "Audio 3_LCB_FT_Droit/Transcript Audio 3.pdf",
+    "glossary": "glossary_financial_crime.json"
+  },
+  "lcbft": {
+    "audio": "Audio 4_LCB_FT/LCB-FT.mp3",
+    "reference_pdf": "Audio 4_LCB_FT/Transcript Audio 4.pdf",
+    "glossary": "glossary_aml_cft.json"
+  }
+}

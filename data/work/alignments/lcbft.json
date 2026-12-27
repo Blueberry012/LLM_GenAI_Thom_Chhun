@@ -1,0 +1,720 @@
+{
+  "wer": {
+    "wer": 0.1807,
+    "hits": 2648,
+    "substitutions": 120,
+    "deletions": 121,
+    "insertions": 281,
+    "ref_words": 2889
+  },
+  "turns": [
+    {
+      "text": "Bonjour à toutes et à tous, et bienvenue dans ce webinaire consacré à la lutte contre le blanchiment de capitaux et le financement du terrorisme, que l’on désigne généralement par l’acronyme LCB-FT.",
+      "speaker": null,
+      "start": 1.2,
+      "end": 16.88,
+      "match_ratio": 0.857
+    },
+    {
+      "text": "Aujourd’hui, nous allons nous intéresser à la manière dont un établissement bancaire identifie les opérations potentiellement suspectes, évalue le risque associé à ses clients et exploite ses données pour améliorer l’efficacité de son dispositif de surveillance.",
+      "speaker": null,
+      "start": 16.88,
+      "end": 43.8,
+      "match_ratio": 0.974
+    },
+    {
+      "text": "C’est un sujet qui se situe à la croisée de plusieurs domaines : la conformité réglementaire, la gestion des risques, l’analyse financière, les systèmes d’information et, de plus en plus, la Data Science.",
+      "speaker": null,
+      "start": 45.14,
+      "end": 66.14,
+      "match_ratio": 0.971
+    },
+    {
+      "text": "Pour commencer, il faut distinguer deux notions. Le blanchiment de capitaux consiste à dissimuler l’origine illicite de fonds afin de leur donner une apparence légale. Le financement du terrorisme concerne, quant à lui, la collecte, la mise à disposition ou l’utilisation de fonds destinés à financer des activités terroristes. Les fonds concernés ne sont pas nécessairement issus d’une activité criminelle : c’est notamment leur destination qui peut poser problème.",
+      "speaker": null,
+      "start": 70.4,
+      "end": 115.37,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Dans les deux cas, les établissements assujettis doivent mettre en oeuvre une approche fondée sur les risques, appelée risk-based approach. Cela signifie que les contrôles ne sont pas identiques pour tous les clients et toutes les opérations. Leur intensité dépend notamment du profil du client, de la nature de la relation d’affaires, des produits utilisés, des zones géographiques concernées et des opérations observées.",
+      "speaker": null,
+      "start": 116.97,
+      "end": 153.99,
+      "match_ratio": 0.908
+    },
+    {
+      "text": "L’objectif n’est donc pas de considérer chaque transaction inhabituelle comme frauduleuse. Il s’agit de détecter les signaux qui méritent une analyse approfondie, de documenter les investigations et de prendre les mesures appropriées lorsque les soupçons sont suffisamment caractérisés.",
+      "speaker": null,
+      "start": 154.91,
+      "end": 181.65,
+      "match_ratio": 0.976
+    },
+    {
+      "text": "Voyons maintenant comment ce dispositif fonctionne concrètement.",
+      "speaker": null,
+      "start": 183.29,
+      "end": 188.87,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "La première brique d’un dispositif LCB-FT repose sur le KYC, pour Know Your Customer, autrement dit la connaissance du client.",
+      "speaker": null,
+      "start": 189.45,
+      "end": 207.07,
+      "match_ratio": 0.773
+    },
+    {
+      "text": "Lorsqu’une personne ouvre un compte bancaire, l’établissement doit recueillir et vérifier certaines informations permettant de connaître son identité, de comprendre sa situation et d’évaluer les risques associés à la relation d’affaires.",
+      "speaker": null,
+      "start": 208.83,
+      "end": 228.65,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Pour un particulier, cela peut notamment concerner l’identité, l’adresse, l’activité professionnelle, la résidence fiscale et, selon le contexte, l’origine des fonds ou du patrimoine.",
+      "speaker": null,
+      "start": 229.85,
+      "end": 245.85,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Pour une entreprise, le processus peut être plus complexe. Il faut comprendre la structure juridique, identifier les dirigeants, analyser l’actionnariat et déterminer qui exerce effectivement le contrôle de l’entité.",
+      "speaker": null,
+      "start": 246.87,
+      "end": 264.95,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "C’est ici qu’intervient la notion de bénéficiaire effectif. Il s’agit, selon les critères juridiques applicables, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, directement ou indirectement.",
+      "speaker": null,
+      "start": 266.01,
+      "end": 287.13,
+      "match_ratio": 0.853
+    },
+    {
+      "text": "Imaginons une société commerciale détenue par plusieurs holdings, elles-mêmes établies dans différents pays. L’analyse du bénéficiaire effectif nécessite alors de remonter la chaîne de détention, de reconstituer les liens de contrôle et de vérifier que les informations recueillies sont cohérentes.",
+      "speaker": null,
+      "start": 287.31,
+      "end": 310.15,
+      "match_ratio": 0.929
+    },
+    {
+      "text": "Cette étape peut faire appel à des registres officiels, à des documents d’identification et à des outils de filtrage spécialisés.",
+      "speaker": null,
+      "start": 311.23,
+      "end": 320.07,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Un autre concept important est celui de PPE, ou personne politiquement exposée. En anglais, on parle de PEP, pour Politically Exposed Person. Il s’agit de personnes exerçant ou ayant exercé certaines fonctions publiques importantes, ainsi que, dans les conditions prévues par la réglementation, de membres de leur famille ou de personnes qui leur sont étroitement associées.",
+      "speaker": null,
+      "start": 320.69,
+      "end": 350.25,
+      "match_ratio": 0.965
+    },
+    {
+      "text": "Le statut de PPE ne signifie pas qu’une personne a commis une infraction. Il constitue un facteur de risque qui peut justifier des mesures de vigilance renforcée.",
+      "speaker": null,
+      "start": 351.17,
+      "end": 363.27,
+      "match_ratio": 0.964
+    },
+    {
+      "text": "Nous devons également distinguer la customer due diligence, souvent abrégée CDD, de l’enhanced due diligence, ou EDD. La première désigne les diligences de connaissance et de vigilance appliquées au client. La seconde correspond à des mesures de vigilance renforcée lorsque le niveau de risque le justifie.",
+      "speaker": null,
+      "start": 363.98,
+      "end": 389.75,
+      "match_ratio": 0.766
+    },
+    {
+      "text": "Dans la pratique, ces informations ne sont pas toujours disponibles dans un seul système. Les données KYC peuvent être réparties entre un outil de gestion de la relation client, un référentiel client, un système documentaire et une plateforme de conformité.",
+      "speaker": null,
+      "start": 390.01,
+      "end": 409.47,
+      "match_ratio": 0.95
+    },
+    {
+      "text": "Cette fragmentation pose un problème de qualité des données. Un client peut être enregistré sous plusieurs identifiants, son adresse peut être obsolète ou son activité professionnelle ne pas être correctement renseignée.",
+      "speaker": null,
+      "start": 410.51,
+      "end": 423.81,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Il faut donc s’assurer que les données sont suffisamment complètes, exactes et à jour. Le processus de KYC refresh, ou actualisation du KYC, permet de revoir périodiquement les informations relatives aux clients, selon leur profil de risque et les obligations applicables.",
+      "speaker": null,
+      "start": 424.29,
+      "end": 445.85,
+      "match_ratio": 0.857
+    },
+    {
+      "text": "Enfin, la notion de source of funds désigne l’origine des fonds utilisés dans une opération ou dans la relation d’affaires. La source of wealth renvoie plutôt à l’origine du patrimoine global d’une personne.",
+      "speaker": null,
+      "start": 447.07,
+      "end": 462.41,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Cette distinction est importante. Comprendre d’où provient un virement de cinquante mille euros n’est pas exactement la même chose que comprendre comment un client a constitué un patrimoine de plusieurs millions d’euros.",
+      "speaker": null,
+      "start": 463.19,
+      "end": 481.27,
+      "match_ratio": 0.8
+    },
+    {
+      "text": "Une fois les informations du client recueillies, l’établissement peut procéder à des opérations de screening, c’est-à-dire de filtrage par rapport à différentes listes et sources d’information.",
+      "speaker": null,
+      "start": 481.99,
+      "end": 493.63,
+      "match_ratio": 0.935
+    },
+    {
+      "text": "Le sanctions screening consiste notamment à rechercher des correspondances avec les listes de sanctions financières applicables. Le filtrage peut également concerner certaines personnes politiquement exposées et d’autres catégories de personnes ou d’entités présentant un risque particulier.",
+      "speaker": null,
+      "start": 495.35,
+      "end": 513.37,
+      "match_ratio": 0.947
+    },
+    {
+      "text": "Un point mérite notre attention : une correspondance informatique ne constitue pas automatiquement une correspondance réelle.",
+      "speaker": null,
+      "start": 514.33,
+      "end": 523.65,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Prenons le cas d’un client appelé Jean Martin. Le système détecte un nom similaire dans une liste de surveillance. Pourtant, la personne figurant dans la liste peut avoir une autre date de naissance, une autre nationalité ou une autre adresse.",
+      "speaker": null,
+      "start": 525.81,
+      "end": 540.69,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Nous sommes alors face à une potential match, c’est-à-dire une correspondance potentielle, qui doit être examinée.",
+      "speaker": null,
+      "start": 543.41,
+      "end": 552.57,
+      "match_ratio": 0.947
+    },
+    {
+      "text": "Les outils utilisent différentes méthodes de rapprochement : comparaison exacte, normalisation des chaînes de caractères, recherche phonétique ou rapprochement approximatif, également appelé fuzzy matching.",
+      "speaker": null,
+      "start": 554.91,
+      "end": 568.23,
+      "match_ratio": 0.826
+    },
+    {
+      "text": "La normalisation peut consister à supprimer certains accents, à uniformiser les majuscules ou à harmoniser les formats de noms. Le fuzzy matching permet, quant à lui, d’identifier des ressemblances malgré certaines différences d’orthographe.",
+      "speaker": null,
+      "start": 569.09,
+      "end": 585.43,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Mais ces techniques peuvent générer des faux positifs, ou false positives. Il s’agit de résultats signalés par le système qui, après vérification, ne correspondent pas à une situation problématique.",
+      "speaker": null,
+      "start": 585.83,
+      "end": 601.49,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "À l’inverse, un faux négatif, ou false negative, correspond à une situation pertinente qui n’a pas été détectée par le dispositif.",
+      "speaker": null,
+      "start": 602.27,
+      "end": 614.31,
+      "match_ratio": 0.826
+    },
+    {
+      "text": "L’enjeu consiste à trouver un équilibre entre la capacité de détection et le volume d’alertes à traiter.",
+      "speaker": null,
+      "start": 614.67,
+      "end": 620.25,
+      "match_ratio": 0.947
+    },
+    {
+      "text": "Si les critères de screening sont trop larges, les analystes risquent de recevoir un nombre excessif d’alertes non pertinentes. S’ils sont trop restrictifs, certaines correspondances importantes peuvent passer inaperçues.",
+      "speaker": null,
+      "start": 621.01,
+      "end": 637.97,
+      "match_ratio": 0.935
+    },
+    {
+      "text": "Il faut donc surveiller la qualité des règles de rapprochement, la pertinence des listes utilisées, leur fréquence de mise à jour et les résultats des contrôles.",
+      "speaker": null,
+      "start": 639.11,
+      "end": 647.31,
+      "match_ratio": 0.923
+    },
+    {
+      "text": "Il faut aussi rappeler que le filtrage des sanctions et la surveillance des transactions sont deux mécanismes distincts. Le premier recherche notamment des correspondances avec des listes de personnes ou d’entités visées par des mesures restrictives. Le second cherche des comportements transactionnels inhabituels ou potentiellement suspects.",
+      "speaker": null,
+      "start": 647.31,
+      "end": 674.65,
+      "match_ratio": 0.957
+    },
+    {
+      "text": "Ces mécanismes peuvent être complémentaires, mais ils ne répondent pas exactement aux mêmes objectifs.",
+      "speaker": null,
+      "start": 674.65,
+      "end": 685.41,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Passons maintenant au transaction monitoring, autrement dit la surveillance des transactions.",
+      "speaker": null,
+      "start": 687.0,
+      "end": 694.62,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Le principe consiste à analyser les opérations réalisées sur les comptes afin de détecter des comportements qui pourraient être incompatibles avec le profil connu du client ou présenter des caractéristiques associées à des typologies de blanchiment.",
+      "speaker": null,
+      "start": 695.24,
+      "end": 712.68,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Les systèmes de surveillance s’appuient souvent sur des scénarios de détection, des règles métier et des seuils d’alerte.",
+      "speaker": null,
+      "start": 713.06,
+      "end": 720.88,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Par exemple, une règle peut signaler une série de virements dont les montants, la fréquence ou les destinations présentent certaines caractéristiques.",
+      "speaker": null,
+      "start": 721.37,
+      "end": 732.6,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Un autre scénario peut identifier des dépôts suivis rapidement de transferts vers plusieurs comptes, dans des conditions qui paraissent inhabituelles au regard du fonctionnement habituel du compte.",
+      "speaker": null,
+      "start": 733.24,
+      "end": 746.46,
+      "match_ratio": 0.963
+    },
+    {
+      "text": "Il existe également des scénarios visant le fractionnement des opérations, parfois désigné par le terme anglais structuring. Cette pratique consiste à diviser des mouvements financiers en plusieurs transactions pour tenter d’éviter certains mécanismes de contrôle ou de déclaration.",
+      "speaker": null,
+      "start": 748.58,
+      "end": 766.8,
+      "match_ratio": 0.923
+    },
+    {
+      "text": "Attention toutefois : le fractionnement n’est qu’une typologie possible. Plusieurs petites transactions ne sont pas, à elles seules, la preuve d’un blanchiment.",
+      "speaker": null,
+      "start": 766.8,
+      "end": 780.7,
+      "match_ratio": 0.958
+    },
+    {
+      "text": "Pour interpréter correctement une alerte, il faut examiner le contexte, le profil client, l’historique transactionnel et les explications disponibles.",
+      "speaker": null,
+      "start": 781.5,
+      "end": 792.02,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Prenons un exemple fictif. Une entreprise de conseil reçoit habituellement des virements mensuels de ses clients, pour des montants relativement stables. Sur une période de trois jours, elle reçoit soudainement vingt-sept virements provenant de personnes physiques, puis transfère presque immédiatement la majorité des sommes vers plusieurs comptes situés à l’étranger.",
+      "speaker": null,
+      "start": 793.04,
+      "end": 817.24,
+      "match_ratio": 0.865
+    },
+    {
+      "text": "Le système de transaction monitoring déclenche une alerte parce que plusieurs caractéristiques s’écartent du comportement historique du compte.",
+      "speaker": null,
+      "start": 818.12,
+      "end": 826.36,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "L’analyste doit alors examiner les contreparties, les montants, les dates, les pays concernés et les motifs déclarés des paiements. Il doit aussi déterminer si ces opérations sont cohérentes avec l’activité économique de l’entreprise.",
+      "speaker": null,
+      "start": 826.98,
+      "end": 842.44,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "La notion de counterparty, ou contrepartie, désigne ici l’autre partie impliquée dans une transaction. L’analyse peut nécessiter une vérification des bénéficiaires, des donneurs d’ordre et des liens éventuels entre les différents comptes.",
+      "speaker": null,
+      "start": 843.34,
+      "end": 860.22,
+      "match_ratio": 0.914
+    },
+    {
+      "text": "Le système peut également calculer un score de risque, ou risk score, à partir de plusieurs variables : fréquence des transactions, montants cumulés, pays de destination, catégorie de client et historique des alertes.",
+      "speaker": null,
+      "start": 861.14,
+      "end": 879.32,
+      "match_ratio": 0.969
+    },
+    {
+      "text": "Ce score sert à prioriser les investigations. Il ne doit pas être interprété automatiquement comme une preuve de comportement criminel.",
+      "speaker": null,
+      "start": 879.95,
+      "end": 890.24,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "On distingue par ailleurs les contrôles fondés sur des règles déterministes et les méthodes plus avancées de détection d’anomalies.",
+      "speaker": null,
+      "start": 891.0,
+      "end": 900.26,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Une règle déterministe peut, par exemple, déclencher une alerte lorsque plusieurs critères prédéfinis sont réunis. Un modèle statistique ou de Machine Learning peut, quant à lui, identifier des comportements atypiques à partir de données historiques.",
+      "speaker": null,
+      "start": 901.04,
+      "end": 918.38,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Des techniques de clustering, de classification supervisée ou de détection d’anomalies peuvent contribuer à cette analyse. Leur pertinence dépend toutefois de la qualité des données, de la disponibilité des exemples étiquetés et de la capacité à expliquer les résultats.",
+      "speaker": null,
+      "start": 919.22,
+      "end": 940.24,
+      "match_ratio": 0.975
+    },
+    {
+      "text": "Il faut également tenir compte du concept drift, c’est-à-dire de l’évolution des comportements observés au fil du temps. Un modèle entraîné sur des transactions historiques peut devenir moins performant si les habitudes des clients, les produits bancaires ou les méthodes utilisées par les criminels évoluent.",
+      "speaker": null,
+      "start": 941.42,
+      "end": 964.3,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "C’est pourquoi les scénarios et les modèles doivent être surveillés, évalués et ajustés dans un cadre de gouvernance approprié.",
+      "speaker": null,
+      "start": 965.11,
+      "end": 975.24,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Une alerte générée par un système ne constitue que le point de départ de l’investigation.",
+      "speaker": null,
+      "start": 986.71,
+      "end": 992.09,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Le dossier est généralement attribué à un analyste conformité ou à un spécialiste LCB-FT. Celui- ci rassemble les informations nécessaires, vérifie les éléments disponibles et documente son analyse.",
+      "speaker": null,
+      "start": 992.83,
+      "end": 1006.57,
+      "match_ratio": 0.897
+    },
+    {
+      "text": "Le processus peut comprendre plusieurs étapes : la qualification de l’alerte, l’analyse des transactions, l’examen du profil KYC, la consultation des documents justificatifs, la recherche de liens entre les contreparties et la formalisation d’une conclusion.",
+      "speaker": null,
+      "start": 1007.23,
+      "end": 1026.11,
+      "match_ratio": 0.974
+    },
+    {
+      "text": "Il faut distinguer une alerte clôturée parce qu’elle est expliquée de manière satisfaisante d’une alerte qui nécessite une investigation complémentaire.",
+      "speaker": null,
+      "start": 1026.69,
+      "end": 1038.89,
+      "match_ratio": 0.636
+    },
+    {
+      "text": "La première peut être qualifiée de false positive lorsque les vérifications établissent qu’elle ne correspond pas au risque recherché. Dans le second cas, l’analyste peut demander des informations complémentaires, transmettre le dossier à un niveau de contrôle supérieur ou procéder à une escalade vers une équipe spécialisée.",
+      "speaker": null,
+      "start": 1038.89,
+      "end": 1066.29,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Le terme case management désigne les outils et les processus qui permettent de gérer ces dossiers d’investigation. Ils assurent notamment le suivi des alertes, l’attribution des responsabilités, la conservation des éléments examinés et la traçabilité des décisions.",
+      "speaker": null,
+      "start": 1067.23,
+      "end": 1084.81,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Cette traçabilité est essentielle. Il faut pouvoir comprendre pourquoi une alerte a été clôturée, pourquoi une investigation a été approfondie et quelles informations ont été utilisées pour prendre une décision.",
+      "speaker": null,
+      "start": 1085.53,
+      "end": 1099.31,
+      "match_ratio": 0.867
+    },
+    {
+      "text": "Si les soupçons sont caractérisés, l’établissement doit examiner ses obligations de déclaration. En France, TRACFIN, le service de renseignement financier national, reçoit notamment les déclarations de soupçon des professionnels assujettis.",
+      "speaker": null,
+      "start": 1099.31,
+      "end": 1120.87,
+      "match_ratio": 0.935
+    },
+    {
+      "text": "Une déclaration de soupçon n’est pas une condamnation et ne signifie pas que l’infraction est définitivement établie. Elle permet de transmettre aux autorités compétentes des informations répondant aux critères légaux applicables.",
+      "speaker": null,
+      "start": 1121.47,
+      "end": 1137.05,
+      "match_ratio": 0.97
+    },
+    {
+      "text": "Il ne faut donc pas confondre une alerte automatique, une suspicion analysée par un professionnel et une déclaration de soupçon effectivement transmise à TRACFIN.",
+      "speaker": null,
+      "start": 1138.61,
+      "end": 1149.99,
+      "match_ratio": 0.958
+    },
+    {
+      "text": "Les obligations de confidentialité sont également fondamentales. Les informations relatives à une déclaration de soupçon ne peuvent pas être communiquées librement au client concerné. Les équipes doivent respecter les règles applicables, les procédures internes et les restrictions d’accès aux dossiers.",
+      "speaker": null,
+      "start": 1152.27,
+      "end": 1170.13,
+      "match_ratio": 0.927
+    },
+    {
+      "text": "Enfin, il faut distinguer la déclaration de soupçon de la déclaration ou du traitement d’une opération au titre d’autres obligations réglementaires, notamment celles relatives aux sanctions financières ou au gel des avoirs. Ces mécanismes répondent à des cadres juridiques différents.",
+      "speaker": null,
+      "start": 1171.21,
+      "end": 1192.11,
+      "match_ratio": 0.929
+    },
+    {
+      "text": "Nous allons terminer par la dimension Data, qui joue un rôle central dans la performance opérationnelle d’un dispositif LCB-FT.",
+      "speaker": null,
+      "start": 1192.11,
+      "end": 1203.64,
+      "match_ratio": 0.905
+    },
+    {
+      "text": "Un établissement peut disposer d’outils de surveillance sophistiqués et de nombreux scénarios de détection, mais si les données d’entrée sont incomplètes, incohérentes ou obsolètes, la qualité des résultats sera compromise.",
+      "speaker": null,
+      "start": 1203.64,
+      "end": 1218.16,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Il faut donc mettre en place des contrôles de Data Quality sur les données clients, les transactions, les contreparties et les référentiels utilisés par les outils de conformité.",
+      "speaker": null,
+      "start": 1219.02,
+      "end": 1232.08,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Par exemple, un pays de résidence manquant, un identifiant client dupliqué, une date de naissance incorrecte ou un code de devise invalide peuvent perturber certains contrôles.",
+      "speaker": null,
+      "start": 1232.94,
+      "end": 1245.78,
+      "match_ratio": 0.923
+    },
+    {
+      "text": "La normalisation des données permet de réduire certaines incohérences de format. La déduplication aide à identifier plusieurs enregistrements correspondant potentiellement à la même personne. La réconciliation permet de comparer les volumes ou les montants entre les systèmes sources et les plateformes de surveillance.",
+      "speaker": null,
+      "start": 1246.3,
+      "end": 1266.46,
+      "match_ratio": 0.953
+    },
+    {
+      "text": "Nous devons aussi documenter le data lineage, c’est-à-dire le parcours des données entre leur système d’origine, les étapes de transformation et le résultat présenté dans l’outil de conformité.",
+      "speaker": null,
+      "start": 1267.98,
+      "end": 1281.9,
+      "match_ratio": 0.879
+    },
+    {
+      "text": "Cette traçabilité permet de comprendre pourquoi une transaction a été analysée, quelles règles lui ont été appliquées et quelles données ont contribué au score de risque.",
+      "speaker": null,
+      "start": 1282.22,
+      "end": 1292.9,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Pour piloter l’activité, plusieurs KPI peuvent être définis.",
+      "speaker": null,
+      "start": 1294.02,
+      "end": 1298.98,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Le premier est le volume d’alertes générées sur une période donnée. Le deuxième est le délai moyen de traitement d’une alerte. Le troisième est le nombre de dossiers en attente, parfois appelé backlog.",
+      "speaker": null,
+      "start": 1299.6,
+      "end": 1311.58,
+      "match_ratio": 0.886
+    },
+    {
+      "text": "Nous pouvons également suivre le taux de faux positifs, le taux de conversion des alertes en investigations approfondies et le taux d’alertes dépassant les délais internes de traitement.",
+      "speaker": null,
+      "start": 1313.56,
+      "end": 1325.76,
+      "match_ratio": 0.931
+    },
+    {
+      "text": "Ces indicateurs doivent être interprétés avec prudence. Un taux élevé de clôture des alertes n’est pas nécessairement synonyme d’efficacité. Il peut refléter un grand nombre de faux positifs, mais aussi des différences dans les règles de qualification ou dans la complexité des dossiers.",
+      "speaker": null,
+      "start": 1326.38,
+      "end": 1343.56,
+      "match_ratio": 0.867
+    },
+    {
+      "text": "Il faut donc analyser les résultats selon plusieurs dimensions : le type de client, le scénario de détection, le produit bancaire, la zone géographique et le niveau de risque.",
+      "speaker": null,
+      "start": 1343.56,
+      "end": 1356.52,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "L’objectif est d’identifier les règles peu pertinentes, de réduire les alertes inutiles sans dégrader la détection et d’améliorer l’allocation des ressources aux dossiers les plus importants.",
+      "speaker": null,
+      "start": 1356.94,
+      "end": 1370.98,
+      "match_ratio": 0.967
+    },
+    {
+      "text": "Enfin, l’utilisation de modèles de Machine Learning nécessite une gouvernance spécifique. Les données d’entraînement doivent être contrôlées, les performances évaluées et les limites du modèle documentées. Il faut aussi examiner l’explicabilité, les biais éventuels et les risques liés aux changements de comportement.",
+      "speaker": null,
+      "start": 1371.88,
+      "end": 1397.89,
+      "match_ratio": 0.933
+    },
+    {
+      "text": "Un modèle qui produit un score élevé doit pouvoir fournir des éléments compréhensibles permettant à l’analyste de poursuivre son investigation. La décision finale doit rester inscrite dans un processus de contrôle adapté, et ne pas être assimilée mécaniquement au résultat d’un algorithme.",
+      "speaker": null,
+      "start": 1398.15,
+      "end": 1417.49,
+      "match_ratio": 0.955
+    },
+    {
+      "text": "Pour conclure ce webinaire, retenons que la LCB-FT repose sur plusieurs composantes complémentaires.",
+      "speaker": null,
+      "start": 1420.21,
+      "end": 1428.81,
+      "match_ratio": 0.714
+    },
+    {
+      "text": "La première est la connaissance du client, avec le KYC, l’identification du bénéficiaire effectif et l’évaluation du risque associé à la relation d’affaires.",
+      "speaker": null,
+      "start": 1429.57,
+      "end": 1441.09,
+      "match_ratio": 0.962
+    },
+    {
+      "text": "La deuxième est le screening, qui permet notamment de contrôler les correspondances avec les listes de sanctions et certaines catégories de personnes présentant un risque particulier.",
+      "speaker": null,
+      "start": 1441.99,
+      "end": 1454.27,
+      "match_ratio": 0.923
+    },
+    {
+      "text": "La troisième est le transaction monitoring, qui analyse les opérations et génère des alertes à partir de scénarios, de règles métier ou de modèles analytiques.",
+      "speaker": null,
+      "start": 1455.31,
+      "end": 1467.51,
+      "match_ratio": 0.84
+    },
+    {
+      "text": "La quatrième est l’investigation, qui permet de comprendre le contexte, de documenter les décisions et d’examiner les obligations de déclaration lorsque les soupçons sont caractérisés.",
+      "speaker": null,
+      "start": 1467.51,
+      "end": 1480.65,
+      "match_ratio": 0.889
+    },
+    {
+      "text": "La cinquième est la qualité des données et la gouvernance des outils. Sans données fiables, règles documentées et contrôles adaptés, même un système sophistiqué peut produire des résultats insuffisants.",
+      "speaker": null,
+      "start": 1482.71,
+      "end": 1487.39,
+      "match_ratio": 0.414
+    },
+    {
+      "text": "La difficulté consiste à détecter les situations pertinentes, à limiter les faux positifs, à éviter les faux négatifs et à garantir que les investigations sont réalisées dans des conditions conformes aux obligations applicables.",
+      "speaker": null,
+      "start": 1487.23,
+      "end": 1487.39,
+      "match_ratio": 0.0
+    },
+    {
+      "text": "C’est cette combinaison entre expertise métier, réglementation, données et technologie qui permet de construire un dispositif de lutte contre le blanchiment de capitaux et le financement du terrorisme efficace et robuste.",
+      "speaker": null,
+      "start": 1487.39,
+      "end": 1506.86,
+      "match_ratio": 1.0
+    },
+    {
+      "text": "Merci à toutes et à tous pour votre attention. Nous arrivons à la fin de ce webinaire consacré à la LCB-FT, à la surveillance des transactions et à l’exploitation des données au service de la conformité.",
+      "speaker": null,
+      "start": 1506.86,
+      "end": 1514.1,
+      "match_ratio": 0.211
+    }
+  ],
+  "mismatches": [
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 9,
+      "start": 27.98,
+      "end": 31.68,
+      "text": "et on va voir la façon dont cet établissement"
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 8,
+      "start": 66.14,
+      "end": 69.08,
+      "text": "ou tout ce qui concerne l intelligence artificielle"
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 20,
+      "start": 920.52,
+      "end": 920.96,
+      "text": "contrôle de la réaction de la réaction de la réaction de la réaction de la réaction de la réaction de"
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 18,
+      "start": 975.24,
+      "end": 986.39,
+      "text": "on passe à la quatrième partie de notre sujet qui est l investigation et la gestion des alertes"
+    },
+    {
+      "kind": "dans_pdf_pas_dans_audio",
+      "n_words": 8,
+      "text": "d une alerte qui nécessite une investigation complémentaire",
+      "ref_idx": 1868,
+      "start": 1035.27,
+      "end": 1038.89
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 10,
+      "start": 1127.21,
+      "end": 1127.31,
+      "text": "établissement a été clôturé elle ne signifie pas que l"
+    },
+    {
+      "kind": "dans_pdf_pas_dans_audio",
+      "n_words": 50,
+      "text": "sans données fiables règles documentées et contrôles adaptés même un système sophistiqué peut produire des résultats insuffisants la difficulté consiste à détecter les situations pertinentes à limiter les faux positifs à éviter les faux négatifs et à garantir que les investigations sont réalisées dans des conditions conformes aux obligations applicables",
+      "ref_idx": 2769,
+      "start": 1487.23,
+      "end": 1487.39
+    },
+    {
+      "kind": "dans_audio_pas_dans_pdf",
+      "n_words": 8,
+      "start": 1501.66,
+      "end": 1501.78,
+      "text": "des outils le quatrième point est le financement"
+    },
+    {
+      "kind": "dans_pdf_pas_dans_audio",
+      "n_words": 9,
+      "text": "merci à toutes et à tous pour votre attention",
+      "ref_idx": 2851,
+      "start": 1506.86,
+      "end": 1508.06
+    }
+  ],
+  "recording_id": "lcbft",
+  "audio": "Audio 4_LCB_FT/LCB-FT.mp3",
+  "duration_s": 1519.78
+}

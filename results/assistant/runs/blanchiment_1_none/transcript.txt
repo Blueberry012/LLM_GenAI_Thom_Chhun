@@ -1,0 +1,50 @@
+[00:00] Il fut un temps où tout ce qui se passait sur nos comptes bancaires était couvert par le secret bancaire.
+[00:06] C'est d'ailleurs toujours couvert par le secret bancaire, mais celui-ci a été grandement remis en cause,
+[00:11] notamment pour lutter contre le blanchiment de capitaux.
+[00:15] Il n'y a pas si longtemps, le secret bancaire faisait par exemple obstacle à la coopération judiciaire.
+[00:20] Ça faisait aussi obstacle à cette idée que les banques devaient surveiller le comportement de leurs clients.
+[00:24] Le moins que l'on puisse dire est que tout cela a changé.
+[00:28] L'heure est plutôt désormais à la surveillance.
+[00:30] Ce qui soulève aussi des questions.
+[00:32] Avant, il y avait peut-être un excès, il y avait sans doute d'ailleurs un excès d'opacité.
+[00:38] Maintenant, quelles doivent être les limites de la transparence ?
+[00:40] Pour essayer de réfléchir un peu à ça, on peut citer la grande affaire dans ce domaine.
+[00:45] C'est lié à une question un peu technique. C'est lié au registre des bénéficiaires effectifs.
+[00:49] Vous savez peut-être, on peut utiliser des constructions juridiques pour dissimuler des activités criminelles.
+[00:55] Ça envoie derrière une autre grande affaire, les Panama Papers.
+[00:59] Pour pouvoir enquêter sur ces activités criminelles faites à travers des constructions juridiques,
+[01:03] il est nécessaire de déterminer qui contrôle ces entités ou ces personnes morales.
+[01:07] Autrement dit, on se demande qui est le bénéficiaire effectif de ces entités ou personnes morales.
+[01:12] Pendant des années, même au sein de l'Union européenne, cela a posé problème.
+[01:16] Il était difficile d'identifier correctement les bénéficiaires effectifs de certaines entités
+[01:21] et donc de remonter à la chaîne pour retrouver les auteurs d'infractions.
+[01:26] Les autorités publiques, mais aussi la société civile, ont progressivement poussé en faveur de deux choses.
+[01:32] D'abord, la création de registres centralisés de ces bénéficiaires effectifs.
+[01:35] Ça, c'est acquis, au moins au sein de l'Union.
+[01:38] Ensuite, ils ont poussé en faveur de la transparence totale de ces registres.
+[01:42] N'importe qui pouvait y accéder.
+[01:45] Or, cela a posé problème.
+[01:46] Si on crée comme ça des registres...
+[01:49] transparent, complètement transparent, librement accessible au public
+[01:52] dans le but de lutter contre la criminalité financière,
+[01:56] ça rend publiquement accessible des informations qui peuvent être considérées comme sensibles.
+[02:00] Si le patrimoine d'une personne est exposé, cela soulève par exemple des risques d'enlèvement.
+[02:05] Cela expose aussi les projets de certaines personnes en matière de succession,
+[02:08] ce qui peut créer des tensions au sein de la famille.
+[02:11] Cette transparence...
+[02:13] a été remise en cause. Cette transparence totale a été remise en cause.
+[02:17] Le 22 novembre 2022, la Cour de justice de l'Union européenne nous a dit que ce registre ne devait pas être public.
+[02:24] Il doit seulement être accessible aux personnes qui ont un intérêt légitime.
+[02:29] Il s'agissait en fait, cette transparence totale était une atteinte disproportionnée
+[02:33] au droit à la protection des données et à la vie privée.
+[02:35] Et on peut essayer d'étendre cette logique, en réalité, à d'autres formes de traitement donné en matière anti-blanchiment.
+[02:40] Il ne faut pas oublier que nous avons tous un compte bancaire.
+[02:43] Certes, nous ne sommes pas tous les bénéficiaires effectifs de personnes morales,
+[02:47] mais nous avons tous un compte bancaire, et celui-ci est surveillance.
+[02:50] Ce n'était pas le cas il y a quelques décennies.
+[02:52] C'est désormais assez accepté, finalement, que nous sommes tous comme ça.
+[02:57] soumis à des formes de surveillance, le fait que le droit a changé
+[03:00] et dans le sens toujours plus de transparence, on peut se poser la question des limites.
+[03:04] Est-ce que la vie privée financière en lien avec les activités économiques
+[03:07] doit être totalement abandonnée dans le but de lutter de manière plus effective
+[03:12] contre la criminalité financière ? C'est une question qu'on pourrait se poser.

@@ -1,0 +1,38 @@
+[00:01] Enfin, nous devons contrôler l'intégrité des données, c'est-à-dire nous assurer qu'elles ne sont pas modifiées de manière non autorisée
+[00:08] et que leur fiabilité est préservée.
+[00:12] Pour suivre ces dimensions, nous pouvons définir des indicateurs de qualité ou Data Quality KPIs,
+[00:20] par exemple le taux de complétude des chances obligatoires, le nombre de données,
+[00:24] l'identifiant en doublant, le pourcentage d'enregistrements rejetés ou le nombre d'anomalies non résolues.
+[00:31] Ces indicateurs doivent être associés à des seuils d'alerte et à des règles d'escalade.
+[00:38] Lorsqu'un seuil est dépassé, une notification doit être adressée aux responsables concernés
+[00:44] afin qu'une analyse de cause soit réalisée.
+[00:49] L'objectif n'est pas simplement de mesurer les anomalies, il faut aussi définir un plan de remédiation et identifier un responsable et suivre la résolution jusqu'à la clôture.
+[01:02] Le troisième sujet de cette réunion concerne l'architecture des données. Dans certaines banques, les données sont réparties entre des applications historiques, des bases relationnelles,
+[01:13] ou bien des entrepôts de données, ou bien plus, des plateformes qui sont plus récentes.
+[01:20] Cette architecture peut rendre justement difficile l'obtention d'une vue consolidée des risques.
+[01:26] Donc, nous devons cartographier les flux de données,
+[01:30] documenter les systèmes sources et identifier les transformations appliquées à chaque étape.
+[01:36] Prenons un flux.
+[01:38] Très simple.
+[01:39] Les données de crédit sont d'abord extraites du système de gestion des prêts.
+[01:44] Ensuite, elles sont intégrées dans une plateforme de données,
+[01:48] puis enrichies avec les informations du référentiel qu'ils ont,
+[01:51] et à la fin, elles sont agrégées pour produire un indicateur d'exposition.
+[01:58] À chaque étape, des contrôles doivent être réalisés.
+[02:02] Par exemple, le nombre d'enregistrements reçus doit être comparé au nombre d'enregistrements intégrés.
+[02:08] Les montants agrégués peuvent être rapprochés des données de référence.
+[02:14] Les rejets ensuite doivent être documentés et les écarts significatifs doivent faire l'objet d'une investigation.
+[02:22] Ces contrôles participent à la réconciliation des données, c'est-à-dire
+[02:25] à la comparaison de résultats issus de plusieurs sources ou traitements
+[02:29] afin d'expliquer les différences constatées.
+[02:34] L'automatisation est également un enjeu majeur.
+[02:37] Des manipulations manuelles répétées dans des fichiers Excel
+[02:40] peuvent introduire des erreurs,
+[02:42] rendre les traitements difficiles à reproduire
+[02:45] et limiter la traçabilité.
+[02:49] Cela ne signifie pas que toute intervention humaine doit être supprimée.
+[02:53] Certaines analyses nécessitent un jugement expert.
+[02:55] En revanche, les traitements manuels critiques doivent être documentés, contrôlés et réduits lorsque cela est possible.
+[03:03] L'architecture doit être aussi suffisamment adaptable pour répondre à une demande d'urgence de la direction ou du superviseur, y compris
+[03:14] en période de crise.
+[03:14] Abordons maintenant le reporting des risques.

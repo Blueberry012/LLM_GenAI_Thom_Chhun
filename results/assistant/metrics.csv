@@ -1,0 +1,25 @@
+mode,excerpt_id,split,status,items,invented_who_when,rejected_by_checks,summary_points,expected,found,wrong,optional_matched,type_ok,missed,definitions,distinct_terms,repeats,coverage,summary_leaks,llm_calls,prompt_tokens,answer_tokens,llm_s
+none,bcbs239_1,dev,à valider,8,0,2,8,4,4,1,3,4,,0,0,0,0.0,,7,5871,5186,58.7
+none,blanchiment_1,dev,à valider,2,0,23,8,,,,,,,0,0,0,0.0,,6,5403,2625,30.6
+none,ep1_cartes_1,dev,à valider,1,0,5,7,,,,,,,0,0,0,0.0,,5,4297,2309,26.5
+none,lcbft_1,dev,à valider,8,0,24,0,,,,,,,0,0,0,0.0,,7,4983,3721,42.5
+none,bcbs239_2,test,à valider,3,0,4,7,8,3,0,0,2,D1; A1; A2; A3; A6,0,0,0,0.0,,7,5272,3639,41.4
+none,blanchiment_2,test,à valider,8,0,6,8,,,,,,,0,0,0,0.0,Vie privée financière,4,4390,2157,25.2
+none,ep2_productivite_1,test,à valider,2,0,5,8,,,,,,,0,0,0,0.0,,6,4978,1990,25.6
+none,lcbft_2,test,terminé,0,0,7,8,,,,,,,0,0,0,0.0,,6,4338,1692,19.8
+systematic,bcbs239_1,dev,à valider,12,0,1,8,4,4,3,5,4,,27,26,1,1.0,,6,6420,2529,29.7
+systematic,blanchiment_1,dev,à valider,2,0,6,5,,,,,,,16,13,3,1.0,,6,6949,2082,25.2
+systematic,ep1_cartes_1,dev,à valider,1,0,4,8,,,,,,,19,15,4,1.0,,5,6061,3470,40.2
+systematic,lcbft_1,dev,à valider,6,0,7,8,,,,,,,18,15,3,1.0,,7,6802,3856,44.5
+systematic,bcbs239_2,test,à valider,3,0,2,7,8,3,0,0,2,A1; A2; A3; A4; A6,15,13,2,1.0,,7,6468,2656,30.6
+systematic,blanchiment_2,test,à valider,5,0,1,5,,,,,,,7,6,1,1.0,Vie privée financière,4,5006,1342,16.2
+systematic,ep2_productivite_1,test,à valider,2,0,3,5,,,,,,,15,14,1,1.0,,6,6039,1605,19.3
+systematic,lcbft_2,test,à valider,2,0,8,8,,,,,,,12,12,0,1.0,,6,5146,1993,23.5
+selective,bcbs239_1,dev,à valider,12,0,1,7,4,4,3,5,4,,13,13,0,0.5,,6,5724,2539,29.4
+selective,blanchiment_1,dev,à valider,2,0,3,5,,,,,,,11,11,0,0.846,,6,6661,2002,23.9
+selective,ep1_cartes_1,dev,à valider,1,0,8,8,,,,,,,8,8,0,0.533,,5,5135,2900,33.3
+selective,lcbft_1,dev,à valider,8,0,5,8,,,,,,,12,12,0,0.8,,7,6518,3418,39.2
+selective,bcbs239_2,test,à valider,3,0,2,7,8,3,0,0,2,A1; A2; A3; A4; A6,10,10,0,0.769,,7,6066,2651,30.6
+selective,blanchiment_2,test,à valider,5,0,1,5,,,,,,,6,6,0,1.0,Vie privée financière,4,4934,1318,15.9
+selective,ep2_productivite_1,test,à valider,2,0,6,6,,,,,,,11,11,0,0.786,,6,5740,1717,20.6
+selective,lcbft_2,test,à valider,2,0,7,8,,,,,,,12,12,0,1.0,,6,5110,1889,22.3

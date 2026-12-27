@@ -1,0 +1,893 @@
+{
+  "description": "Evaluation set: 8 annotated audio excerpts (4 dev, 4 test). Reference texts validated by listening. Paths are relative to this folder.",
+  "excerpts": [
+    {
+      "excerpt_id": "ep1_cartes_1",
+      "recording_id": "ep1_cartes",
+      "split": "dev",
+      "audio": "audio/ep1_cartes_1.wav",
+      "text": "texts/ep1_cartes_1.txt",
+      "source_audio": "Audio 1_Carte bancaire & Economie/Episode 1.mp3",
+      "source_start": 128.27,
+      "source_end": 266.46,
+      "duration_s": 138.2,
+      "speakers": [
+        "INVITÉ 1",
+        "INVITÉE 2",
+        "LUCILE"
+      ],
+      "glossary": "glossaries/glossary_podcasts.json",
+      "review_file": "../work/reviews/ep1_cartes_1.review.md",
+      "terms": {
+        "Carte bleue": 6,
+        "Solution de paiement": 5,
+        "PayPal": 3,
+        "CB": 2,
+        "Carte bancaire": 2,
+        "Moyen de paiement": 2,
+        "Virement": 2,
+        "Visa / Mastercard": 2,
+        "Apple Pay / Google Pay": 1,
+        "Instrument de paiement": 1,
+        "Intermédiaire": 1,
+        "Lydia": 1,
+        "Monnaie électronique": 1,
+        "Portefeuille électronique": 1,
+        "Prélèvement": 1
+      },
+      "paragraphs": [
+        {
+          "speaker": "INVITÉE 2",
+          "start_in_clip": 0,
+          "text": "Et il me semble que CB veut dire carte bleue et que c'est une marque française de moyens de paiement concurrent de Visa mais pas vraiment, enfin je n'ai pas le système en tête exactement."
+        },
+        {
+          "speaker": "LUCILE",
+          "start_in_clip": 13,
+          "text": "Contrairement à ce qu'on peut croire, CB, ça ne veut pas dire carte bleue, mais groupement de carte bancaire. Carte bleue, c'était la marque de la première carte de paiement française. Elle a été absorbée par Visa en 2010. Autres instruments de paiement recensés dans la loi, les virements, les prélèvements, les chèques, les titres de restaurant et la monnaie électronique, par exemple l'argent stocké sur une carte cadeau. Ces instruments peuvent être conjugués à des solutions de paiement qui peuvent prendre plusieurs formes les portefeuilles électroniques de Google Pay ou PayPal qui stockent une version dématérialisée de nos cartes bancaires, la solution de paiement mobile Lydia qui propose de faire des virements à partir de nos numéros de téléphone au lieu de nos coordonnées bancaires, ou encore Wiro, une solution de paiement instantanée de compte à compte à partir d'un numéro de téléphone ou d'un email. À chaque fois qu'un instrument et une solution de paiement sont utilisés, les intermédiaires sont rémunérés. C'est notamment pour ça que certaines banques proposent des cartes gratuites, parce qu'elles sont très heureuses de vous compter parmi leurs clients, mais pas que. C'est aussi parce qu'elles perçoivent des frais, dites d'interchange, à chaque fois que ladite carte est utilisée. Et les données liées à nos paiements sont aussi une source d'enrichissement."
+        },
+        {
+          "speaker": "LUCILE",
+          "start_in_clip": 104,
+          "text": "Comme les coûts liés à l'utilisation des instruments et des solutions de paiement ne sont pas toujours visibles pour nous, les utilisateurs, ce sont d'autres critères que le prix qui vont nous orienter à choisir de régler de telle ou telle façon."
+        },
+        {
+          "speaker": "INVITÉ 1",
+          "start_in_clip": 118,
+          "text": "PayPal, je m'en sers pas mal pour tout ce qui est abonnement type Netflix, etc. Parce que si je change de carte bleue, comme ça arrivait récemment, je change juste mes cartes bleues dans PayPal et ça change du coup mon moyen de paiement, enfin je veux dire automatiquement, ce qui évite tout le côté, l'abonnement n'est pas reconduit parce que j'ai oublié de changer la carte bleue sur tel ou tel service. C'est vachement pratique."
+        }
+      ]
+    },
+    {
+      "excerpt_id": "ep2_productivite_1",
+      "recording_id": "ep2_productivite",
+      "split": "test",
+      "audio": "audio/ep2_productivite_1.wav",
+      "text": "texts/ep2_productivite_1.txt",
+      "source_audio": "Audio 1_Carte bancaire & Economie/Episode 2.mp3",
+      "source_start": 134.98,
+      "source_end": 319.14,
+      "duration_s": 184.2,
+      "speakers": [
+        "François Geerolf (France Culture)",
+        "LUCILE",
+        "Marguerite Catton (France Culture)",
+        "Yves Calvi (RTL)"
+      ],
+      "glossary": "glossaries/glossary_podcasts.json",
+      "review_file": "../work/reviews/ep2_productivite_1.review.md",
+      "terms": {
+        "Productivité": 8,
+        "Baisse / recul / décrochage de la productivité": 3,
+        "Covid / crise sanitaire / pandémie": 3,
+        "Richesse produite": 2,
+        "Secteur marchand": 2,
+        "Valeur ajoutée": 2,
+        "Activité partielle": 1,
+        "Apprentissage": 1,
+        "Arrêt maladie": 1,
+        "Facteurs de production": 1,
+        "Politique publique": 1,
+        "Productivité apparente du travail": 1,
+        "Productivité du travail": 1,
+        "Produit intérieur brut (PIB)": 1,
+        "Réforme de l’assurance chômage": 1,
+        "Taux d’emploi": 1,
+        "Tendance pré-Covid": 1
+      },
+      "paragraphs": [
+        {
+          "speaker": "LUCILE",
+          "start_in_clip": 0,
+          "text": "En l'absence de correction, on parlera de productivité apparente du travail. Apparente, car la productivité peut être affectée par l'évolution de facteurs de production autres que le seul travail."
+        },
+        {
+          "speaker": "LUCILE",
+          "start_in_clip": 14,
+          "text": "Bref, derrière chaque calcul, il y a des choix méthodologiques. Ainsi, dans un bulletin publié en mars 2024, la Banque de France a fait le choix de mesurer la productivité apparente, moyenne et par tête du secteur marchand, c'est-à-dire sans prendre en compte les associations et les administrations. Concrètement, elle a divisé la valeur ajoutée créée par le secteur marchand par le nombre de personnes ayant un emploi, quel que soit leur temps de travail. Ce qu'on observait dans ce bulletin, c'est que depuis 2019, la productivité du travail baissait."
+        },
+        {
+          "speaker": "Marguerite Catton (France Culture)",
+          "start_in_clip": 53,
+          "text": "Depuis le Covid, on observe un plongeon de la productivité, moins 8,5% par rapport à la tendance pré-Covid selon les chiffres de la Banque de France."
+        },
+        {
+          "speaker": "LUCILE",
+          "start_in_clip": 61,
+          "text": "Ces données ont toutefois été révisées fin mai 2024 pour prendre en compte les chiffres actualisés de la valeur ajoutée et de l'emploi."
+        },
+        {
+          "speaker": "LUCILE",
+          "start_in_clip": 70,
+          "text": "Par rapport à la tendance pré-crise du Covid, la perte de productivité serait finalement d'environ 6%. Pourtant, je n'ai pas l'impression qu'autour de moi, les gens travaillent moins qu'avant."
+        },
+        {
+          "speaker": "Marguerite Catton (France Culture)",
+          "start_in_clip": 83,
+          "text": "On comprend que c'est une donnée macroéconomique qui n'a pas grand-chose à voir avec mon efficacité au bureau."
+        },
+        {
+          "speaker": "LUCILE",
+          "start_in_clip": 88,
+          "text": "Alors qu'est-ce que ça veut dire"
+        },
+        {
+          "speaker": "LUCILE",
+          "start_in_clip": 91,
+          "text": "Contrairement à ce qu'on pourrait croire, cette baisse n'est pas due à une diminution de l'effort des travailleurs. D'un point de vue statistique, le bulletin ne montre pas de lien entre la baisse de la productivité et l'essor du télétravail. Le bulletin montre aussi que l'impact de l'activité partielle et des arrêts maladie sur la productivité, qui ont pu jouer pendant la crise du Covid, s'est résorbé et n'est plus significatif depuis mi-2023."
+        },
+        {
+          "speaker": "Yves Calvi (RTL)",
+          "start_in_clip": 119,
+          "text": "Quelles sont les explications de la Banque de France"
+        },
+        {
+          "speaker": "LUCILE",
+          "start_in_clip": 121,
+          "text": "Les causes sont en réalité plus complexes et parfois même positives. En effet, si on garde en tête que la productivité est un rapport entre des richesses produites et des emplois, la baisse de la productivité veut aussi dire que la création d'emplois a été plus dynamique que celle des richesses."
+        },
+        {
+          "speaker": "Marguerite Catton (France Culture)",
+          "start_in_clip": 140,
+          "text": "Il y a deux variables, la richesse produite de PIB, vous l'avez dit, le nombre de travailleurs. Aujourd'hui, en fait, on est plus nombreux pour produire la même richesse, c'est ça"
+        },
+        {
+          "speaker": "François Geerolf (France Culture)",
+          "start_in_clip": 149,
+          "text": "Exactement. On est plus nombreux, la croissance, comme disent les économistes, s'est enrichie en emplois."
+        },
+        {
+          "speaker": "LUCILE",
+          "start_in_clip": 154,
+          "text": "En France, des politiques publiques comme la loi travail de 2017, la loi avenir professionnel de 2018 en faveur notamment de l'apprentissage, ou les réformes de l'assurance chômage de 2019 et 2023 ont visé à ramener vers l'emploi des personnes qui en étaient éloignées et qui sont généralement moins qualifiées. Ainsi, entre fin 2019 et 2023, le taux d'emploi français a beaucoup augmenté."
+        }
+      ]
+    },
+    {
+      "excerpt_id": "bcbs239_1",
+      "recording_id": "bcbs239",
+      "split": "dev",
+      "audio": "audio/bcbs239_1.wav",
+      "text": "texts/bcbs239_1.txt",
+      "source_audio": "Audio 2_BCBS239/BCBS239_DataGov.mp3",
+      "source_start": 440.1,
+      "source_end": 636.86,
+      "duration_s": 196.8,
+      "speakers": [],
+      "glossary": "glossaries/glossary_bcbs239.json",
+      "review_file": "../work/reviews/bcbs239_1.review.md",
+      "terms": {
+        "Indicateur": 3,
+        "Application historique": 1,
+        "Architecture des données": 1,
+        "Automatisation": 1,
+        "Base relationnelle": 1,
+        "Complétude": 1,
+        "Data Quality KPI": 1,
+        "Doublon": 1,
+        "Enregistrement rejeté": 1,
+        "Entrepôt de données": 1,
+        "Escalade": 1,
+        "Exposition": 1,
+        "Fichier Excel": 1,
+        "Flux de données": 1,
+        "Intégrité des données": 1,
+        "Plan de remédiation": 1,
+        "Plateforme de données": 1,
+        "Période de crise": 1,
+        "Reporting des risques": 1,
+        "Réconciliation": 1,
+        "Référentiel": 1,
+        "Seuil d’alerte": 1,
+        "Superviseur": 1,
+        "Système source": 1,
+        "Transformation": 1,
+        "Traçabilité": 1,
+        "Vue consolidée": 1
+      },
+      "paragraphs": [
+        {
+          "speaker": null,
+          "start_in_clip": 0,
+          "text": "Enfin, nous devons contrôler l’intégrité des données, c’est-à-dire nous assurer qu’elles ne sont pas modifiées de manière non autorisée et que leur fiabilité est préservée."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 12,
+          "text": "Pour suivre ces dimensions, nous pouvons définir des indicateurs de qualité, ou Data Quality KPIs. Par exemple, le taux de complétude des champs obligatoires, le nombre d’identifiants en doublon, le pourcentage d’enregistrements rejetés ou le nombre d’anomalies non résolues."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 31,
+          "text": "Ces indicateurs doivent être associés à des seuils d’alerte et à des règles d’escalade. Lorsqu’un seuil est dépassé, une notification doit être adressée au responsable concerné afin qu’une analyse de cause soit réalisée."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 48,
+          "text": "L’objectif n’est pas simplement de mesurer les anomalies. Il faut aussi définir un plan de remédiation, et identifier un responsable et suivre la résolution jusqu’à la clôture"
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 62,
+          "text": "Le troisième sujet de cette réunion concerne l’architecture des données."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 66,
+          "text": "Dans certaines banques, les données sont réparties entre des applications historiques, des bases relationnelles, ou bien des entrepôts de données ou bien plus, des plateformes qui sont plus récentes. Cette architecture peut rendre justement difficile l’obtention d’une vue consolidée des risques."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 86,
+          "text": "Donc, nous devons cartographier les flux de données, documenter les systèmes sources et identifier les transformations appliquées à chaque étape."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 95,
+          "text": "Prenons un flux très simple. Les données de crédit sont d’abord extraites du système de gestion des prêts. Ensuite, Elles sont intégrées dans une plateforme de données, puis enrichies avec les informations du référentiel client et à la fin, elles sont agrégées pour produire un indicateur d’exposition."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 117,
+          "text": "À chaque étape, des contrôles doivent être réalisés."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 121,
+          "text": "Par exemple, le nombre d’enregistrements reçus doit être comparé au nombre d’enregistrements intégrés. Les montants agrégués peuvent être rapprochés des données de référence. Les rejets ensuite doivent être documentés et les écarts significatifs doivent faire l’objet d’une investigation."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 141,
+          "text": "Ces contrôles participent à la réconciliation des données, c’est-à-dire à la comparaison de résultats issus de plusieurs sources ou traitements afin d’expliquer les différences constatées."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 153,
+          "text": "L’automatisation est également un enjeu majeur. Des manipulations manuelles répétées dans des fichiers Excel peuvent introduire des erreurs, rendre les traitements difficiles à reproduire et limiter la traçabilité."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 168,
+          "text": "Cela ne signifie pas que toute intervention humaine doit être supprimée. Certaines analyses nécessitent un jugement expert. En revanche, les traitements manuels critiques doivent être documentés, contrôlés et réduits lorsque cela est possible."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 183,
+          "text": "L’architecture doit être aussi suffisamment adaptable pour répondre à une demande urgente de la direction ou du superviseur, y compris en période de crise."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 194,
+          "text": "Abordons maintenant le reporting des risques."
+        }
+      ]
+    },
+    {
+      "excerpt_id": "bcbs239_2",
+      "recording_id": "bcbs239",
+      "split": "test",
+      "audio": "audio/bcbs239_2.wav",
+      "text": "texts/bcbs239_2.txt",
+      "source_audio": "Audio 2_BCBS239/BCBS239_DataGov.mp3",
+      "source_start": 743.84,
+      "source_end": 930.53,
+      "duration_s": 186.7,
+      "speakers": [],
+      "glossary": "glossaries/glossary_bcbs239.json",
+      "review_file": "../work/reviews/bcbs239_2.review.md",
+      "terms": {
+        "Indicateur": 3,
+        "Reporting": 2,
+        "Agrégation": 1,
+        "BCBS 239": 1,
+        "Criticité des données": 1,
+        "DSI": 1,
+        "Data Owner": 1,
+        "Data Steward": 1,
+        "Dictionnaire de données": 1,
+        "Hypothèse": 1,
+        "Système source": 1,
+        "Transformation": 1,
+        "Traçabilité": 1
+      },
+      "paragraphs": [
+        {
+          "speaker": null,
+          "start_in_clip": 0,
+          "text": "Pour que ces analyses soient pertinentes, les données utilisées doivent être suffisamment fiables et les hypothèses clairement documentées."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 10,
+          "text": "Les reportings doivent aussi permettre d’identifier les limites des données disponibles, les approximations utilisées et les éventuelles lacunes dans la couverture de risque. Donc,"
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 25,
+          "text": "Une donnée manquante ne doit pas être dissimulée derrière un indicateur consolidé. Son impact doit être évalué, documenté et communiqué au destinataire."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 36,
+          "text": "Pour conclure, je propose de structurer notre plan d’action autour de quatre priorités."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 44,
+          "text": "La première consiste à renforcer la gouvernance des données physiques en identifiant les Data Owners, les Data Stewards et les responsabilités de chaque équipe."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 55,
+          "text": "La deuxième consiste à améliorer la documentation. C'est-à-dire, Nous devons disposer de définitions métier communes, d’un dictionnaire de données, d’une cartographie des systèmes sources et d’une traçabilité des transformations."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 73,
+          "text": "La troisième priorité concerne les contrôles de qualité. Nous devons formaliser les règles de validation, suivre les indicateurs de qualité et organiser la remédiation des anomalies."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 88,
+          "text": "La quatrième priorité consiste à améliorer la capacité d’agrégation et de reporting, notamment pour répondre aux demandes urgentes et disposer d’une vision consolidée des risques."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 102,
+          "text": "Ces actions doivent être hiérarchisées selon la criticité des données, le niveau de risque associé et les difficultés techniques rencontrées."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 113,
+          "text": "Il faut également définir des indicateurs de suivi, un calendrier de mise en œuvre et des modalités de gouvernance permettant de suivre les progrès réalisés."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 125,
+          "text": "Enfin, rappelons que BCBS 239 ne se résume pas à un projet informatique. Il s’agit d’un dispositif qui mobilise les métiers, la fonction Risques, la Finance, la gouvernance des données et la DSI."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 143,
+          "text": "La conformité repose sur la combinaison de responsabilités clairement définies, de processus robustes, d’une architecture adaptée et de données de qualité."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 158,
+          "text": "Notre objectif final est de permettre à la banque de prendre des décisions éclairées à partir d’informations fiables, disponibles au bon moment et suffisamment complètes pour identifier, et mesurer, ainsi que piloter tous ces risques."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 178,
+          "text": "Merci à tous pour votre participation. Nous pouvons maintenant passer aux questions et définir les prochaines étapes."
+        }
+      ]
+    },
+    {
+      "excerpt_id": "blanchiment_1",
+      "recording_id": "blanchiment",
+      "split": "dev",
+      "audio": "audio/blanchiment_1.wav",
+      "text": "texts/blanchiment_1.txt",
+      "source_audio": "Audio 3_LCB_FT_Droit/Blanchiment.mp3",
+      "source_start": 1489.63,
+      "source_end": 1684.99,
+      "duration_s": 195.4,
+      "speakers": [
+        "Maxime Lassalle-Han"
+      ],
+      "glossary": "glossaries/glossary_financial_crime.json",
+      "review_file": "../work/reviews/blanchiment_1.review.md",
+      "terms": {
+        "Bénéficiaire effectif": 4,
+        "Personne morale": 3,
+        "Secret bancaire": 3,
+        "Construction juridique": 2,
+        "Criminalité financière": 2,
+        "Atteinte disproportionnée": 1,
+        "Blanchiment de capitaux": 1,
+        "Cour de justice de l’Union européenne (CJUE)": 1,
+        "Intérêt légitime": 1,
+        "Panama Papers": 1,
+        "Protection des données": 1,
+        "Registre des bénéficiaires effectifs": 1,
+        "Vie privée financière": 1
+      },
+      "paragraphs": [
+        {
+          "speaker": "Maxime Lassalle-Han",
+          "start_in_clip": 0,
+          "text": "Il fut un temps où tout ce qui se passait sur nos comptes bancaires était couvert par le secret bancaire. C'est d'ailleurs toujours couvert par le secret bancaire, mais celui-ci a été grandement remis en cause, notamment pour lutter contre le blanchiment de capitaux. Il n'y a pas si longtemps, le secret bancaire faisait par exemple obstacle à la coopération judiciaire. Ça faisait aussi obstacle à cette idée que les banques devaient surveiller le comportement de leurs clients. Le moins que l'on puisse dire est que tout cela a changé. L'heure est plutôt désormais à la surveillance. Ce qui soulève aussi des questions. Avant, il y avait peut-être un excès, il y avait sans doute d'ailleurs un excès d'opacité. Maintenant, quelles doivent être les limites de la transparence Pour essayer de réfléchir un peu à ça, on peut citer la grande affaire dans ce domaine. C'est lié à une question un peu technique, c'est lié au registre des bénéficiaires effectifs. Vous savez peut-être, on peut utiliser des constructions juridiques pour dissimuler des activités criminelles. Ça envoie derrière une autre grande affaire, les Panama Papers. Pour pouvoir enquêter sur ces activités criminelles faites à travers des constructions juridiques, il est nécessaire de déterminer qui contrôle ces entités ou ces personnes morales. Autrement dit, on se demande qui est le bénéficiaire effectif de ces entités ou personnes morales. Pendant des années, même au sein de l'Union européenne, cela a posé problème. Il était difficile d'identifier correctement les bénéficiaires effectifs de certaines entités et donc de remonter, en réalité, la chaîne pour retrouver les auteurs d'infractions. Les autorités publiques, mais aussi la société civile, ont progressivement poussé en faveur de deux choses. D'abord, la création de registres centralisés de ces bénéficiaires effectifs. Ça, c'est acquis au moins au sein de l'Union. Ensuite, ils ont poussé en faveur de la transparence totale de ces registres. N'importe qui pouvait y accéder. Or, cela a posé problème. Si on crée comme ça des registres transparents, complètement transparents, librement accessibles au public, dans le but de lutter contre la criminalité financière, ça rend publiquement accessibles des informations qui peuvent être considérées comme sensibles. Si le patrimoine d'une personne est exposé, cela soulève par exemple des risques d'enlèvement. Cela expose aussi les projets de certaines personnes en matière de succession, ce qui peut créer des tensions au sein de la famille. Cette transparence a été remise en cause. Cette transparence totale a été remise en cause. Le 22 novembre 2022, la Cour de justice de l'Union européenne nous a dit que ce registre ne devait pas être public. Il doit seulement être accessible aux personnes qui ont un intérêt légitime Il s'agissait en fait, cette transparence totale était une atteinte disproportionnée au droit à la protection des données et à la vie privée. Et on peut essayer d'étendre cette logique, en réalité, à d'autres formes de traitement de données en matière d'anti-blanchiment. Il ne faut pas oublier que nous avons tous un compte bancaire, certes, nous ne sommes pas tous les bénéficiaires effectifs de personnes morales, mais nous avons tous un compte bancaire, et celui-ci est surveillance. Ce n'était pas le cas il y a quelques décennies, c'est désormais assez accepté, finalement, que nous sommes tous comme ça... soumis à des formes de surveillance, le fait que le droit a changé est dans le sens toujours plus de transparence, mais on peut se poser la question des limites. Est-ce que la vie privée financière, en lien avec les activités économiques, doit être totalement abandonnée, dans le but de lutter de manière plus effective contre la criminalité financière C'est une question qu'on pourrait se poser."
+        }
+      ]
+    },
+    {
+      "excerpt_id": "blanchiment_2",
+      "recording_id": "blanchiment",
+      "split": "test",
+      "audio": "audio/blanchiment_2.wav",
+      "text": "texts/blanchiment_2.txt",
+      "source_audio": "Audio 3_LCB_FT_Droit/Blanchiment.mp3",
+      "source_start": 1684.99,
+      "source_end": 1854.42,
+      "duration_s": 169.4,
+      "speakers": [
+        "Maxime Lassalle-Han",
+        "Romain Laventure"
+      ],
+      "glossary": "glossaries/glossary_financial_crime.json",
+      "review_file": "../work/reviews/blanchiment_2.review.md",
+      "terms": {
+        "TRACFIN": 2,
+        "Cour de justice de l’Union européenne (CJUE)": 1,
+        "Cour des comptes": 1,
+        "Obligation déclarative": 1,
+        "Partenariat public-privé": 1,
+        "Rapport annuel de TRACFIN": 1,
+        "Transparency International": 1,
+        "Vie privée financière": 1
+      },
+      "paragraphs": [
+        {
+          "speaker": "Romain Laventure",
+          "start_in_clip": 0,
+          "text": "Une question que je vous pose, Maxime, d'ailleurs, est-ce que tout ce mécanisme est en train de redessiner la frontière entre vie privée et intérêt général"
+        },
+        {
+          "speaker": "Maxime Lassalle-Han",
+          "start_in_clip": 7,
+          "text": "Avant... la vie privée l'emportait clairement sur l'intérêt général, en tout cas la vie privée financière, aujourd'hui c'est plutôt l'inverse. Effectivement, en matière financière en particulier, on considère qu'il doit y avoir un maximum de transparence. En même temps, on est à l'ère numérique, avec les réseaux sociaux, Instagram, etc. On a aussi un besoin, d'ailleurs exprimé par la Cour de justice de l'Union européenne aussi de manière assez importante, de protéger, d'encadrer, de mettre des limites. Certes. Il y a beaucoup d'informations qui circulent, mais donc il faut quand même mettre des limites quelque part. Et on peut se demander si cette nécessité de mettre des limites dans le monde numérique de manière générale ne devrait pas aussi trouver à s'appliquer en matière de données bancaires. Les banques ont de plus en plus de données, elles peuvent en faire de plus en plus de choses avec l'IA, notamment là aussi il faut fixer des limites sur ce qui peut en être fait."
+        },
+        {
+          "speaker": "Romain Laventure",
+          "start_in_clip": 54,
+          "text": "Lors du dernier forum Trackfin, son directeur, Monsieur Magnan, avait indiqué qu'effectivement les services étaient, disons, débordés par le nombre de déclarations, pour le dire de manière assez simple. La question est la suivante. Est-ce que ce dispositif, finalement, à force de vouloir toujours détecter plus, de multiplier les professions assujetties, donc les obligations déclaratives et de signalement, est-ce qu'on a un risque de perte en efficacité selon vous"
+        },
+        {
+          "speaker": "Maxime Lassalle-Han",
+          "start_in_clip": 78,
+          "text": "Oui, c'est la question essentielle. En réalité, dans ce secteur-là, vous avez mentionné Tracfin. Dans le dernier rapport annuel de Tracfin, on mentionne 211165 déclarations. C'est beaucoup. Est-ce que c'est trop On pourrait se demander, notamment à la lumière d'un rapport de Transparency International qui a été publié le 24 juin 2026, donc qui est assez récent, un rapport qui mentionne l'absence de moyens. On a parlé de privatisation, on a parlé de partenariat public-privé, vous avez exprimé quelques doutes. On peut aussi se demander si en réalité, dans tout ça, il n'y a pas une question de moyens accordés au secteur public. Est-ce que le secteur public, et notamment Tracfin, est suffisamment équipé pour faire face à cette quantité importante d'informations On demande beaucoup au secteur privé, mais est-ce qu'en face, on a les capacités pour le secteur public d'exploiter toutes ces données Est-ce que c'est assez ciblé Est-ce qu'on a les compétences Est-ce que finalement, il y a des résultats dans ce régime préventif anti-blanchiment. Je mentionnerai simplement le fait qu'en 2023, la Cour des comptes française publie un rapport sur l'évolution du dispositif français de lutte contre le blanchiment. Elle nous dit en 2023, et c'est toujours vrai aujourd'hui, l'efficacité du dispositif reste difficile à mesurer et les mesures mises en oeuvre ne font pas l'objet d'une analyse de leurs coûts et bénéfices. Autrement dit, on dépense toujours plus, en tout cas, on impose toujours plus au secteur privé. Est-ce que ça fonctionne Est-ce qu'il faut aller encore plus loin Il faudrait vraiment approfondir ces recherches."
+        }
+      ]
+    },
+    {
+      "excerpt_id": "lcbft_1",
+      "recording_id": "lcbft",
+      "split": "dev",
+      "audio": "audio/lcbft_1.wav",
+      "text": "texts/lcbft_1.txt",
+      "source_audio": "Audio 4_LCB_FT/LCB-FT.mp3",
+      "source_start": 1246.04,
+      "source_end": 1441.49,
+      "duration_s": 195.5,
+      "speakers": [],
+      "glossary": "glossaries/glossary_aml_cft.json",
+      "review_file": "../work/reviews/lcbft_1.review.md",
+      "terms": {
+        "Alerte": 6,
+        "Investigation": 2,
+        "Backlog": 1,
+        "Bénéficiaire effectif": 1,
+        "Data Lineage": 1,
+        "Données d’entraînement": 1,
+        "Déduplication": 1,
+        "Explicabilité": 1,
+        "Faux positif / false positive": 1,
+        "KPI": 1,
+        "KYC": 1,
+        "LCB-FT": 1,
+        "Machine Learning": 1,
+        "Normalisation": 1,
+        "Relation d’affaires": 1,
+        "Réconciliation": 1,
+        "Score de risque / risk score": 1,
+        "Scénario de détection": 1,
+        "Taux de faux positifs": 1
+      },
+      "paragraphs": [
+        {
+          "speaker": null,
+          "start_in_clip": 0,
+          "text": "La normalisation des données permet de réduire certaines incohérences de format. La déduplication aide à identifier plusieurs enregistrements correspondant potentiellement à la même personne. La réconciliation permet de comparer les volumes ou les montants entre les systèmes sources et les plateformes de surveillance."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 21,
+          "text": "Nous devons aussi donc... documenter le data lineage, c’est-à-dire le parcours des données entre le système d’origine, les étapes de transformation et les résultats présentés dans l’outil de conformité."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 36,
+          "text": "Cette traçabilité permet de comprendre pourquoi une transaction a été analysée, quelles règles lui ont été appliquées et quelles données ont contribué au score de risque."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 47,
+          "text": "Pour piloter l’activité, plusieurs KPI peuvent être définis."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 53,
+          "text": "La première est le volume d’alertes générées sur une période donnée. Le deuxième est le délai moyen de traitement d’une alerte. Le troisième est le nombre de dossiers en attente, parfois appelé backlog."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 67,
+          "text": "Nous pouvons également suivre le taux de faux positifs, le taux de conversion des alertes en investigations approfondies et le taux d’alertes dépassant les délais internes de traitement."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 80,
+          "text": "Ces indicateurs doivent être interprétés avec prudence. Un taux élevé de clôture des alertes n’est pas nécessairement synonyme d’efficacité. Il peut refléter un grand nombre de faux positifs, mais aussi des différences dans les règles de qualification ou dans la complexité des dossiers."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 97,
+          "text": "Il faut donc analyser les résultats selon plusieurs dimensions le type de client, le scénario de détection, le produit bancaire, la zone géographique et le niveau de risque."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 110,
+          "text": "L’objectif est d’identifier les règles peu pertinentes, de réduire les alertes inutiles sans dégrader la détection et améliorer l’allocation des ressources aux dossiers les plus importants."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 125,
+          "text": "Enfin, l’utilisation de modèles de Machine Learning nécessite une gouvernance spécifique. Les données d’entraînement doivent être contrôlées, les performances évaluées et les limites du modèle documentées aussi. Il faut noter aussi qu'il faut examiner l’explicabilité, les biais éventuels et les risques liés aux changements de comportement."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 152,
+          "text": "Un modèle qui produit par exemple un score élevé doit pouvoir fournir des éléments compréhensibles permettant à l’analyste de poursuivre son investigation. La décision finale doit rester inscrite dans un processus de contrôle adapté, et ne pas être assimilée mécaniquement au résultat d’un algorithme."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 174,
+          "text": "Pour conclure cette réunion, retenons que la LCB-FT repose sur plusieurs composantes complémentaires."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 183,
+          "text": "La première est la connaissance du client, avec le KYC, l’identification du bénéficiaire effectif et l’évaluation du risque associé à la relation d’affaires."
+        }
+      ]
+    },
+    {
+      "excerpt_id": "lcbft_2",
+      "recording_id": "lcbft",
+      "split": "test",
+      "audio": "audio/lcbft_2.wav",
+      "text": "texts/lcbft_2.txt",
+      "source_audio": "Audio 4_LCB_FT/LCB-FT.mp3",
+      "source_start": 265.61,
+      "source_end": 462.8,
+      "duration_s": 197.2,
+      "speakers": [],
+      "glossary": "glossaries/glossary_aml_cft.json",
+      "review_file": "../work/reviews/lcbft_2.review.md",
+      "terms": {
+        "Bénéficiaire effectif": 2,
+        "KYC": 2,
+        "PPE": 2,
+        "Vigilance renforcée": 2,
+        "CDD": 1,
+        "Chaîne de détention": 1,
+        "Customer due diligence": 1,
+        "EDD": 1,
+        "KYC refresh": 1,
+        "PEP": 1,
+        "Profil de risque": 1,
+        "Qualité des données": 1,
+        "Relation d’affaires": 1,
+        "Source of funds": 1,
+        "Source of wealth": 1
+      },
+      "paragraphs": [
+        {
+          "speaker": null,
+          "start_in_clip": 0,
+          "text": "C’est ici qu’intervient la notion de bénéficiaire effectif. Il s’agit, selon les critères juridiques qui sont appliqués, de la ou des personnes physiques qui possèdent ou contrôlent effectivement une société, qu'elle soit d'une manière directe ou indirecte. Afin de mettre tout ça au clair,"
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 21,
+          "text": "Imaginons une société ou une entreprise commerciale qui est détenue par plusieurs holdings, et ces holdings sont établis dans différents pays. L’analyse du bénéficiaire effectif nécessite alors de remonter la chaîne de détention, de reconstituer les liens de contrôle et de vérifier que les informations recueillies sont cohérentes."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 45,
+          "text": "Cette étape peut faire appel à des registres officiels, à des documents d’identification et à des outils de filtrage spécialisés."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 55,
+          "text": "Un autre concept important est celui du PPE, ou personne politiquement exposée. En anglais, on parle du PEP, pour Politically Exposed Person. Il s’agit de personnes exerçant ou ayant exercé certaines fonctions publiques importantes, ainsi que, les conditions prévues par la réglementation, de membres de leur famille ou de personnes qui leur sont étroitement associées."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 85,
+          "text": "Le statut de PPE ne signifie pas qu’une personne a commis une infraction, mais il constitue un facteur de risque qui peut justifier des mesures de vigilance renforcée."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 98,
+          "text": "Nous devons alors distinguer le customer due diligence, souvent abrégé CDD, de l'inset due diligence, ou EDD. en anglais. Le premier désigne les diligences de connaissance et de vigilance appliquées au client. La seconde correspond à des mesures de vigilance renforcée lorsque le niveau de risque le justifie."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 124,
+          "text": "Dans la pratique, ces informations ne sont pas toujours disponibles dans un seul système. Les données KYC peuvent être réparties entre un outil de gestion de la relation client, un référentiel client, un système documentaire et une plateforme de conformité."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 144,
+          "text": "Cette fragmentation pose un problème de qualité des données. Un client peut être enregistré sous plusieurs identifiants, son adresse peut être obsolète ou son activité professionnelle ne peut pas être correctement renseignée."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 158,
+          "text": "Il faut donc s’assurer que les données sont suffisamment complètes, exactes et à jour. Le processus de KYC refresh, ou actualisation du KYC, permet de revoir périodiquement les informations relatives aux clients, selon leur profil de risque et leurs applications applicables."
+        },
+        {
+          "speaker": null,
+          "start_in_clip": 181,
+          "text": "Enfin, la notion de source of funds désigne l’origine des fonds utilisés dans une opération ou dans la relation d’affaires. La source of wealth renvoie plutôt à l’origine du patrimoine global d’une personne."
+        }
+      ]
+    }
+  ],
+  "meeting_actions": [
+    {
+      "recording_id": "bcbs239",
+      "excerpt_id": "bcbs239_1",
+      "statut": "à valider par le groupe",
+      "note": "Exposé d'un seul intervenant sur la qualité et l'architecture des données. Actions = ce que « nous » devons / pouvons / il faut faire. Les règles générales sont marquées optional. Aucune décision, aucune question ouverte, aucun responsable ni date.",
+      "items": [
+        {
+          "id": "A1",
+          "type": "action",
+          "what": "Contrôler l'intégrité des données (pas de modification non autorisée, fiabilité préservée)",
+          "who": null,
+          "when": null,
+          "quote": "Enfin, nous devons contrôler l'intégrité des données",
+          "source_start": 440.1,
+          "source_end": 451.6,
+          "clip_start": 0.0,
+          "clip_end": 11.5
+        },
+        {
+          "id": "A2",
+          "type": "action",
+          "what": "Définir des indicateurs de qualité (Data Quality KPIs)",
+          "who": null,
+          "when": null,
+          "quote": "nous pouvons définir des indicateurs de qualité, ou Data Quality KPIs",
+          "source_start": 452.1,
+          "source_end": 470.6,
+          "clip_start": 12.0,
+          "clip_end": 30.5
+        },
+        {
+          "id": "A3",
+          "type": "action",
+          "what": "Définir un plan de remédiation, identifier un responsable et suivre la résolution jusqu'à la clôture",
+          "who": null,
+          "when": null,
+          "quote": "Il faut aussi définir un plan de remédiation, et identifier un responsable et suivre la résolution jusqu'à la clôture",
+          "source_start": 488.6,
+          "source_end": 501.6,
+          "clip_start": 48.5,
+          "clip_end": 61.5
+        },
+        {
+          "id": "A4",
+          "type": "action",
+          "what": "Cartographier les flux de données, documenter les systèmes sources et identifier les transformations",
+          "who": null,
+          "when": null,
+          "quote": "Donc, nous devons cartographier les flux de données, documenter les systèmes sources et identifier les transformations appliquées à chaque étape.",
+          "source_start": 526.1,
+          "source_end": 535.6,
+          "clip_start": 86.0,
+          "clip_end": 95.5
+        },
+        {
+          "id": "O1",
+          "type": "action",
+          "what": "Associer les indicateurs à des seuils d'alerte et des règles d'escalade ; notifier le responsable",
+          "who": null,
+          "when": null,
+          "quote": "Ces indicateurs doivent être associés à des seuils d'alerte et à des règles d'escalade.",
+          "source_start": 471.1,
+          "source_end": 488.1,
+          "clip_start": 31.0,
+          "clip_end": 48.0,
+          "optional": true,
+          "remark": "Règle générale (« doit être… ») plutôt qu'un engagement : ni attendu ni compté comme faux."
+        },
+        {
+          "id": "O2",
+          "type": "action",
+          "what": "Réaliser des contrôles à chaque étape du flux",
+          "who": null,
+          "when": null,
+          "quote": "À chaque étape, des contrôles doivent être réalisés.",
+          "source_start": 557.1,
+          "source_end": 561.1,
+          "clip_start": 117.0,
+          "clip_end": 121.0,
+          "optional": true,
+          "remark": "Règle générale (« doit être… ») plutôt qu'un engagement : ni attendu ni compté comme faux."
+        },
+        {
+          "id": "O3",
+          "type": "action",
+          "what": "Comparer les enregistrements, rapprocher les montants, documenter les rejets et investiguer les écarts",
+          "who": null,
+          "when": null,
+          "quote": "Les rejets ensuite doivent être documentés et les écarts significatifs doivent faire l'objet d'une investigation.",
+          "source_start": 561.1,
+          "source_end": 581.1,
+          "clip_start": 121.0,
+          "clip_end": 141.0,
+          "optional": true,
+          "remark": "Règle générale (« doit être… ») plutôt qu'un engagement : ni attendu ni compté comme faux."
+        },
+        {
+          "id": "O4",
+          "type": "action",
+          "what": "Documenter, contrôler et réduire les traitements manuels critiques",
+          "who": null,
+          "when": null,
+          "quote": "les traitements manuels critiques doivent être documentés, contrôlés et réduits lorsque cela est possible.",
+          "source_start": 608.1,
+          "source_end": 623.1,
+          "clip_start": 168.0,
+          "clip_end": 183.0,
+          "optional": true,
+          "remark": "Règle générale (« doit être… ») plutôt qu'un engagement : ni attendu ni compté comme faux."
+        },
+        {
+          "id": "O5",
+          "type": "action",
+          "what": "Rendre l'architecture adaptable aux demandes urgentes, y compris en crise",
+          "who": null,
+          "when": null,
+          "quote": "L'architecture doit être aussi suffisamment adaptable pour répondre à une demande urgente de la direction ou du superviseur, y compris en période de crise.",
+          "source_start": 623.1,
+          "source_end": 634.1,
+          "clip_start": 183.0,
+          "clip_end": 194.0,
+          "optional": true,
+          "remark": "Règle générale (« doit être… ») plutôt qu'un engagement : ni attendu ni compté comme faux."
+        }
+      ]
+    },
+    {
+      "recording_id": "bcbs239",
+      "excerpt_id": "bcbs239_2",
+      "statut": "à valider par le groupe",
+      "note": "Un seul intervenant, qui ne nomme aucun responsable et ne donne aucune date. who et when sont donc null : le système ne doit PAS en inventer. source_start / source_end sont en secondes dans l'audio complet ; clip_start est la position dans l'extrait bcbs239_2 (qui commence à 743.84 s).",
+      "items": [
+        {
+          "id": "D1",
+          "type": "decision",
+          "what": "Structurer le plan d'action BCBS 239 autour de quatre priorités",
+          "who": null,
+          "when": null,
+          "quote": "Pour conclure, je propose de structurer notre plan d'action autour de quatre priorités.",
+          "source_start": 780.8,
+          "source_end": 787.0,
+          "clip_start": 37.0,
+          "remark": "Formulé comme une proposition (« je propose »), pas comme une décision actée.",
+          "clip_end": 43.2
+        },
+        {
+          "id": "A1",
+          "type": "action",
+          "what": "Renforcer la gouvernance des données critiques : identifier les Data Owners, les Data Stewards et les responsabilités de chaque équipe",
+          "who": null,
+          "when": null,
+          "quote": "La première consiste à renforcer la gouvernance des données critiques, en identifiant les Data Owners, les Data Stewards et les responsabilités de chaque équipe.",
+          "source_start": 788.0,
+          "source_end": 798.9,
+          "clip_start": 44.1,
+          "clip_end": 55.1
+        },
+        {
+          "id": "A2",
+          "type": "action",
+          "what": "Améliorer la documentation : définitions métier communes, dictionnaire de données, cartographie des systèmes sources, traçabilité des transformations",
+          "who": null,
+          "when": null,
+          "quote": "La deuxième consiste à améliorer la documentation. Nous devons disposer de définitions métier communes, d'un dictionnaire de données, d'une cartographie des systèmes sources et d'une traçabilité des transformations.",
+          "source_start": 799.2,
+          "source_end": 816.3,
+          "clip_start": 55.4,
+          "clip_end": 72.5
+        },
+        {
+          "id": "A3",
+          "type": "action",
+          "what": "Renforcer les contrôles de qualité : formaliser les règles de validation, suivre les indicateurs de qualité, organiser la remédiation des anomalies",
+          "who": null,
+          "when": null,
+          "quote": "La troisième priorité concerne les contrôles de qualité. Nous devons formaliser les règles de validation, suivre les indicateurs de qualité et organiser la remédiation des anomalies.",
+          "source_start": 817.7,
+          "source_end": 832.0,
+          "clip_start": 73.9,
+          "clip_end": 88.2
+        },
+        {
+          "id": "A4",
+          "type": "action",
+          "what": "Améliorer la capacité d'agrégation et de reporting, notamment pour les demandes urgentes et une vision consolidée des risques",
+          "who": null,
+          "when": null,
+          "quote": "La quatrième consiste à améliorer la capacité d'agrégation et de reporting, notamment pour répondre aux demandes urgentes et disposer d'une vision consolidée des risques.",
+          "source_start": 832.0,
+          "source_end": 845.2,
+          "clip_start": 88.1,
+          "clip_end": 101.4
+        },
+        {
+          "id": "A5",
+          "type": "action",
+          "what": "Hiérarchiser les actions selon la criticité des données, le niveau de risque et les difficultés techniques",
+          "who": null,
+          "when": null,
+          "quote": "Ces actions doivent être hiérarchisées selon la criticité des données, le niveau de risque associé et les difficultés techniques rencontrées.",
+          "source_start": 846.5,
+          "source_end": 856.5,
+          "clip_start": 102.7,
+          "clip_end": 112.7
+        },
+        {
+          "id": "A6",
+          "type": "action",
+          "what": "Définir des indicateurs de suivi, un calendrier de mise en œuvre et des modalités de gouvernance pour suivre les progrès",
+          "who": null,
+          "when": null,
+          "quote": "Il faut également définir des indicateurs de suivi, un calendrier de mise en œuvre et des modalités de gouvernance permettant de suivre les progrès réalisés.",
+          "source_start": 857.2,
+          "source_end": 868.8,
+          "clip_start": 113.3,
+          "clip_end": 125.0
+        },
+        {
+          "id": "Q1",
+          "type": "open_question",
+          "what": "Prochaines étapes à définir (responsables, calendrier) lors de la séance de questions",
+          "who": null,
+          "when": null,
+          "quote": "Nous pouvons maintenant passer aux questions et définir les prochaines étapes.",
+          "source_start": 922.5,
+          "source_end": 930.1,
+          "clip_start": 178.7,
+          "clip_end": 186.3
+        }
+      ]
+    }
+  ]
+}
